@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T04:46:43Z",
- "count": 1277,
+ "generated_at": "2026-11-28T13:41:00Z",
+ "count": 1281,
  "sources": [
   {
    "name": "ANSSI",
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 20
+   "kept": 21
   },
   {
    "name": "arXiv quant-ph",
@@ -105,7 +105,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 173
+   "kept": 174
   },
   {
    "name": "The Quantum Insider",
@@ -320,7 +320,7 @@
    "name": "IETF – blog",
    "category": "Officiel",
    "ok": true,
-   "fetched": 606,
+   "fetched": 603,
    "kept": 5
   },
   {
@@ -357,7 +357,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-11-28T04:46:43Z",
+   "date": "2026-11-28T13:41:00Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -2275,6 +2275,40 @@
    "first_seen": "2026-11-23T12:57:31Z"
   },
   {
+   "id": "f165875791287353",
+   "title": "NIST deadlines push firms to start post-quantum cryptography now",
+   "url": "https://quantumzeitgeist.com/post-quantum-cryptography-nist-deadlines-start/",
+   "summary": "NIST deadlines are driving demand for solutions like Q.security, a new platform helping firms migrate to PQC—protecting data from future quantum computing threats.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-11-23T00:00:00Z",
+   "first_seen": "2026-11-28T13:41:00Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nist-deadlines-push-firms-start-post-scaled.jpeg"
+  },
+  {
+   "id": "8ddefacf0b1925b6",
+   "title": "Q.security says public-key cryptography is the first quantum target",
+   "url": "https://quantumzeitgeist.com/q-security-public-key-cryptography-qsecurity/",
+   "summary": "Peter Shor developed an algorithm, Shor’s algorithm, that can efficiently solve the hard problems at the heart of most public-key cryptography, including RSA, finite-field Diffie-Hellman, DSA, and elliptic curve schemes. A quantum computer running Shor’s algorithm could break these schemes, meaning today’s public-key cryptography needs to be…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-11-23T00:00:00Z",
+   "first_seen": "2026-11-28T13:41:00Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/qsecurity-says-public-key-cryptography-is-the-first.jpg"
+  },
+  {
    "id": "422f90d0c439c301",
    "title": "Ljubljana researchers propose receiver-side phase randomization confirmation in time-bin QKD.",
    "url": "https://quantumzeitgeist.com/receiver-side-phase-randomization-ljubljana-time/",
@@ -2729,6 +2763,23 @@
    ],
    "date": "2026-11-20T05:00:00Z",
    "first_seen": "2026-11-20T12:59:30Z"
+  },
+  {
+   "id": "f9f506fb5bebf055",
+   "title": "Intel boosts post-quantum crypto performance on its platforms now",
+   "url": "https://quantumzeitgeist.com/intel-boosts-post-quantum-crypto-platforms/",
+   "summary": "Organizations preparing for post-quantum cryptography can now see performance gains on Intel platforms, supporting algorithms like ML-KEM (FIPS 203) and ML-DSA (FIPS 204).",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-11-20T00:00:00Z",
+   "first_seen": "2026-11-28T13:41:00Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/intel-boosts-post-quantum-crypto-performance-on-its.png"
   },
   {
    "id": "4bfa5d9647b6abd7",
@@ -4027,6 +4078,22 @@
    ],
    "date": "2026-11-17T05:00:00Z",
    "first_seen": "2026-11-17T11:02:08Z"
+  },
+  {
+   "id": "6d0794e1bb8b53d0",
+   "title": "CCoE needs quantum data from posture management for crypto policy",
+   "url": "https://quantumzeitgeist.com/q-security-quantum-data-crypto-policy/",
+   "summary": "A Cryptography Center of Excellence (CCoE) relies on cryptographic posture management for informed crypto policy, especially as organizations prepare for post-quantum data risks.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-11-17T00:00:00Z",
+   "first_seen": "2026-11-28T13:41:00Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ccoe-needs-quantum-data-from-posture-management-for-scaled.jpg"
   },
   {
    "id": "8fd8349fb2d6f891",
