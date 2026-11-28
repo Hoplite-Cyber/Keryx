@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T13:41:00Z",
+ "generated_at": "2026-11-28T21:24:44Z",
  "count": 1281,
  "sources": [
   {
@@ -221,9 +221,8 @@
   {
    "name": "Wavestone RiskInsight",
    "category": "Industrie",
-   "ok": true,
-   "fetched": 50,
-   "kept": 3
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Physics World – quantique",
@@ -357,7 +356,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-11-28T13:41:00Z",
+   "date": "2026-11-28T21:24:44Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
