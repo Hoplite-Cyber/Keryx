@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T10:54:37Z",
+ "generated_at": "2026-11-29T19:06:56Z",
  "count": 1287,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 21
+   "kept": 22
   },
   {
    "name": "arXiv quant-ph",
@@ -305,8 +305,9 @@
   {
    "name": "DigiCert",
    "category": "Industrie",
-   "ok": false,
-   "error": "ParseError: mismatched tag: line 1, column 8979"
+   "ok": true,
+   "fetched": 793,
+   "kept": 40
   },
   {
    "name": "OpenSSL",
@@ -356,7 +357,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-11-29T10:54:37Z",
+   "date": "2026-11-29T19:06:56Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
