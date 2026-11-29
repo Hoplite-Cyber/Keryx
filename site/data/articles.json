@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T02:33:30Z",
- "count": 1281,
+ "generated_at": "2026-11-29T10:54:37Z",
+ "count": 1287,
  "sources": [
   {
    "name": "ANSSI",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "ETSI – actualités",
@@ -305,9 +305,8 @@
   {
    "name": "DigiCert",
    "category": "Industrie",
-   "ok": true,
-   "fetched": 793,
-   "kept": 40
+   "ok": false,
+   "error": "ParseError: mismatched tag: line 1, column 8979"
   },
   {
    "name": "OpenSSL",
@@ -357,9 +356,53 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-11-29T02:33:30Z",
+   "date": "2026-11-29T10:54:37Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "13552aa8ba98e302",
+   "title": "Falcon’s Efficient Cousin: Optimal Trapdoor Quality with Linear Signing Memory",
+   "url": "https://eprint.iacr.org/2026/3088",
+   "summary": "Falcon, standardized by NIST as FN-DSA, produces the smallest signatures of any standardized post-quantum scheme, but its signing procedure needs a precomputed tree of $\\Theta(n\\log n)$ real numbers, where $n$ is the ring degree, and draws each of its $2n$ integer samples with a different secret dependent standard deviation. Both properties make…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-11-27T20:09:07Z",
+   "first_seen": "2026-11-29T10:54:37Z"
+  },
+  {
+   "id": "bf7374e72ff22ee0",
+   "title": "RUTY-ATOM: A Run-Time Splittable Keccak Core for Embedded Roots of Trust",
+   "url": "https://eprint.iacr.org/2026/3086",
+   "summary": "An embedded root of trust must serve three Keccak families: SHAKE for post-quantum standards, 12-round TurboSHAKE for speed, and the narrow MiniSHAKE, a preprint, for short messages. A Keccak register holds one state at a time, so a narrow state leaves half of it idle. RUTY-ATOM is a round-per-clock Keccak core, or atom: one software write per job…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-11-27T20:03:08Z",
+   "first_seen": "2026-11-29T10:54:37Z"
+  },
+  {
+   "id": "c0b23a5a1ff4a5a3",
+   "title": "Triptych: Scalable Threshold ML-DSA with Low Online Communication",
+   "url": "https://eprint.iacr.org/2026/3084",
+   "summary": "ML-DSA is a NIST-standardized post-quantum digital signature scheme from lattice assumptions. A threshold protocol for ML-DSA allows a set of parties, holding secret shares of the signing key, to jointly produce a signature without revealing the key. Prior works on threshold ML-DSA either cannot scale to a large number of parties, or suffer…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-11-27T18:11:46Z",
+   "first_seen": "2026-11-29T10:54:37Z"
   },
   {
    "id": "0f8ad04e84a0ad08",
@@ -409,6 +452,21 @@
    "date": "2026-11-27T16:09:32Z",
    "first_seen": "2026-11-27T23:20:42Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/institute-for-quantum-computing-builds-quantum-sources-for.png"
+  },
+  {
+   "id": "2c73b01cf2f3e460",
+   "title": "Compressing UOV/MAYO Public Keys for Free",
+   "url": "https://eprint.iacr.org/2026/3081",
+   "summary": "UOV, MAYO, and QR-UOV are multivariate signature schemes in the third round of NIST's call for additional post-quantum signatures. They have short signatures and fast signing and verification, but relatively large public keys. We show how to make these public keys smaller, essentially for free. A public key consists of a short seed, from which…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-11-27T15:30:15Z",
+   "first_seen": "2026-11-29T10:54:37Z"
   },
   {
    "id": "3e6d63d31edd5081",
@@ -549,6 +607,22 @@
    ],
    "date": "2026-11-27T03:22:20Z",
    "first_seen": "2026-11-27T14:52:57Z"
+  },
+  {
+   "id": "4b53e3146545950f",
+   "title": "SparkVault offers free post-quantum secret sharing for all users",
+   "url": "https://quantumzeitgeist.com/post-quantum-secret-sharing-sparkvault-free/",
+   "summary": "SparkVault announced that Sparks, its post-quantum secret sharing tool, is now free on every account for both business and individual users. Sparks provides a secure way to share passwords, API keys, and files under lattice-based, post-quantum encryption, with secrets self-destructing once read.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-11-27T00:00:00Z",
+   "first_seen": "2026-11-29T10:54:37Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/sparkvault-offers-free-post-quantum-secret-sharing-for.jpg"
   },
   {
    "id": "e077cd1ed892e73e",
@@ -19529,6 +19603,21 @@
    ],
    "date": "2025-05-15T08:45:05Z",
    "first_seen": "2026-11-10T15:37:51Z"
+  },
+  {
+   "id": "d8f2e7071517d535",
+   "title": "Identity-Based Ring Signature from Quantum Token",
+   "url": "https://eprint.iacr.org/2025/788",
+   "summary": "An identity-based ring signature (IRS) is an attractive cryptographic primitive having numerous applications, including e-cash and e-voting, that enables a user to authenticate sensitive documents on behalf of a ring of user identities chosen by the signer and provides signer anonymity and guarantees unforgeability. We introduce the first…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2025-05-03T10:05:04Z",
+   "first_seen": "2026-11-29T10:54:37Z"
   },
   {
    "id": "f5cdbc6220aa5bc9",
