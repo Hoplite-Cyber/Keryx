@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T09:54:48Z",
- "count": 1296,
+ "generated_at": "2026-11-30T23:16:25Z",
+ "count": 1304,
  "sources": [
   {
    "name": "ANSSI",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "ETSI – actualités",
@@ -174,7 +174,7 @@
    "name": "Le Monde Informatique – sécurité",
    "category": "Actualité cyber",
    "ok": true,
-   "fetched": 34,
+   "fetched": 38,
    "kept": 0
   },
   {
@@ -320,7 +320,7 @@
    "name": "IETF – blog",
    "category": "Officiel",
    "ok": true,
-   "fetched": 606,
+   "fetched": 607,
    "kept": 5
   },
   {
@@ -347,6 +347,68 @@
  ],
  "articles": [
   {
+   "id": "63f4d41d18c69a75",
+   "title": "NEWSThe BSI’s new post-quantum roadmap – a race against quantum and AI19 Oct 2026",
+   "url": "https://pqshield.com/the-bsis-new-post-quantum-roadmap-a-race-against-quantum-and-ai/",
+   "summary": "",
+   "source": "PQShield – actualités",
+   "category": "Industrie",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-11-30T23:16:25Z",
+   "first_seen": "2026-10-19T16:03:33Z",
+   "lang": "en"
+  },
+  {
+   "id": "2fe8059be8996d2c",
+   "title": "SEALSQ to Discuss Quantum Infrastructure at Maxim Group Conference",
+   "url": "https://thequantuminsider.com/2026/11/30/sealsq-maxim-group-emerging-quantum-technology-conference/",
+   "summary": "Insider Brief PRESS RELEASE — SEALSQ Corp (NASDAQ: LAES) (“SEALSQ” or “Company”), a company that focuses on developing and selling Semiconductors, PKI, and Post-Quantum technology hardware and software products, today announced that it will participate in Maxim Group’s Emerging Quantum Technology Conference scheduled for Tuesday, December 1, 2026.…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-11-30T17:41:40Z",
+   "first_seen": "2026-11-30T23:16:25Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/2026-11-30_22-39.png"
+  },
+  {
+   "id": "f4f5dc2d800cd2a4",
+   "title": "WISeQey, Wecan and the firm SEALSQ aid banks with quantum security plans",
+   "url": "https://quantumzeitgeist.com/wiseqey-wecan-firm-sealsq-aid-quantum/",
+   "summary": "WISeQey, Wecan, and SEALSQ are helping financial institutions prepare for post-quantum cryptography, as only 8% of Swiss firms currently have a migration roadmap.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-11-30T14:21:55Z",
+   "first_seen": "2026-11-30T23:16:25Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/wiseqey-wecan-and-the-firm-sealsq-aid-banks.png"
+  },
+  {
+   "id": "754e557a30c2e388",
+   "title": "Riverlane Raises $140 Million in Series D Funding",
+   "url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
+   "summary": "Insider Brief PRESS RELEASE — Riverlane, the global leader in quantum error correction (QEC) products and technology, today announced that it has raised $140 million in Series D funding from a consortium of leading investors and strategic technology partners. Following this transaction, Riverlane’s valuation exceeds $1.2 billion. Planet First…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-30T10:21:20Z",
+   "first_seen": "2026-11-30T23:16:25Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/2026-11-30_14-44.png"
+  },
+  {
    "id": "c4bcc09a0ac77e18",
    "title": "L’IA pourrait fragiliser le chiffrement avant l’arrivée des ordinateurs quantiques",
    "url": "https://www.zdnet.fr/actualites/lia-pourrait-fragiliser-le-chiffrement-avant-larrivee-des-ordinateurs-quantiques-508895.htm#xtor=RSS-1",
@@ -363,19 +425,36 @@
    "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/11/ia.jpg"
   },
   {
-   "id": "63f4d41d18c69a75",
-   "title": "NEWSThe BSI’s new post-quantum roadmap – a race against quantum and AI19 Oct 2026",
-   "url": "https://pqshield.com/the-bsis-new-post-quantum-roadmap-a-race-against-quantum-and-ai/",
-   "summary": "",
-   "source": "PQShield – actualités",
-   "category": "Industrie",
+   "id": "51ed7dfe5f2be8b5",
+   "title": "French National Quantum Update: November 2026",
+   "url": "https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026/",
+   "summary": "Executive Summary France’s quantum sector made several steps to move plans forward for larger quantum computers in November, with Alice & Bob raising its target for error-corrected qubits and a government-backed consortium taking on the wiring and electronics needed to control them. French companies also expanded their research and commercial ties…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-30T09:25:58Z",
+   "first_seen": "2026-11-30T23:16:25Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/November-2026.png"
+  },
+  {
+   "id": "9b031612aab26e39",
+   "title": "Anthropic, pourquoi sa faille post-quantique ne casse pas le chiffrement RSA",
+   "url": "https://www.zdnet.fr/actualites/anthropic-pourquoi-sa-faille-post-quantique-ne-casse-pas-le-chiffrement-rsa-508941.htm#xtor=RSS-1",
+   "summary": "Anthropic s'apprête à publier une annonce sur la sécurité du chiffrement post-quantique. Loin des rumeurs d'un cassage de l'algorithme RSA-2048, cette découverte cible les standards censés protéger les entreprises contre les futurs ordinateurs quantiques.",
+   "source": "ZDNet France",
+   "category": "Presse spécialisée",
+   "lang": "fr",
    "themes": [
     "PQC",
-    "Normes & politiques"
+    "Menace quantique",
+    "Ordinateurs quantiques"
    ],
-   "date": "2026-11-30T09:54:48Z",
-   "first_seen": "2026-10-19T16:03:33Z",
-   "lang": "en"
+   "date": "2026-11-30T08:11:19Z",
+   "first_seen": "2026-11-30T23:16:25Z",
+   "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/02/fbi-chiffrement-service-terroriste-140x105__w1200.jpg"
   },
   {
    "id": "cf8dd624df59e212",
@@ -508,6 +587,37 @@
    ],
    "date": "2026-11-30T05:00:00Z",
    "first_seen": "2026-11-30T09:54:48Z"
+  },
+  {
+   "id": "d20b5be987fceba5",
+   "title": "Correct Sampling Is a Proof Hypothesis: Passive Key Recovery from HAETAE",
+   "url": "https://eprint.iacr.org/2026/3100",
+   "summary": "We present a passive attack on HAETAE, a lattice signature selected by the Korean post-quantum cryptography competition, and to our knowledge the first key recovery against it needing neither active interference nor physical access. Using only honest public signatures, we recover the complete secret vectors of four independently generated keys in…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-11-28T14:40:52Z",
+   "first_seen": "2026-11-30T23:16:25Z"
+  },
+  {
+   "id": "4d53012c35eadf03",
+   "title": "Falcon Punch: A Practical Electromagnetic Fault Attack on Falcon Signature Verification",
+   "url": "https://eprint.iacr.org/2026/3095",
+   "summary": "Falcon is one of the most compact post-quantum digital signature schemes, selected by NIST for standardization as FN-DSA. Its verification routine is simple and relies on integer-only arithmetic, allowing fast and competitive performance. Some work has shown in simulation, that a single instruction skip can make a verifier accept a forged…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-11-28T06:47:08Z",
+   "first_seen": "2026-11-30T23:16:25Z"
   },
   {
    "id": "13552aa8ba98e302",
@@ -4747,6 +4857,22 @@
    "date": "2026-11-16T00:00:00Z",
    "first_seen": "2026-11-25T22:42:01Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/alessandro-zavatta-of-cnr-ino-spoke-on-quantum.jpg"
+  },
+  {
+   "id": "b3906f195dc100d7",
+   "title": "Megaport partners Qrypt for quantum-safe network access",
+   "url": "https://quantumzeitgeist.com/megaport-partnership-qrypt-quantum-safe-network/",
+   "summary": "Qrypt is working with Megaport to deliver quantum-safe keys over existing network infrastructure, utilizing the ETSI 014 interface.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-11-16T00:00:00Z",
+   "first_seen": "2026-11-30T23:16:25Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/megaport-qrypt-quantum-safe-network-access.png"
   },
   {
    "id": "fd48863e1046c215",
