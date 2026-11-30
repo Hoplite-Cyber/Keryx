@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T01:16:28Z",
- "count": 1287,
+ "generated_at": "2026-11-30T09:54:48Z",
+ "count": 1296,
  "sources": [
   {
    "name": "ANSSI",
@@ -56,21 +56,21 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 21
+   "kept": 23
   },
   {
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 0,
-   "kept": 0
+   "fetched": 266,
+   "kept": 7
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 0,
-   "kept": 0
+   "fetched": 104,
+   "kept": 2
   },
   {
    "name": "Cloudflare Blog",
@@ -174,7 +174,7 @@
    "name": "Le Monde Informatique – sécurité",
    "category": "Actualité cyber",
    "ok": true,
-   "fetched": 32,
+   "fetched": 34,
    "kept": 0
   },
   {
@@ -182,7 +182,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "ZATAZ",
@@ -210,7 +210,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Usine Digitale",
@@ -320,7 +320,7 @@
    "name": "IETF – blog",
    "category": "Officiel",
    "ok": true,
-   "fetched": 603,
+   "fetched": 606,
    "kept": 5
   },
   {
@@ -347,6 +347,22 @@
  ],
  "articles": [
   {
+   "id": "c4bcc09a0ac77e18",
+   "title": "L’IA pourrait fragiliser le chiffrement avant l’arrivée des ordinateurs quantiques",
+   "url": "https://www.zdnet.fr/actualites/lia-pourrait-fragiliser-le-chiffrement-avant-larrivee-des-ordinateurs-quantiques-508895.htm#xtor=RSS-1",
+   "summary": "Les progrès de l’intelligence artificielle en mathématiques ravivent les craintes d’une remise en cause des mécanismes cryptographiques.",
+   "source": "ZDNet France",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-30T10:11:21Z",
+   "first_seen": "2026-11-30T09:54:48Z",
+   "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/11/ia.jpg"
+  },
+  {
    "id": "63f4d41d18c69a75",
    "title": "NEWSThe BSI’s new post-quantum roadmap – a race against quantum and AI19 Oct 2026",
    "url": "https://pqshield.com/the-bsis-new-post-quantum-roadmap-a-race-against-quantum-and-ai/",
@@ -357,9 +373,141 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-11-30T01:16:28Z",
+   "date": "2026-11-30T09:54:48Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "cf8dd624df59e212",
+   "title": "Quantum Act : Bruxelles veut donner au quantique européen les moyens de s’industrialiser",
+   "url": "https://incyber.org/article/quantum-act-bruxelles-veut-donner-au-quantique-europeen-les-moyens-de-sindustrialiser/",
+   "summary": "L’Union européenne abrite environ un tiers des start-up mondiales du quantique, mais celles-ci ont attiré 1,1 milliard d’euros de capitaux privés, contre 7 milliards aux États-Unis, selon les chiffres repris par Reuters. Avec le Quantum Act, présenté le 25 novembre 2026, la Commission européenne veut agir sur deux leviers pour aider ces…",
+   "source": "InCyber",
+   "category": "Actualité cyber",
+   "lang": "fr",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-11-30T06:16:34Z",
+   "first_seen": "2026-11-30T09:54:48Z",
+   "image": "https://incyber.org//wp-content/uploads/2026/10/banners-kubx-1200x300-1.png"
+  },
+  {
+   "id": "351faa2a8bb6caff",
+   "title": "Encrypted Cloning, Absolute Maximal Entanglement and Quantum Secret Sharing",
+   "url": "https://arxiv.org/abs/2605.26866",
+   "summary": "The no-cloning theorem prohibits the creation of identical copies of quantum information, imposing fundamental constraints on quantum technologies. A recently proposed protocol, encrypted cloning, introduced by Yamaguchi and Kempf, showed that perfect qubit clones can be produced if they are simultaneously encrypted with a single-use key. They…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-11-30T05:00:00Z",
+   "first_seen": "2026-11-17T11:02:08Z"
+  },
+  {
+   "id": "e39be361617f70d7",
+   "title": "Digital Coherent Twin-Field Quantum Key Distribution with Gaussian-Modulated Coherent States",
+   "url": "https://arxiv.org/abs/2611.17970",
+   "summary": "Quantum key distribution (QKD) enables information-theoretically secure key sharing between two distant parties. Twin-field QKD (TF-QKD) can achieve long-distance secure communication thanks to single-photon interference. However, it requires active compensation for experimental imperfections such as phase, polarization, and frequency fluctuations…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-11-30T05:00:00Z",
+   "first_seen": "2026-11-16T08:37:25Z"
+  },
+  {
+   "id": "581f455ff870caa3",
+   "title": "Verifying Quantum Programs Before Oracle Binding",
+   "url": "https://arxiv.org/abs/2611.36277",
+   "summary": "Oracle-based quantum algorithms specify how the circuit can access its input through coherent operations. The correctness of the algorithm can be established in terms of these operations before their implementations are chosen. This paper presents a register-level format for such open quantum programs and a method for verifying their late…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-11-30T05:00:00Z",
+   "first_seen": "2026-11-30T09:54:48Z"
+  },
+  {
+   "id": "9aef6254a12e7e95",
+   "title": "Nanophotonic Quantum Random Number Generator Using Fiber In-Line Single Photons",
+   "url": "https://arxiv.org/abs/2611.37102",
+   "summary": "We demonstrate a quantum random number generator (QRNG) using single photons from a quantum dot coupled to an optical nanofiber. The key principle of this photonic QRNG is the randomness of single-photon paths arising from equiprobable coupling of spontaneously emitted single photons into two counter-propagating guided modes of the optical fiber.…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-11-30T05:00:00Z",
+   "first_seen": "2026-11-30T09:54:48Z"
+  },
+  {
+   "id": "856d20b3959a5b14",
+   "title": "Existence of bound secrecy in six-state quantum key distribution",
+   "url": "https://arxiv.org/abs/2611.37185",
+   "summary": "Quantum key distribution exploits quantum correlations to establish secrecy between distant parties. Although two-way classical communication can substantially improve its noise tolerance, whether arbitrarily sophisticated classical postprocessing can extract all the secrecy available in quantum correlations remains unresolved. Here we establish…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-11-30T05:00:00Z",
+   "first_seen": "2026-11-30T09:54:48Z"
+  },
+  {
+   "id": "eb93bd65528f7736",
+   "title": "Polarization-encoded relativistic quantum key distribution",
+   "url": "https://arxiv.org/abs/2611.37402",
+   "summary": "We propose a polarization-encoded relativistic quantum key distribution (RQKD) protocol employing single-photon states prepared in two nonorthogonal polarizations. The proposed protocol exploits a polarization-dependent measurement strategy that renders the probability of a conclusive detection event independent of fluctuations in the relative…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-11-30T05:00:00Z",
+   "first_seen": "2026-11-30T09:54:48Z"
+  },
+  {
+   "id": "1ae84f5743050527",
+   "title": "Pauli Error Composition Determines the Multipartite Advantage in Conference Key Agreement",
+   "url": "https://arxiv.org/abs/2610.07251",
+   "summary": "GHZ-based conference key agreement distributes a shared key to $N$ parties in one network use, whereas pairwise BB84 needs $N-1$. The survival of that advantage has been studied against party number, loss, and topology, but almost always with the channel fixed at depolarizing. Simulating both protocols exactly for $N = 3, 4, 5$ under dephasing…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-11-30T05:00:00Z",
+   "first_seen": "2026-11-30T09:54:48Z"
+  },
+  {
+   "id": "4e145e77afd95487",
+   "title": "Learning With Errors and Extrapolated Dihedral Cosets",
+   "url": "https://arxiv.org/abs/1710.08223",
+   "summary": "The hardness of the learning with errors (LWE) problem is one of the most fruitful resources of modern cryptography. In particular, it is one of the most prominent candidates for secure post-quantum cryptography. Understanding its quantum complexity is therefore an important goal. We show that under quantum polynomial time reductions, LWE is…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-11-30T05:00:00Z",
+   "first_seen": "2026-11-30T09:54:48Z"
   },
   {
    "id": "13552aa8ba98e302",
@@ -4049,20 +4197,6 @@
    "first_seen": "2026-11-17T11:02:08Z"
   },
   {
-   "id": "351faa2a8bb6caff",
-   "title": "Encrypted Cloning, Absolute Maximal Entanglement and Quantum Secret Sharing",
-   "url": "https://arxiv.org/abs/2605.26866",
-   "summary": "The no-cloning theorem prohibits the creation of identical copies of quantum information, imposing fundamental constraints on quantum technologies. A recently proposed protocol, encrypted cloning, introduced by Yamaguchi and Kempf, showed that perfect qubit clones can be produced if they are simultaneously encrypted with a single-use key. They…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-11-17T05:00:00Z",
-   "first_seen": "2026-11-17T11:02:08Z"
-  },
-  {
    "id": "79b2cfbd08ec2d2a",
    "title": "Baryonic Keys and the Inheritance of Crypto-Assets: Revisiting the Tales From the Crypt Protocol",
    "url": "https://arxiv.org/abs/2611.20782",
@@ -4554,20 +4688,6 @@
    ],
    "date": "2026-11-16T05:00:00Z",
    "first_seen": "2026-10-28T08:43:35Z"
-  },
-  {
-   "id": "e39be361617f70d7",
-   "title": "Digital Coherent Twin-Field Quantum Key Distribution with Gaussian-Modulated Coherent States",
-   "url": "https://arxiv.org/abs/2611.17970",
-   "summary": "Quantum key distribution (QKD) enables information-theoretically secure key sharing between two distant parties. Recently, one promising QKD protocol which can distribute a secret key over long distances called twin-field QKD (TF-QKD) has been developed. However, it requires active compensation for experimental imperfections such as phase…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-11-16T05:00:00Z",
-   "first_seen": "2026-11-16T08:37:25Z"
   },
   {
    "id": "8f22861981d5af58",
@@ -16949,6 +17069,20 @@
    "date": "2026-05-26T16:29:08Z",
    "first_seen": "2026-10-26T08:46:11Z",
    "image": "https://physicsworld.com/wp-content/uploads/2026/05/oratomic-team.jpg"
+  },
+  {
+   "id": "e435fe1a63cf2db9",
+   "title": "SQIsign with Fixed-Precision Integer Arithmetic and Compact Quaternion Algorithms",
+   "url": "https://eprint.iacr.org/2026/1031",
+   "summary": "SQIsign is an isogeny-based post-quantum digital signature scheme whose public keys and signatures are remarkably compact. However, because SQIsign performs quaternion arithmetic over $\\mathbb{Q}$, no explicit, uniform worst-case bound was available for the integer coefficients used to represent quaternion algebra elements, until recently. In this…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-05-22T11:48:23Z",
+   "first_seen": "2026-11-30T09:54:48Z"
   },
   {
    "id": "4f4f02573a05137f",
