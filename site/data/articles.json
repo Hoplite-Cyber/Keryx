@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T12:56:06Z",
- "count": 1419,
+ "generated_at": "2026-12-03T15:22:48Z",
+ "count": 1516,
  "sources": [
   {
    "name": "ANSSI",
@@ -55,8 +55,8 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 100,
-   "kept": 23
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv quant-ph",
@@ -105,14 +105,21 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 178
+   "kept": 200
+  },
+  {
+   "name": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "ok": true,
+   "fetched": 200,
+   "kept": 72
   },
   {
    "name": "The Quantum Insider",
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "ETSI – actualités",
@@ -161,7 +168,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "LeMagIT",
@@ -182,7 +189,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "ZATAZ",
@@ -203,7 +210,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 15,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "ZDNet France",
@@ -307,7 +314,7 @@
    "category": "Industrie",
    "ok": true,
    "fetched": 794,
-   "kept": 40
+   "kept": 41
   },
   {
    "name": "OpenSSL",
@@ -357,9 +364,25 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-03T12:56:06Z",
+   "date": "2026-12-03T15:22:48Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "667be6aa061ccbc0",
+   "title": "Chiffrement post-quantique : la NSA alerte sans livrer de détails",
+   "url": "https://www.silicon.fr/cybersecurite-1371/chiffrement-post-quantique-la-nsa-alerte-sans-livrer-de-details-230850",
+   "summary": "Menace « significative » d'un côté, « pas immédiate » de l'autre : le même jour, la NSA a signé deux déclarations difficiles à concilier. The post Chiffrement post-quantique : la NSA alerte sans livrer de détails appeared first on Silicon.fr .",
+   "source": "Silicon.fr",
+   "category": "Actualité cyber",
+   "lang": "fr",
+   "themes": [
+    "Normes & politiques",
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-03T15:19:42Z",
+   "first_seen": "2026-12-03T15:22:48Z"
   },
   {
    "id": "662513d50a826ce6",
@@ -375,8 +398,54 @@
     "QKD",
     "Normes & politiques"
    ],
-   "date": "2026-12-03T12:25:37Z",
+   "date": "2026-12-03T14:16:20Z",
    "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "658180b2cd4c0ba1",
+   "title": "ParityQC And Partners Launch CoPaNA Project in Innsbruck",
+   "url": "https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck/",
+   "summary": "Insider Brief PRESS RELEASE — With CoPaNA (Concatenated Parity codes on Neutral Atoms), ParityQC, Pasqal and Thales are laying the foundation for a practical quantum computer that is both scalable and fault tolerant. The three-year project, coordinated by Pasqal, combines quantum algorithm architecture with neutral atom quantum hardware and is the…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-03T14:02:05Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/CoPaNA-Kickoff-9-©Bernd-Linke-1280x850-1.jpg"
+  },
+  {
+   "id": "31150814aba0be41",
+   "title": "L’Allemagne plaide pour le chiffrement post-quantique",
+   "url": "https://incyber.org/article/allemagne-plaide-pour-chiffrement-post-quantique/",
+   "summary": "L’agence allemande de la cybersécurité recommande une transition rapide, dans la continuité de l’appel lancé par les autorités américaines et soutenu par plusieurs géants de la tech. The post L’Allemagne plaide pour le chiffrement post-quantique appeared first on INCYBER NEWS .",
+   "source": "InCyber",
+   "category": "Actualité cyber",
+   "lang": "fr",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-03T13:13:37Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://incyber.org//wp-content/uploads/2026/10/banners-kubx-1200x300-1.png"
+  },
+  {
+   "id": "d8fc820f9ec80425",
+   "title": "Classiq and Carahsoft Partner to Expand Quantum Application Development Across U.S. Public Sector",
+   "url": "https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government/",
+   "summary": "Insider Brief PRESS RELEASE — Classiq, a leading quantum computing software company, and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced a partnership. Under the agreement, Carahsoft will serve as Classiq’s Public Sector distributor, making the company’s enterprise-grade quantum software available to the…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-03T12:30:46Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_17-29.png"
   },
   {
    "id": "b7bcbd75411bbe93",
@@ -421,8 +490,8 @@
    "category": "Presse spécialisée",
    "lang": "en",
    "themes": [
-    "Menace quantique",
-    "QKD"
+    "QKD",
+    "Menace quantique"
    ],
    "date": "2026-12-03T11:13:38Z",
    "first_seen": "2026-12-03T12:56:06Z",
@@ -754,6 +823,7 @@
    "lang": "en",
    "themes": [
     "PQC",
+    "QKD",
     "Menace quantique",
     "Ordinateurs quantiques"
    ],
@@ -771,9 +841,9 @@
    "lang": "en",
    "themes": [
     "PQC",
+    "Menace quantique",
     "Normes & politiques",
-    "QKD",
-    "Menace quantique"
+    "QKD"
    ],
    "date": "2026-12-02T20:55:06Z",
    "first_seen": "2026-12-03T12:56:06Z",
@@ -894,6 +964,21 @@
    ],
    "date": "2026-12-02T12:00:00Z",
    "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "57d4891558b82a29",
+   "title": "University of Innsbruck joins first universities with quantum access",
+   "url": "https://quantumzeitgeist.com/first-universities-university-innsbruck-joins-quantum/",
+   "summary": "On November 30, a commercial trapped-ion quantum computer officially began operation at the University of Innsbruck, allowing researchers and students from all Austrian universities to use the system for teaching and research. The University of Innsbruck is now one of the first universities in the world to provide access to a trapped-ion quantum…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-02T10:36:25Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/university-of-innsbruck-joins-first-universities-with-quantum.jpg"
   },
   {
    "id": "bba7b93e0cb5ff7c",
@@ -1558,6 +1643,21 @@
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-36.png"
   },
   {
+   "id": "a23d2b9f7d30a091",
+   "title": "AQT delivers 20-qubit trapped-ion computer to Innsbruck University",
+   "url": "https://quantumzeitgeist.com/aqt-20-qubit-trapped-ion-innsbruck/",
+   "summary": "AQT delivers a 20-qubit trapped-ion quantum computer, OTTER, to University of Innsbruck, Austria, on November 30. Researchers and students from all Austrian universities can use the system for teaching and research, making the University of Innsbruck one of the first to offer access to a trapped-ion quantum computer on this scale.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-01T10:32:28Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/aqt-20-qubit-trapped-ion-computer.png"
+  },
+  {
    "id": "fd63f0603fdc5806",
    "title": "Qtonic Quantum launches Time to Swap for encryption replacement speed",
    "url": "https://quantumzeitgeist.com/qtonic-quantum-time-swap-encryption-replacement/",
@@ -1573,6 +1673,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/qtonic-quantum-launches-time-to-swap-for-encryption.webp"
   },
   {
+   "id": "276b263bbdcc9f8a",
+   "title": "Atom Computing uses AI to speed up utility-scale quantum build",
+   "url": "https://quantumzeitgeist.com/nvidia-atom-computing-uses-speed-utility/",
+   "summary": "Atom Computing deployed an AI agent, built with NVIDIA Ising, to speed R&D and troubleshoot its neutral-atom quantum computers.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-01T10:30:01Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/atom-computing-uses-ai-speed-up.png"
+  },
+  {
    "id": "fd1d74d691a4c3c6",
    "title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
    "url": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
@@ -1586,6 +1701,21 @@
    "date": "2026-12-01T10:29:19Z",
    "first_seen": "2026-12-01T11:54:41Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/quantum-computing-groq-3-lpx.jpg"
+  },
+  {
+   "id": "7850f4a20f1db4b0",
+   "title": "Türkiye’s largest quantum computer is an IQM Radiance R3 system",
+   "url": "https://quantumzeitgeist.com/iqm-radiance-r3-turkiye-largest-quantum/",
+   "summary": "IQM Quantum Computers will deploy Türkiye’s largest quantum computer, an IQM Radiance R3 system featuring 54 qubits, to the Scientific and Technological Research Council of Türkiye (TÜBİTAK). This deployment supports Türkiye’s national strategy to become one of the top 15 nations in quantum computing, backed by national investment and research…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-01T10:18:19Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/turkiyes-largest-quantum-computer-is-an-iqm-radiance.jpg"
   },
   {
    "id": "db541ea8cb9fb575",
@@ -1648,6 +1778,21 @@
    "date": "2026-12-01T09:49:16Z",
    "first_seen": "2026-12-01T11:54:41Z",
    "image": "https://cdn.overlord.media/Dario_Amodei_Anthropic_Tech_Crunch_Disrupt_2023_389710481e.jpg"
+  },
+  {
+   "id": "e7d482451d3dece4",
+   "title": "MIT and Northeastern improve quantum error correction with SOGRAND",
+   "url": "https://quantumzeitgeist.com/science-quantum-error-correction-mit-northeastern/",
+   "summary": "Researchers at MIT and Northeastern University introduced SOGRAND, a faster, more accurate way to fix errors in long, complex quantum computations. In simulations, the new method reduced the error rate in quantum computations by two orders of magnitude, while significantly accelerating the error-correction process.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-01T09:27:39Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/mit-northeastern-improve-quantum-error-correction.png"
   },
   {
    "id": "a5f17e6e2e81e9ca",
@@ -1713,6 +1858,21 @@
    "date": "2026-12-01T09:16:42Z",
    "first_seen": "2026-12-01T11:54:41Z",
    "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1.png?resize=1200,675&key=e28c3de8"
+  },
+  {
+   "id": "ef1ac05b552afd16",
+   "title": "L’Allemagne vérifie si le chiffrement RSA-2048 a été piraté",
+   "url": "https://incyber.org/article/allemagne-verifie-si-chiffrement-rsa-2048-ete-pirate/",
+   "summary": "Une rumeur, relayée notamment par Elon Musk, affirme qu’un laboratoire d’IA serait parvenu à casser ce chiffrement largement utilisé sur Internet. The post L’Allemagne vérifie si le chiffrement RSA-2048 a été piraté appeared first on INCYBER NEWS .",
+   "source": "InCyber",
+   "category": "Actualité cyber",
+   "lang": "fr",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-01T08:31:41Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://incyber.org//wp-content/uploads/2026/10/banners-kubx-1200x300-1.png"
   },
   {
    "id": "f766d59028111129",
@@ -2043,6 +2203,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/wiseqey-wecan-and-the-firm-sealsq-aid-banks.png"
   },
   {
+   "id": "143540896cddbf23",
+   "title": "Mitsubishi Electric unveils 3 steps to scale neutral-atom quantum computers",
+   "url": "https://quantumzeitgeist.com/mitsubishi-electric-quantum-steps-scale-computers/",
+   "summary": "Mitsubishi Electric unveiled a new system for neutral-atom quantum computers, enabling efficient processing of large atom numbers with low latency.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-30T13:06:58Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/mitsubishi-electric-unveils-3-steps-to-scale-neutral.jpg"
+  },
+  {
    "id": "754e557a30c2e388",
    "title": "Riverlane Raises $140 Million in Series D Funding",
    "url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
@@ -2072,6 +2247,21 @@
    "date": "2026-11-30T10:11:21Z",
    "first_seen": "2026-11-30T09:54:48Z",
    "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/11/ia.jpg"
+  },
+  {
+   "id": "2cadcfd4aab6441c",
+   "title": "Digitized Cyclic Annealing on 73-qubit Networks",
+   "url": "https://quantumzeitgeist.com/ibm-digitized-cyclic-annealing-73-qubit/",
+   "summary": "Wireless multi-hop networks utilize a sparse set of representative nodes, formalized as a virtual backbone, to maintain global connectivity. This is modeled as a connected dominating set (CDS) which is NP-hard to compute and requires balancing sparsity, coverage, and connectivity, and here a quantum approach called Digitized Cyclic Annealing is…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-30T09:41:37Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/digitized-cyclic-annealing-73-qubit-networks.jpg"
   },
   {
    "id": "51ed7dfe5f2be8b5",
@@ -2236,6 +2426,21 @@
    ],
    "date": "2026-11-30T05:00:00Z",
    "first_seen": "2026-11-30T09:54:48Z"
+  },
+  {
+   "id": "922197dd9e7c6ca6",
+   "title": "Are We About to Lose Public Key Cryptography?",
+   "url": "https://quantumzeitgeist.com/public-key-cryptography-under-threat/",
+   "summary": "Twenty-one top cryptographers just built a group for handling code breaks, and nobody will say why. Here is what the CIRG launch means for public key cryptography.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-29T19:54:23Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/public-key-cryptography-locked-safe.png"
   },
   {
    "id": "ebe5e9d9e629f2f5",
@@ -2424,8 +2629,8 @@
    "category": "Presse spécialisée",
    "lang": "en",
    "themes": [
-    "Ordinateurs quantiques",
-    "QKD"
+    "QKD",
+    "Ordinateurs quantiques"
    ],
    "date": "2026-11-27T16:09:32Z",
    "first_seen": "2026-11-27T23:20:42Z",
@@ -2478,6 +2683,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/routed-bell-tests-certify-quantum-links-scaled.jpeg"
   },
   {
+   "id": "3ee42b5072860165",
+   "title": "A single quantum round can defeat some position verification protocols",
+   "url": "https://quantumzeitgeist.com/sorbonne-universite-quantum-position-verification-single/",
+   "summary": "The researchers study the role of quantum communication in attacks on quantum position verification. In this work, a QPV protocol is constructed that is provably secure against unentangled attackers restricted to classical communication, but can be perfectly attacked by local operations and a single round of simultaneous quantum communication.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-27T14:08:22Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/single-quantum-round-defeat-position-verification.png"
+  },
+  {
    "id": "f5d3e1c59092fd14",
    "title": "Guest Post: The Encryption Upgrade Needs a Backup Plan",
    "url": "https://thequantuminsider.com/2026/11/27/encryption-upgrade-needs-backup-plan/",
@@ -2502,7 +2722,8 @@
    "category": "Presse spécialisée",
    "lang": "en",
    "themes": [
-    "PQC"
+    "PQC",
+    "QKD"
    ],
    "date": "2026-11-27T12:18:32Z",
    "first_seen": "2026-11-27T14:52:57Z",
@@ -2554,6 +2775,21 @@
    "date": "2026-11-27T09:12:21Z",
    "first_seen": "2026-11-27T14:52:57Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/Britannia-seal-over-Threadneedle-Street-1.png"
+  },
+  {
+   "id": "9740341c4510143e",
+   "title": "Quantum error correction takes centre stage at Leaning Into Fault Tolerance 2027",
+   "url": "https://quantumzeitgeist.com/planckian-quantum-error-correction-takes-centre/",
+   "summary": "Planckian’s LIFT 2027, March 22-26, gathers experts to address the critical challenge of building fault-tolerant quantum computers, focusing on methods to correct qubit errors and scale algorithms.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-27T09:02:09Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-error-correction-takes-centre-stage.png"
   },
   {
    "id": "e9c62b142bae8177",
@@ -2843,6 +3079,21 @@
    "date": "2026-11-26T09:40:04Z",
    "first_seen": "2026-11-26T14:16:48Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/1x3li7tgf6o-1.jpg"
+  },
+  {
+   "id": "166cd89b435adab2",
+   "title": "Quantum attack could break blockchain security in under four hours",
+   "url": "https://quantumzeitgeist.com/ethereum-quantum-attack-blockchain-security-four/",
+   "summary": "Researchers found a quantum computer could break the security of 14 of 15 proof-of-stake blockchains, like Ethereum and Solana, by compromising just 2-18 keys in under four hours.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-11-26T09:00:01Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-attack-blockchain-security-four-hours-scaled.jpeg"
   },
   {
    "id": "f676ad08c151eebe",
@@ -3314,6 +3565,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/hyperentangled-photons-aid-quantum-key-distribution.png"
   },
   {
+   "id": "edc8ea2cfc601f92",
+   "title": "Classical computers match quality of 70-qubit quantum experiment",
+   "url": "https://quantumzeitgeist.com/ibm-qubit-quantum-experiment-70-qubit/",
+   "summary": "Classical computers matched the quality of a recent 70-qubit experiment, even exceeding it on a 64-qubit instance with 314 T gates, achieving 0.908 fidelity.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-25T14:35:43Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/classical-computers-match-quality-of-70-qubit-quantum-scaled.png"
+  },
+  {
    "id": "cb4a621a48d78014",
    "title": "Resource-Aware Deployment of NIST Additional PQC Signatures on Automotive ECUs",
    "url": "https://eprint.iacr.org/2026/3049",
@@ -3331,6 +3597,21 @@
    "first_seen": "2026-11-27T14:52:57Z"
   },
   {
+   "id": "5e78065b13fe81a0",
+   "title": "Microsoft Quantum’s new metrics separate real progress from demos",
+   "url": "https://quantumzeitgeist.com/microsoft-quantum-metrics-separate-real-progress/",
+   "summary": "To make progress in quantum computing, Microsoft Quantum need definitions and clear metrics that evolve as Microsoft Quantum develop new goals. Microsoft Quantum’s definition of a scalable logical qubit—assessed on reliability, scale, capability, and performance—distinguishes developments bringing Microsoft Quantum closer to utility-scale quantum…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-25T12:34:16Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/microsoft-quantums-metrics-separate-real-progress.png"
+  },
+  {
    "id": "361cf3b67d6b97e0",
    "title": "Guest Post: After DeepMind’s RSA Results, The Case For QKD on Critical Links",
    "url": "https://thequantuminsider.com/2026/11/25/guest-post-after-deepminds-rsa-results-the-case-for-qkd-on-critical-links/",
@@ -3345,6 +3626,21 @@
    "date": "2026-11-25T12:27:15Z",
    "first_seen": "2026-11-25T13:35:33Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/Screenshot-2026-11-25-at-7.22.28-AM-1.png"
+  },
+  {
+   "id": "83cebfe416b0210d",
+   "title": "DOE prepares for quantum computers with 10,000-100,000 logical operations by 2028",
+   "url": "https://quantumzeitgeist.com/doe-plans-quantum-computers-10000-100000-logical/",
+   "summary": "The US (DOE) outlines a strategy to prepare for fault-tolerant quantum computers and their integration into the US national scientific computing infrastructure, with the purpose of enabling initial deployment as a scientific tool in 2028 and maturing this capability into the 2030s. DOE should begin preparations for large-scale, fault-tolerant…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-25T11:49:23Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/doe-prepares-for-quantum-computers-with-10000-100000.jpg"
   },
   {
    "id": "b05a3bece1fef2de",
@@ -3571,6 +3867,21 @@
    "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/6835e2f5e0362ae36c2ef682_logical-teleportation-media-preview%20(1).png"
   },
   {
+   "id": "faca350ceeeeebe3",
+   "title": "IonQ to deploy a 256-qubit computer at Cambridge by summer 2027",
+   "url": "https://quantumzeitgeist.com/qubit-computer-ionq-cambridge-256-qubit/",
+   "summary": "University and IonQ collaboration will advance quantum hardware, and a 256-qubit IonQ quantum computer is due to be deployed at the University of Cambridge by summer 2027. The opening of the Centre, which occurred in October 2026, strengthens the UK’s position in quantum research.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-24T18:16:34Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ionq-to-deploy-a-256-qubit-computer-at-scaled.png"
+  },
+  {
    "id": "b96835726736d0b8",
    "title": "Adams Bridge is Falling Down: A New Chosen Ciphertext Side-Channel Attack on the PQC Accelerator",
    "url": "https://eprint.iacr.org/2026/3027",
@@ -3663,6 +3974,50 @@
    "date": "2026-11-24T13:33:45Z",
    "first_seen": "2026-11-24T20:49:36Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/2026-11-24_18-31.png"
+  },
+  {
+   "id": "c4de7690422a7259",
+   "title": "Fewer than one billion Toffoli gates now needed for RSA-2048 factoring",
+   "url": "https://quantumzeitgeist.com/intelligent-quantum-toffoli-gates-rsa-2048/",
+   "summary": "Researchers reduced the quantum resource cost for RSA-2048 factoring, achieving circuits requiring fewer than one billion Toffoli gates.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-11-24T13:23:07Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/fewer-one-billion-toffoli-gates-needed.jpg"
+  },
+  {
+   "id": "bd204c7240360126",
+   "title": "ParityQC, Pasqal and Thales win European defence fund for quantum",
+   "url": "https://quantumzeitgeist.com/neutral-atom-quantum-error-fund-pasqal/",
+   "summary": "Pasqal leads the CoPaNA project, coordinated with ParityQC and Thales Nederland, to advance scalable, fault-tolerant quantum computing for European security and defense. The three-year research project, selected under the European Defence Fund (EDF) 2025 call, combines parity-based error correction with neutral-atom hardware.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-24T13:19:10Z",
+   "first_seen": "2026-12-03T15:22:48Z"
+  },
+  {
+   "id": "4916539625635280",
+   "title": "WolfSSL gains 140-3 validation",
+   "url": "https://quantumzeitgeist.com/wolfcrypt-wolfssl-gains-140-3-validation/",
+   "summary": "wolfCrypt FIPS 140-3 certificate #5041 is now valid through 2030, as FIPS 140-2 sunsets in September 2026. wolfSSL can accelerate system certification to 90 days.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-24T13:10:10Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/wolfssl-gains-140-3-validation.png"
   },
   {
    "id": "4fad0b9fd8434709",
@@ -4040,6 +4395,36 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/arqit-pitches-quantum-safe-encryption-as-a-revenue.jpg"
   },
   {
+   "id": "3feb7c3d72b4ed5b",
+   "title": "Google demonstrates below-threshold error correction",
+   "url": "https://quantumzeitgeist.com/google-quantum-threshold-error-correction/",
+   "summary": "Google Quantum AI has demonstrated Quantum Error Correction (QEC) that surpasses the critical threshold, where errors are reduced by adding qubits.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-24T00:00:00Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/google-threshold-error-correction.png"
+  },
+  {
+   "id": "8a05d52e0684d11b",
+   "title": "Quantum Machines joins IBM Q Network to build a new compiler",
+   "url": "https://quantumzeitgeist.com/quantum-machines-joins-ibm-network-compiler/",
+   "summary": "Quantum Machines is now part of IBM’s Q Network, collaborating on a new compiler to translate programming languages for quantum computers.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-23T21:55:08Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-machines-joins-ibm-q-network-to-build.png"
+  },
+  {
    "id": "f8cd234c429160a7",
    "title": "PQC is now policy, QKD a niche for high-value links",
    "url": "https://quantumzeitgeist.com/nist-pqc-qkd-niche-policy-high/",
@@ -4163,6 +4548,21 @@
    "date": "2026-11-23T08:56:18Z",
    "first_seen": "2026-11-23T12:57:31Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/exequantum-and-sleex-partner-on-ai-for-quantum.jpg"
+  },
+  {
+   "id": "6d5baac021a8870c",
+   "title": "Three parties share a quantum secret using only light and fibre optics",
+   "url": "https://quantumzeitgeist.com/aliro-technologies-three-parties-share-quantum/",
+   "summary": "Researchers demonstrated a quantum communication protocol where a secret is shared among three parties, using only light and fibre optics.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-23T08:56:17Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/three-parties-share-a-quantum-secret-using-only.png"
   },
   {
    "id": "dfe0d6851b5230b4",
@@ -4361,6 +4761,36 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/qsecurity-says-public-key-cryptography-is-the-first.jpg"
   },
   {
+   "id": "708a8233ce109408",
+   "title": "Amazon S3 stores less than a thousandth of the data a quantum attack needs",
+   "url": "https://quantumzeitgeist.com/amazon-braket-quantum-attack-needs-stores/",
+   "summary": "Even a theoretical cryptanalysis attack requiring 2^80 memory—roughly 1 trillion terabytes— vastly exceeds Amazon S3’s hundreds of exabytes, as of March 2026.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-11-23T00:00:00Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/amazon-s3-stores-less-thousandth-data.png"
+  },
+  {
+   "id": "d7cae19af0cd6988",
+   "title": "A new quantum chip design cuts external control lines to a constant few",
+   "url": "https://quantumzeitgeist.com/stanford-university-quantum-chip-design-cuts/",
+   "summary": "A new fault-tolerant quantum processor architecture minimizes external control lines to a constant few, a significant improvement over designs scaling with qubit number.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-22T21:33:05Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-chip-design-cuts-external-control.png"
+  },
+  {
    "id": "422f90d0c439c301",
    "title": "Ljubljana researchers propose receiver-side phase randomization confirmation in time-bin QKD.",
    "url": "https://quantumzeitgeist.com/receiver-side-phase-randomization-ljubljana-time/",
@@ -4433,6 +4863,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/293kbps-key-rate-100km-using-integrated.jpg"
   },
   {
+   "id": "c3ae0b963abf7a40",
+   "title": "Quantum and classical computing need integrated testing, DOE says",
+   "url": "https://quantumzeitgeist.com/doe-quantum-classical-computing-need-integrated/",
+   "summary": "The United States Department of Energy (DOE) invites public comment on its Request for Information regarding national needs for a cryogenic testbed and a testbed for integrating quantum computing and quantum technologies with classical high-performance computing (HPC) assets. DOE seeks input to guide strategic planning for a testbed supporting…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-21T10:26:45Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-classical-computing-need-integrated-testing.png"
+  },
+  {
    "id": "441abb28c17c4328",
    "title": "Quantum key distribution could gain 6dB from multiple antennas",
    "url": "https://quantumzeitgeist.com/arxiv-quantum-key-distribution-gain-6db/",
@@ -4464,6 +4909,21 @@
    "first_seen": "2026-11-23T03:11:27Z"
   },
   {
+   "id": "dfb606c49cbfc0e7",
+   "title": "Infleqtion’s Sqale entangles 30 logical qubits with 80 Atoms",
+   "url": "https://quantumzeitgeist.com/infleqtion-sqale-entangles-logical-qubits-atoms/",
+   "summary": "Infleqtion’s Sqale quantum computer recently entangled 30 logical qubits using 80 physical qubits, hitting a 2026 milestone early.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-20T20:31:59Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/infleqtions-sqale-entangles-30-logical-qubits-with-80.jpg"
+  },
+  {
    "id": "b5cb3a75947ab562",
    "title": "MIKE for Beginners",
    "url": "https://eprint.iacr.org/2026/2967",
@@ -4476,6 +4936,21 @@
    ],
    "date": "2026-11-20T20:16:03Z",
    "first_seen": "2026-11-23T03:11:27Z"
+  },
+  {
+   "id": "54261e57b58e5b44",
+   "title": "Quantum Autoencoder on Tianyan176 Searches for New Physics",
+   "url": "https://quantumzeitgeist.com/liaoning-normal-tianyan176-quantum-computer-searches/",
+   "summary": "A quantum autoencoder is applied to search for new physics (NP) in the tri-photon process μ^ + μ^- → γγγ at muon colliders, using a six-qubit circuit on the Tianyan176 quantum computer. Results demonstrate the hardware-implemented quantum autoencoder effectively discriminates NP signals from the Standard Model (SM) background.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-20T16:48:34Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-autoencoder-tianyan176-searches-physics.png"
   },
   {
    "id": "1821ec3d115bdc6e",
@@ -4834,6 +5309,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/intel-boosts-post-quantum-crypto-performance-on-its.png"
   },
   {
+   "id": "ef92f315bfaa14b3",
+   "title": "A passive quantum network achieves a record 19.48 Mbps key rate per user",
+   "url": "https://quantumzeitgeist.com/shanghai-jiao-19-48-mbps-key-rate/",
+   "summary": "Researchers achieved a fully-passive quantum access network delivering a key rate of 19.48 Mbps per user, a new record.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-19T22:24:03Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/a-passive-quantum-network-achieves-a-record-1948-scaled.jpg"
+  },
+  {
    "id": "4bfa5d9647b6abd7",
    "title": "Quantum Computing Roadmap Signals Effort on Error Correction",
    "url": "https://quantumzeitgeist.com/ionq-quantum-computing-roadmap-office-science/",
@@ -5144,6 +5634,21 @@
    "first_seen": "2026-11-22T17:26:41Z"
   },
   {
+   "id": "7d35def5fcc26c38",
+   "title": "Air-gapped AI estates need on-site quantum entropy, says Qrypt",
+   "url": "https://quantumzeitgeist.com/quantum-entropy-air-gapped-estates-qrypt/",
+   "summary": "AI estates—pipelines of data, weights, and traffic—demand keys without latency, and air-gapped systems require an on-site source of true randomness, like Qrypt’s BLAST, to generate that critical entropy.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-19T00:00:00Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/air-gapped-ai-estates-need-on-site-quantum.png"
+  },
+  {
    "id": "c4bbed1423022d53",
    "title": "Anonymous C2PA: Feasibility of Large-Scale Anonymous Image Provenance",
    "url": "https://eprint.iacr.org/2026/2939",
@@ -5171,6 +5676,36 @@
    "date": "2026-11-18T22:10:12Z",
    "first_seen": "2026-11-19T00:45:03Z",
    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/photonic-quantum-compu.jpg"
+  },
+  {
+   "id": "f4d6fddd5d4809f5",
+   "title": "Light-based quantum computer may reveal which resources boost its power.",
+   "url": "https://quantumzeitgeist.com/paderborn-university-light-based-quantum-computer/",
+   "summary": "Paderborn University researchers are using Germany’s first scalable photonic quantum computer, a ‘Gaussian Boson Sampler’, to pinpoint which quantum resources boost performance.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-18T22:01:24Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/light-based-quantum-computer-may-reveal-which-resources.jpg"
+  },
+  {
+   "id": "87d2e1b5a4bce74b",
+   "title": "Alice & Bob doubles logical qubit target to 200 by 2030",
+   "url": "https://quantumzeitgeist.com/logical-qubit-alice-bob-doubles/",
+   "summary": "Alice & Bob targets 200 logical qubits by 2030, double its previous target, with Carbon, built from 3,600 physical cat qubits. Cat qubits provide an efficient path to fault tolerance, suppressing quantum error at the hardware level.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-18T22:00:52Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/alice-bob-doubles-logical-qubit-target-to-200-1.png"
   },
   {
    "id": "6854078ddf792ddd",
@@ -5230,6 +5765,21 @@
    "date": "2026-11-18T17:03:12Z",
    "first_seen": "2026-11-18T18:46:27Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/2026-11-18_22-01.png"
+  },
+  {
+   "id": "14841c9129f4a3bd",
+   "title": "Logical qubits teleported with 41 physical qubits",
+   "url": "https://quantumzeitgeist.com/eth-zurich-logical-qubits-teleported-physical/",
+   "summary": "Researchers successfully teleported quantum information encoded in logical qubits, a key step toward fault-tolerant quantum computing, using 41 physical qubits.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-18T15:16:18Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/logical-qubits-teleported-41-physical.jpg"
   },
   {
    "id": "3193f7748d17b927",
@@ -5398,6 +5948,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/qmill-nokia-telia-test-quantum-encryption-on-a.webp"
   },
   {
+   "id": "b414af48f6574f00",
+   "title": "Saxon Q launches Quantum Watchdog to halt failing quantum computers",
+   "url": "https://quantumzeitgeist.com/leipzig-saxon-q-quantum-watchdog-halt/",
+   "summary": "SAXON Q announced Quantum Watchdog, a patented system monitoring quantum computers for failures.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-18T10:15:13Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/saxon-q-quantum-watchdog-halt-failing-1.jpg"
+  },
+  {
    "id": "bd34b11b182fe880",
    "title": "How ACME and ARI support Google’s quantum-resistant PKI | DigiCert",
    "url": "https://www.digicert.com/blog/how-google-is-using-acme-and-ari",
@@ -5410,6 +5975,21 @@
    ],
    "date": "2026-11-18T09:49:17Z",
    "first_seen": "2026-11-18T09:59:56Z"
+  },
+  {
+   "id": "e673270aca859c9c",
+   "title": "Q-CTRL sets three records for magic states on IBM quantum chips",
+   "url": "https://quantumzeitgeist.com/q-ctrl-magic-states-ibm-quantum/",
+   "summary": "Q-CTRL set three performance records cultivating record-fidelity magic states on the publicly accessible IBM Quantum Nighthawk processor, delivering 10x lower state error. This work demonstrates a clear path to efficient magic-state factories for large-scale fault-tolerant quantum computing, a process critical for universal algorithms.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-18T09:24:10Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/q-ctrl-three-records-magic-states.png"
   },
   {
    "id": "d5475313892efc02",
@@ -5605,6 +6185,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/rethink-entropic-uncertainty-boost-quantum-key.png"
   },
   {
+   "id": "bd2d632810111b69",
+   "title": "Hollow-core fiber sends quantum keys and data over 18km link",
+   "url": "https://quantumzeitgeist.com/china-mobile-hollow-core-fiber-quantum/",
+   "summary": "Researchers sent entanglement-based keys and data over an 18-km link using hollow-core fiber, achieving 10.56 kbps.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-11-17T22:22:33Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/hollow-core-fiber-sends-quantum-keys-and-data.jpg"
+  },
+  {
    "id": "3ca1b1a1302151a6",
    "title": "QEncrypt adds quantum-safe encryption for photos on iPhone and Android",
    "url": "https://quantumzeitgeist.com/quantum-safe-encryption-qencrypt-adds-iphone/",
@@ -5665,6 +6260,36 @@
    "date": "2026-11-17T15:40:15Z",
    "first_seen": "2026-11-17T19:44:52Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/Saxon.jpg"
+  },
+  {
+   "id": "a910fdb835f397e5",
+   "title": "Poland’s Poznań Supercomputing Center unveils first EuroHPC quantum computer at Supercomputing ’26",
+   "url": "https://quantumzeitgeist.com/pcss-polands-poznan-quantum-poland-supercomputing/",
+   "summary": "Poland’s Poznań Supercomputing Center unveils PIAST-Q, its first EuroHPC quantum computer at Supercomputing '26.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-17T15:01:05Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/polands-poznan-supercomputing-center-unveils-first-eurohpc-quantum.png"
+  },
+  {
+   "id": "22c54aad93207ae3",
+   "title": "IQM offers upgrade path to over 1,000 qubits for quantum customers",
+   "url": "https://quantumzeitgeist.com/iqm-offers-upgrade-path-1000-qubits/",
+   "summary": "IQM unveils Halocene upgrade program at SC26, creating a path to over 1,000 qubits while accelerating integration with AI-based applications. IQM Halocene, the company’s error-correction product line, offers an upgrade path from the 150-qubit system of today to the over 1,000-qubit system of the future.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-17T14:55:18Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/iqm-offers-upgrade-path-to-over-1000-qubits.jpg"
   },
   {
    "id": "ef7b9cd3a5f35516",
@@ -5801,6 +6426,21 @@
    "first_seen": "2026-11-17T11:02:08Z"
   },
   {
+   "id": "aca4c14d702a9457",
+   "title": "QuiX Quantum wins national mission to build 100+ qubit computer",
+   "url": "https://quantumzeitgeist.com/quix-quantum-win-qubit-wins-computer/",
+   "summary": "QuiX Quantum secured funding for a national mission to build a 100+ qubit photonic quantum computer, partnering with nine Dutch organizations.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-11-17T09:33:06Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quix-quantum-wins-national-mission-to-build-100-scaled.jpg"
+  },
+  {
    "id": "8de4dcd0505a4c74",
    "title": "NIST warns quantum computers threaten encryption, security teams prepare now",
    "url": "https://quantumzeitgeist.com/nist-partnership-quantum-warns-computers-encryption/",
@@ -5842,8 +6482,8 @@
    "category": "Presse spécialisée",
    "lang": "en",
    "themes": [
-    "PQC",
     "QKD",
+    "PQC",
     "Menace quantique"
    ],
    "date": "2026-11-17T09:01:30Z",
@@ -6151,6 +6791,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/ionq-idemia-validate-quantum-key-distribution-1.png"
   },
   {
+   "id": "b7bfab9c010c5598",
+   "title": "IBM shows quantum and HPC integration at SC26 conference",
+   "url": "https://quantumzeitgeist.com/quantum-hpc-ibm-integration-sc26/",
+   "summary": "At SC26 in Chicago, IBM and partners show how quantum computers are integrating into workflows and tools that the supercomputing workforce already runs. IBM and partners are bringing new progress on integrating highly performant quantum hardware with classical HPC, and access for researchers at the International Conference for High Performance…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-16T22:29:50Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ibm-quantum-hpc-integration-sc26-conference.jpg"
+  },
+  {
    "id": "8fd8349fb2d6f891",
    "title": "Splendor Labs launches wallet, eyes global quantum security market",
    "url": "https://quantumzeitgeist.com/splendor-labs-quantum-wallet-eyes-security/",
@@ -6181,6 +6836,21 @@
    "date": "2026-11-16T19:13:17Z",
    "first_seen": "2026-11-17T02:25:08Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/crypto-agility-scores-could-improve-with-clearer-measurement-standards-a-study-f-scaled.jpeg"
+  },
+  {
+   "id": "d9d3c342cd4c95b9",
+   "title": "NVIDIA, IBM and Fermi lab join forces on quantum codesign platform",
+   "url": "https://quantumzeitgeist.com/quantum-codesign-platform-nvidia-ibm-fermi/",
+   "summary": "NVIDIA announces collaboration with IBM and Fermi National Accelerator Laboratory to launch a quantum classical codesign platform, plus error correction breakthrough, to advance research. NVIDIA DGX B200 systems will connect with IBM quantum computers, including IBM Quantum Nighthawk, to help scale quantum computers and explore scientific…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-16T18:03:16Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nvidia-ibm-and-fermi-lab-join-forces-on.jpg"
   },
   {
    "id": "e0c539e86c06ae64",
@@ -6227,6 +6897,21 @@
    "date": "2026-11-16T16:30:50Z",
    "first_seen": "2026-11-16T18:56:58Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/2026-11-16_21-30.png"
+  },
+  {
+   "id": "ca758cec19fd428b",
+   "title": "Fermilab, IBM and NVIDIA plan quantum computing co-design platform",
+   "url": "https://quantumzeitgeist.com/quantum-computing-co-design-fermilab-nvidia/",
+   "summary": "Fermilab, IBM and NVIDIA plan modular quantum computing co-design platform to advance scientific discovery. The U.S. Department of Energy’s Fermi National Accelerator Laboratory, IBM and NVIDIA intend to collaborate on the platform aimed at accelerating the development of scalable, fault-tolerant quantum computers for scientific discovery.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-16T16:28:48Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/fermilab-ibm-nvidia-plan-quantum-computing-scaled.png"
   },
   {
    "id": "ffb7a999c8b22224",
@@ -6318,6 +7003,36 @@
    "date": "2026-11-16T15:24:52Z",
    "first_seen": "2026-11-16T18:56:58Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/exequantum-yirigaa-quantum-safe-cryptography-rollout.png"
+  },
+  {
+   "id": "9029b222be7a8d94",
+   "title": "Quantum X Labs Achieves 99.93% Data Recovery in Qatacomb",
+   "url": "https://quantumzeitgeist.com/quantum-x-labs-99-93-data-recovery/",
+   "summary": "Quantum X Labs achieved 99.93% data recovery in Qatacomb validation, using IonQ’s hardware noise model.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-16T15:06:11Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-x-labs-achieves-9993-data-recovery-in.png"
+  },
+  {
+   "id": "d1fadcdb15dad87d",
+   "title": "Starknet.io urges Bitcoin to prepare for quantum attacks now",
+   "url": "https://quantumzeitgeist.com/starknetio-urges-bitcoin-prepare-quantum/",
+   "summary": "Eli Ben-Sasson of Starknet.io is urging the Bitcoin community to accelerate preparations for quantum attacks, citing a potential threat before the next US president’s inauguration.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-11-16T14:58:55Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/starknetio-urges-bitcoin-prepare-quantum-attacks-scaled.jpeg"
   },
   {
    "id": "ff5cf57d7be24a7a",
@@ -6625,6 +7340,36 @@
    "first_seen": "2026-11-19T07:58:46Z"
   },
   {
+   "id": "a621e226daf28701",
+   "title": "Key relay could match secure network codes for two terminals using scalar linearity",
+   "url": "https://quantumzeitgeist.com/key-relay-protocols-secure-network-coding-comparison/",
+   "summary": "Key relay over a ternary field can resist attack by three perfectly matched eavesdroppers, yet no equivalent linear secure network coding scheme exists to distribute an equally sized secret. This demonstrates a clear advantage for key relay protocols on specific graph structures and fields, challenging long-held assumptions about their…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-15T22:05:00Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/key-relay-could-match-secure-network-codes-for-two-terminals-using-scalar-linear.png"
+  },
+  {
+   "id": "8401c900a0174304",
+   "title": "Quantum entanglement may still be verified despite unpredictable measurements",
+   "url": "https://quantumzeitgeist.com/quantum-entanglement-bell-nonlocality-measurement-verification/",
+   "summary": "Revealing Bell nonlocality previously demanded repeating physical measurements, an assumption now overturned. This work demonstrates violation of a Bell inequality while measuring each entangled photon pair just once per setting, unlike prior methods requiring exact reproducibility or multiple copies. The finding broadens real-world applications…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-15T20:05:42Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-entanglement-may-still-be-verified-despite-unpredictable-measurements.png"
+  },
+  {
    "id": "aecc7ed50d08bc3b",
    "title": "Philippines Manila Team finds quantum eavesdropping detection may not settle after twenty rounds",
    "url": "https://quantumzeitgeist.com/quantum-key-distribution-adaptive-eavesdropping-detection-limit/",
@@ -6713,6 +7458,35 @@
    ],
    "date": "2026-11-14T22:28:42Z",
    "first_seen": "2026-11-19T07:58:46Z"
+  },
+  {
+   "id": "caf52c8061ad345b",
+   "title": "A [[30,6,5]] code may allow quantum experiments to scale up faster",
+   "url": "https://quantumzeitgeist.com/riken-quantum-code-allow-experiments/",
+   "summary": "High-rate and large-distance quantum codes are expected to make fault-tolerant quantum computing more efficient, and the authors propose a fault-tolerant encoder for a [[30,6,5]] symplectic double code. This code’s compactness, in addition to its high encoding rate, allows for early experimental realization, potentially offering a step toward…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-14T09:30:16Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/a-3065-code-may-allow-quantum-experiments-to.jpg"
+  },
+  {
+   "id": "ad70f49eb0014948",
+   "title": "Atom Computing Says it secures $100 million to build fault-tolerant quantum computers",
+   "url": "https://quantumzeitgeist.com/atom-computing-fault-tolerant-100-million/",
+   "summary": "Atom Computing finalized a $100 million U.S. Department of Commerce R&D award to accelerate the development of fault-tolerant, utility-scale quantum computers. Funding will advance the commercialization of logical-qubit quantum computers and strengthen U.S. leadership in quantum technology.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-14T09:14:42Z",
+   "first_seen": "2026-12-03T15:22:48Z"
   },
   {
    "id": "f73cd3efe76c29df",
@@ -7207,6 +7981,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/ionq-inc-team-separates-public-encryption-from-hard-problems.jpeg"
   },
   {
+   "id": "8310656f7b671af1",
+   "title": "AMD CPUs, GPUs will power PsiQuantum’s quantum computing platform",
+   "url": "https://quantumzeitgeist.com/amd-cpus-gpus-power-psiquantum-computing/",
+   "summary": "PsiQuantum and AMD announced an expanded strategic partnership to co-design the computing infrastructure for utility-scale, fault-tolerant quantum computers and hybrid applications combining quantum, high-performance, and AI computing. The collaboration includes AMD CPUs, GPUs, adaptive computing, and software with PsiQuantum’s silicon photonics…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-12T17:46:37Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/amd-cpus-gpus-will-power-psiquantums-quantum-computing.png"
+  },
+  {
    "id": "5294955d0f39f2c5",
    "title": "Cockpit launches quantum hybrid key sealing under BSI standards",
    "url": "https://quantumzeitgeist.com/bsi-cockpit-quantum-hybrid-key-sealing/",
@@ -7221,6 +8010,21 @@
    "date": "2026-11-12T17:40:48Z",
    "first_seen": "2026-11-12T19:10:25Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/cockpit-launches-quantum-hybrid-key-sealing-under-bsi-1-scaled.jpg"
+  },
+  {
+   "id": "3e2a924da10e29a1",
+   "title": "Pasqal and CNRS open joint lab to advance neutral-atom qubits",
+   "url": "https://quantumzeitgeist.com/neutral-atom-qubits-pasqal-cnrs-joint/",
+   "summary": "Pasqal & CNRS launched AtomIQ-Lab to advance physics challenges in quantum computing, like preserving atom coherence for improved neutral-atom QPUs.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-12T16:35:45Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/pasqal-cnrs-joint-lab-advance-neutral.png"
   },
   {
    "id": "b885cd0dc500ab33",
@@ -7696,6 +8500,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/swedish-fibre-links-pass-month-long.png"
   },
   {
+   "id": "c25cc217f98847bb",
+   "title": "GKP qubits could extend secure quantum communication over 1000km distances",
+   "url": "https://quantumzeitgeist.com/nanjing-posts-gkp-qubits-extend-quantum/",
+   "summary": "Researchers propose a secure communication protocol using Gottesman-Kitaev-Preskill (GKP) qubits, potentially extending transmission distances beyond 1000km with 23 dB squeezing.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-10T18:16:23Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/gkp-qubits-could-extend-secure-quantum-communication-over.png"
+  },
+  {
    "id": "e450f098d9ca8877",
    "title": "QuEra, Harvard and Anthropic Use AI to Reduce Quantum Circuit Resource Requirements",
    "url": "https://thequantuminsider.com/2026/11/10/quera-harvard-anthropic-ai-quantum-circuit-resource-requirements/",
@@ -7709,6 +8528,21 @@
    "date": "2026-11-10T18:10:47Z",
    "first_seen": "2026-11-10T21:26:42Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/2026-11-10_23-09.png"
+  },
+  {
+   "id": "f2caffb966cbfd1b",
+   "title": "QuiX Quantum wins mission to build 100+ qubit photonic computer",
+   "url": "https://quantumzeitgeist.com/qubit-quix-quantum-win-wins-photonic/",
+   "summary": "QuiX Quantum secured a mission to build a 100+ qubit photonic computer, addressing key scaling challenges.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-11-10T15:04:03Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quix-quantum-wins-mission-100-qubit.png"
   },
   {
    "id": "42124e67bea19a36",
@@ -7755,6 +8589,51 @@
    ],
    "date": "2026-11-10T12:51:41Z",
    "first_seen": "2026-11-13T07:07:49Z"
+  },
+  {
+   "id": "1575ea9c32118bfc",
+   "title": "Researchers speed up attacks on isogeny-based quantum money",
+   "url": "https://quantumzeitgeist.com/asiacrypt24-isogeny-based-quantum-money-speed/",
+   "summary": "Researchers detail a new attack on quantum money schemes using elliptic curves, specifically those built on class group actions—achieving a $O(\\log^4p)$ speedup over brute force.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-11-10T11:47:27Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/speed-up-attacks-isogeny-based-quantum.png"
+  },
+  {
+   "id": "9cfd302dac80f630",
+   "title": "New Energy body funds Institute’s quantum-HPC platform with Quantinuum computer",
+   "url": "https://quantumzeitgeist.com/riken-quantinuum-computer-energy-body-funds/",
+   "summary": "Quantinuum and RIKEN expanded their partnership to advance quantum-AI hybrid supercomputing in Japan, following an upgrade to Quantinuum’s Reimei quantum computer to its H2 system. This upgrade enhances RIKEN’s hybrid quantum-HPC platform and enables research across electronics, energy, and life sciences.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-10T10:42:35Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/energy-body-funds-institutes-quantum-hpc.jpeg"
+  },
+  {
+   "id": "7935ef5c0fb58fc8",
+   "title": "UC Santa Barbara quantum protocol verifies statements with small contributions",
+   "url": "https://quantumzeitgeist.com/california-santa-quantum-protocol-verifies-statements/",
+   "summary": "UC Santa Barbara’s QUASI protocols enable groups to produce a publicly verifiable attestation of a pre-validated statement, leveraging hashing and error correction.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-10T10:27:05Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/uc-santa-barbara-quantum-protocol-verifies-scaled.jpeg"
   },
   {
    "id": "3e12a75216877618",
@@ -7976,6 +8855,21 @@
    "first_seen": "2026-11-10T15:37:51Z"
   },
   {
+   "id": "80a41168088abdb0",
+   "title": "pQCee wins second CyberCall award to test quantum attack exposure",
+   "url": "https://quantumzeitgeist.com/pqcee-win-quantum-wins-second-cybercall/",
+   "summary": "Singapore’s pQCee secured its second CyberCall award since 2023, advancing its Quantum Red Teaming Platform.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-11-10T00:00:00Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/pqcee-wins-second-cybercall-award-to-test-quantum.webp"
+  },
+  {
    "id": "3d5b8db4072c192f",
    "title": "Researchers Unlock QKD Security with Any Entangled State",
    "url": "https://quantumzeitgeist.com/quantum-key-distribution-any-entangled-state-security/",
@@ -8095,6 +8989,7 @@
    "lang": "en",
    "themes": [
     "PQC",
+    "QKD",
     "Normes & politiques"
    ],
    "date": "2026-11-09T17:46:12Z",
@@ -8130,6 +9025,21 @@
    "date": "2026-11-09T17:09:18Z",
    "first_seen": "2026-11-10T00:06:18Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/framework-visualises-qkd-algorithms-communication.png"
+  },
+  {
+   "id": "acd20a24f3e4130b",
+   "title": "Quantum X Labs cuts decoding failures by 20% on IBM chips",
+   "url": "https://quantumzeitgeist.com/decoding-failures-ibm-chips-20-percent/",
+   "summary": "Quantum X Labs achieved up to 20% fewer logical decoding failures on IBM quantum processors, improving error correction.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-09T16:46:09Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-x-labs-cuts-decoding-failures.png"
   },
   {
    "id": "1894dbbdf6448682",
@@ -8414,6 +9324,21 @@
    "first_seen": "2026-11-11T22:44:01Z"
   },
   {
+   "id": "a03db09dd600e633",
+   "title": "Researchers Bound Violations of Information Causality Principles",
+   "url": "https://quantumzeitgeist.com/information-causality-principle-violation-characterization/",
+   "summary": "Previously reliant on complex multi-step checks, bounding nonlocal correlations now hinges on verifying simpler, single-instance violations. This work generalizes existing methods to derive fundamental limits, like the Tsirelson boundary, while demonstrating any information causality breach can be detected using channels of vanishingly small…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-08T15:45:00Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-bound-violations-of-information-causality-principles.jpeg"
+  },
+  {
    "id": "230568518c14d8d6",
    "title": "Threshold Batched Attribute-Based Encryption from Succinct LWE",
    "url": "https://eprint.iacr.org/2026/2822",
@@ -8600,6 +9525,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/spoqc-mission-tests-cv-payload-transmitter.png"
   },
   {
+   "id": "2382c28c90cb6c6d",
+   "title": "Rank-based search certifies quantum code distances at scale",
+   "url": "https://quantumzeitgeist.com/ibm-quantum-code-distances-rank-based/",
+   "summary": "Code and circuit distances characterize how strongly quantum error correction suppresses logical errors and guide code comparisons, schedule choices and resource estimates. The authors certify distances for codes with up to 31,200 qubits and for memory circuits with up to 8× 10^5 fault mechanisms, identifying overestimated distances in 10 recent…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-06T20:36:17Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/rank-based-search-certifies-quantum-code.png"
+  },
+  {
    "id": "044b32c5acbe33d5",
    "title": "Actively Secure PIR from Verifiable Linear Relations over Rings",
    "url": "https://eprint.iacr.org/2026/2804",
@@ -8674,6 +9614,21 @@
    ],
    "date": "2026-11-06T11:57:20Z",
    "first_seen": "2026-11-10T00:06:18Z"
+  },
+  {
+   "id": "c7fe732f3fbcdaba",
+   "title": "Hong Kong physicists extend passive security to quantum conferences",
+   "url": "https://quantumzeitgeist.com/hong-kong-physicists-extend-passive-security/",
+   "summary": "Researchers from the University of Hong Kong, including Jinjie Li and H.F.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-06T10:48:48Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/hong-kong-physicists-extend-passive-security-to-quantum-scaled.jpg"
   },
   {
    "id": "dc7d1807cec0cb26",
@@ -9028,9 +9983,9 @@
    "lang": "en",
    "themes": [
     "PQC",
+    "Menace quantique",
     "Normes & politiques",
-    "QKD",
-    "Menace quantique"
+    "QKD"
    ],
    "date": "2026-11-06T00:00:00Z",
    "first_seen": "2026-11-18T01:53:03Z",
@@ -9129,6 +10084,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/quanticoat-project-funds-technologies-at-the-center-for.jpg"
   },
   {
+   "id": "90e49bc60ebc2492",
+   "title": "QuiX Quantum launches Bia cloud service for quantum computing access",
+   "url": "https://quantumzeitgeist.com/quix-quantum-bia-cloud-service-access/",
+   "summary": "QuiX Quantum’s Bia Quantum Cloud Computing Service is now available, offering immediate access to quantum computing for businesses and research.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-05T15:44:51Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quix-quantum-bia-cloud-service-computing.png"
+  },
+  {
    "id": "ed909e9f7d555c25",
    "title": "Majorana qubits explained: The Quantum Kid goes inside Microsoft’s quantum lab",
    "url": "https://thequantuminsider.com/2026/11/05/majorana-qubits-explained-the-quantum-kid-goes-inside-microsofts-quantum-lab/",
@@ -9156,6 +10126,36 @@
    ],
    "date": "2026-11-05T14:51:05Z",
    "first_seen": "2026-11-09T15:58:16Z"
+  },
+  {
+   "id": "ac431f97e3b7c15a",
+   "title": "FCA invites firms to join the Quantum Experimentation Group’s quantum experimentation group",
+   "url": "https://quantumzeitgeist.com/qeg-quantum-experimentation-fca-invites-firms/",
+   "summary": "The FCA is inviting firms, quantum computing providers, and research labs to participate in the Quantum Experimentation Group (QEG) which will explore quantum computing applications in financial services. The initiative, open for expressions of interest, will launch in Q1 2027 and aims to help firms understand the benefits of quantum computing…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-05T14:46:38Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/fca-invites-firms-to-join-the-quantum-experimentation.jpg"
+  },
+  {
+   "id": "817f96cd6006cdad",
+   "title": "A 48-qubit code supports fully addressable quantum phase control",
+   "url": "https://quantumzeitgeist.com/singapore-qubit-code-supports-48-qubit/",
+   "summary": "Researchers detail a new code, leveraging 48 qubits, for improved fully addressable quantum phase control.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-05T14:45:32Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/48-qubit-code-supports-fully-addressable.png"
   },
   {
    "id": "07bdc61358d0b01e",
@@ -9567,6 +10567,7 @@
    "lang": "en",
    "themes": [
     "PQC",
+    "QKD",
     "Menace quantique"
    ],
    "date": "2026-11-04T16:53:20Z",
@@ -9633,6 +10634,36 @@
    "date": "2026-11-04T13:09:51Z",
    "first_seen": "2026-11-04T17:42:34Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/2026-11-04_18-08.png"
+  },
+  {
+   "id": "1e98a29b81b5960a",
+   "title": "A quantum advantage may need two-qubit gates with 10^(-6) error rates",
+   "url": "https://quantumzeitgeist.com/tcg-crest-two-qubit-gates-10/",
+   "summary": "Achieving quantum advantage with spin SYK-dot chains of 15-21 qubits demands high-fidelity performance, requiring two-qubit error rates of order 10^(-6) for even a single Trotter step.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-04T13:06:30Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-advantage-need-two-qubit-gates.png"
+  },
+  {
+   "id": "1205f314854ecd08",
+   "title": "Qarakal Quantum to detail modular quantum computer in Cannes",
+   "url": "https://quantumzeitgeist.com/qarakal-quantum-modular-computer-detail-cannes/",
+   "summary": "Qarakal Quantum will present a modular, von Neumann–like fault-tolerant quantum computer architecture at the World Quantum Cannes Festival in Cannes, France. The company’s Pangaea quantum computer architecture utilizes a quantum bus to connect modules, enabling a scalable approach to fault tolerance.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-04T13:06:28Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/qarakal-quantum-to-detail-modular-quantum-computer-in.jpg"
   },
   {
    "id": "1df3a43e0853cd59",
@@ -9973,7 +11004,7 @@
    "title": "Gix Internet backs Quantum X Labs’ encryption advance",
    "url": "https://quantumzeitgeist.com/quantum-x-encryption-gix-internet-backs/",
    "summary": "Gix Internet announced that Quantum X Labs, in which Gix holds approximately 13% (2,818,585 shares), reported the first demonstration of its Qatacomb quantum encryption scheme on commercial quantum hardware, specifically an IBM Quantum Heron r2 processor. In the demonstration, the intended recipient reconstructed an encrypted image, while an…",
-   "source": "Quantum Zeitgeist – cryptographie",
+   "source": "Quantum Zeitgeist – informatique quantique",
    "category": "Presse spécialisée",
    "lang": "en",
    "themes": [
@@ -10340,6 +11371,21 @@
    "first_seen": "2026-11-05T09:56:05Z"
   },
   {
+   "id": "348a679f45b51417",
+   "title": "Korea Institute’s Hangang system will link to a quantum computer next year",
+   "url": "https://quantumzeitgeist.com/kisti-quantum-computer-next-year-korea/",
+   "summary": "South Korea’s sixth national supercomputer, Hangang, has entered full operation at the Korea Institute of Science and Technology Information (KISTI) headquarters in Daejeon. The government plans to link Hangang with a quantum computer in the first half of next year, building a hybrid computing system.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-02T16:23:11Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/korea-institutes-hangang-system-will-link-to-a-1.jpg"
+  },
+  {
    "id": "64e87a37b985c492",
    "title": "Efficient Polynomial Multiplier Architectures for ML-KEM on Resource-Constrained FPGAs",
    "url": "https://eprint.iacr.org/2026/2726",
@@ -10354,6 +11400,36 @@
    ],
    "date": "2026-11-02T15:54:46Z",
    "first_seen": "2026-11-05T09:56:05Z"
+  },
+  {
+   "id": "03cf3d52c07219c9",
+   "title": "Quantum computers could learn from few cancer patients and prediction accuracy hits 94%",
+   "url": "https://quantumzeitgeist.com/florida-atlantic-quantum-computers-cancer/",
+   "summary": "FAU researchers found that D-Wave’s quantum computers achieved 94.31% accuracy in simulations, demonstrating how these systems can learn from limited lung cancer data.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-02T15:26:32Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/xrays-scaled.jpg"
+  },
+  {
+   "id": "3935546ff773e8db",
+   "title": "Pauli measurements reduce overhead for non-stabilizer quantum states",
+   "url": "https://quantumzeitgeist.com/arxiv-pauli-measurements-reduce-overhead-non/",
+   "summary": "Yi Li, et al. show how parallel local Pauli measurements can bound fidelity for non-stabilizer states, reducing overhead for up to 500 qubits.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-02T14:57:08Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/pauli-measurements-reduce-overhead-non-stabilizer.png"
   },
   {
    "id": "6a75c502587302ac",
@@ -10433,6 +11509,21 @@
    "date": "2026-11-02T13:24:22Z",
    "first_seen": "2026-11-02T19:49:23Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/2026-11-02_18-23.png"
+  },
+  {
+   "id": "189b2a834707f405",
+   "title": "Researchers Derive Related-Key Bound for Secure Digital Signatures",
+   "url": "https://quantumzeitgeist.com/quantum-digital-signatures-related-key-bound-derivation/",
+   "summary": "Can digital signatures be secured without trusting the devices creating them? This work demonstrates they can, achieving verifiable multi-bit message transmission across city-wide distances using a new framework for device-independent quantum digital signatures. It extends previous forgery boundaries while moving beyond stand-alone protocols…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-11-02T13:14:40Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-derive-related-key-bound-for-secure-digital.png"
   },
   {
    "id": "18881d41f09a0a61",
@@ -10795,6 +11886,21 @@
    "first_seen": "2026-11-04T09:23:06Z"
   },
   {
+   "id": "642ca0d0c413f531",
+   "title": "Researchers Bound Security of Quantum Keys with Cloning Attacks",
+   "url": "https://quantumzeitgeist.com/quantum-key-distribution-cloning-attack-security-analysis/",
+   "summary": "Entangled pairs passing standard quantum security checks, Bell inequality violation and low Quantum Bit Error Rate, aren’t always secure against eavesdropping. This work identifies that even such seemingly valid states may yield a negative Devetak Winter key rate under specific cloning attacks, meaning no distillable secret key emerges. By…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-10-30T20:11:26Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-bound-security-of-quantum-keys-with-cloning-attacks-scaled.jpeg"
+  },
+  {
    "id": "4f95dc61ee48b170",
    "title": "Registered Functional Encryption with Certified Everlasting Security",
    "url": "https://eprint.iacr.org/2026/2699",
@@ -10910,6 +12016,21 @@
    "date": "2026-10-30T09:55:39Z",
    "first_seen": "2026-10-31T08:54:10Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/10/2026-10-30_14-54.png"
+  },
+  {
+   "id": "e7d7a51217e47399",
+   "title": "Researchers Transmit Secure Keys Via Fibre Optics",
+   "url": "https://quantumzeitgeist.com/quantum-key-distribution-fibre-optic-transmission-security/",
+   "summary": "A secure cryptographic key, totalling 14. 2Mbit after nineteen hours, has been transmitted across existing fibre optic infrastructure using entanglement from a single quantum dot. Until now, such systems relied on bulky components or free space; this demonstration moves information security closer to practical deployment via standard…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-10-30T07:45:58Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-transmit-secure-keys-via-fibre-optics-1.png"
   },
   {
    "id": "e9da36bf73d65874",
@@ -11099,7 +12220,8 @@
    "category": "Presse spécialisée",
    "lang": "en",
    "themes": [
-    "PQC"
+    "PQC",
+    "QKD"
    ],
    "date": "2026-10-29T09:58:17Z",
    "first_seen": "2026-10-29T12:48:22Z",
@@ -11160,6 +12282,8 @@
    "lang": "en",
    "themes": [
     "PQC",
+    "QKD",
+    "Menace quantique",
     "Normes & politiques"
    ],
    "date": "2026-10-29T09:37:51Z",
@@ -11180,6 +12304,21 @@
    "date": "2026-10-29T09:22:24Z",
    "first_seen": "2026-10-29T12:48:22Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/10/2026-10-29_14-21.png"
+  },
+  {
+   "id": "1bce32c802ca65c3",
+   "title": "IQM’s cloud users now access a fully entangled 54-qubit chip",
+   "url": "https://quantumzeitgeist.com/full-chip-entanglement-unlocks-iqms-cloud/",
+   "summary": "IQM Quantum Computers achieved simultaneous entanglement across all 54 qubits on its Emerald processor, unlocking its full computational potential for cloud users.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-29T09:01:37Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/full-chip-entanglement-unlocks-iqms-cloud.png"
   },
   {
    "id": "dd9c0a962d348b8f",
@@ -11238,6 +12377,21 @@
    "date": "2026-10-28T16:05:00Z",
    "first_seen": "2026-10-28T20:29:29Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/10/2026-10-28_19-18.png"
+  },
+  {
+   "id": "4bd6277077a0c334",
+   "title": "JPMorganChase combines quantum authentication and key expansion in one protocol",
+   "url": "https://quantumzeitgeist.com/quantum-authentication-key-expansion-jpmorganchase/",
+   "summary": "JPMorganChase researchers presented a quantum authentication key expansion (QAKE) protocol integrating both authentication and key expansion into a single protocol, and providing key recycling—allowing reuse of authentication keys. The protocol’s security was analyzed in a QAKE framework, with separate conditions for authentication and data…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-10-28T15:31:00Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/jpmorganchase-combines-quantum-authentication-key-expansion.png"
   },
   {
    "id": "6efe2fd899c4b5a6",
@@ -11341,8 +12495,8 @@
    "category": "Presse spécialisée",
    "lang": "en",
    "themes": [
-    "PQC",
     "Menace quantique",
+    "PQC",
     "Normes & politiques"
    ],
    "date": "2026-10-28T10:18:21Z",
@@ -11403,6 +12557,7 @@
    "themes": [
     "PQC",
     "Normes & politiques",
+    "Menace quantique",
     "Ordinateurs quantiques"
    ],
    "date": "2026-10-28T05:15:52Z",
@@ -11619,6 +12774,21 @@
    "date": "2026-10-27T14:59:23Z",
    "first_seen": "2026-10-27T19:41:15Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/nist-lays-out-plan-quantum-proof-scaled.jpeg"
+  },
+  {
+   "id": "cf86102d88faa9b6",
+   "title": "Quantum teleportation works with a surface code up to distance 7",
+   "url": "https://quantumzeitgeist.com/hefei-quantum-teleportation-works-surface-code/",
+   "summary": "Researchers demonstrated successful quantum teleportation, transitioning surface codes on a superconducting processor up to a distance of 7, advancing fault-tolerant quantum computation.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-27T13:39:12Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-teleportation-works-surface-code-up.jpg"
   },
   {
    "id": "3634672a703d1a71",
@@ -11917,8 +13087,8 @@
    "category": "Presse spécialisée",
    "lang": "en",
    "themes": [
-    "Ordinateurs quantiques",
     "Menace quantique",
+    "Ordinateurs quantiques",
     "PQC"
    ],
    "date": "2026-10-27T03:59:51Z",
@@ -11956,6 +13126,21 @@
    "date": "2026-10-26T20:55:35Z",
    "first_seen": "2026-10-26T23:43:58Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/10/Intel-and-Classiq-quantum-wave-banner.png"
+  },
+  {
+   "id": "aec65430578ea002",
+   "title": "Gix Internet backs Quantum X Labs’ error-correction push",
+   "url": "https://quantumzeitgeist.com/quantum-x-error-correction-gix-internet/",
+   "summary": "Gix Internet announced Quantum X Labs’ launch of its end-to-end Quantum Error Correction program at the Israeli Quantum Computing Center, operated by Quantum Machines. Gix holds approximately 13% (2,818,585 shares) in Quantum X Labs, which initiated hardware experiments to integrate quantum processor characterization, circuit execution and…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-26T20:36:02Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/gix-internet-backs-quantum-x-labs.png"
   },
   {
    "id": "7c3d9fe9d3329f44",
@@ -12004,6 +13189,21 @@
    "date": "2026-10-26T12:00:00Z",
    "first_seen": "2026-11-01T22:59:28Z",
    "image": "https://postquantum.com/wp-content/uploads/2026/10/sectigo-crypto-agility-report-1170x744.jpg"
+  },
+  {
+   "id": "ea30bcdbc38b757e",
+   "title": "QSolid Project Tests 30-Qubit System, Goals More Than Achieved",
+   "url": "https://quantumzeitgeist.com/qubit-system-qsolid-project-30-qubit/",
+   "summary": "QSolid, a consortium of 26 research institutions, companies and start-ups, is currently testing a 30-qubit system, with promising results. The over €75 million project, coordinated by, pooled expertise from across Germany and resulted in tested quantum computer prototypes accessible via the cloud.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-26T11:34:49Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/qsolid-project-tests-30-qubit-system-goals-more-scaled.jpg"
   },
   {
    "id": "adbbf876f0f33524",
@@ -12216,7 +13416,8 @@
    "category": "Presse spécialisée",
    "lang": "en",
    "themes": [
-    "PQC"
+    "PQC",
+    "Menace quantique"
    ],
    "date": "2026-10-25T21:16:53Z",
    "first_seen": "2026-10-25T23:37:29Z",
@@ -12247,6 +13448,7 @@
    "lang": "en",
    "themes": [
     "PQC",
+    "QKD",
     "Menace quantique"
    ],
    "date": "2026-10-25T10:29:51Z",
@@ -12724,6 +13926,21 @@
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/10/2026-10-22_22-24.png"
   },
   {
+   "id": "5b3bee626736bf9c",
+   "title": "Vietnam gets its first quantum computer with Quandela’s MosaiQ",
+   "url": "https://quantumzeitgeist.com/quandela-vietnam-gets-first-quantum-computer/",
+   "summary": "Vietnam’s Quang Trung University will deploy Quandela’s MosaiQ, the nation’s first quantum computer, through a France-Vietnam partnership.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-22T15:55:10Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/vietnam-gets-its-first-quantum-computer-with-quandelas.png"
+  },
+  {
    "id": "78f812a0659f293a",
    "title": "ZuriQ and Rhonexum Partner on Cryogenic Electronics for Quantum Computing",
    "url": "https://thequantuminsider.com/2026/10/22/zuriq-rhonexum-cryogenic-electronics-quantum-computing/",
@@ -12781,6 +13998,36 @@
    ],
    "date": "2026-10-22T09:14:45Z",
    "first_seen": "2026-10-24T23:47:18Z"
+  },
+  {
+   "id": "4d1627cccbd18bf0",
+   "title": "Craft Prospect builds quantum payloads for €20M space mission",
+   "url": "https://quantumzeitgeist.com/quantum-payloads-space-craft-prospect/",
+   "summary": "Craft Prospect has been involved in conversations across the UK, Europe, Japan and the United States exploring the future of secure communications. The company is developing quantum and optical CubeSat payloads for the €20 million OPS-SAT VOLT mission, discussing integration into future space systems.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-10-22T08:51:15Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/craft-prospect-builds-quantum-payloads-for-20m-space-1.png"
+  },
+  {
+   "id": "1a32f894d952554e",
+   "title": "Fewer qubits needed for quantum apps thanks to Xanadu’s work",
+   "url": "https://quantumzeitgeist.com/xanadu-fewer-qubits-needed-quantum-apps/",
+   "summary": "Xanadu halved the resource cost of Quantum Read-Only Memory (QROM) again, reducing the quantum computational resources—and qubits—required for key applications.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-22T08:37:00Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/fewer-qubits-needed-for-quantum-apps-thanks-to.png"
   },
   {
    "id": "0539a27c10b73d0b",
@@ -12843,6 +14090,21 @@
    "first_seen": "2026-10-21T20:49:17Z"
   },
   {
+   "id": "727eee400946a4f7",
+   "title": "NVIDIA’s Ising Decoding cuts quantum error correction time on AWS",
+   "url": "https://quantumzeitgeist.com/ising-decoding-aws-nvidias-cuts/",
+   "summary": "Quantum error correction on AWS is getting a speed boost with NVIDIA Ising Decoding, an AI-based pre-decoder.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-21T18:50:43Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nvidias-ising-decoding-cuts-quantum-error.jpeg"
+  },
+  {
    "id": "bebd78fc10bc1cb5",
    "title": "Black Kite maps vendor readiness for quantum encryption",
    "url": "https://quantumzeitgeist.com/black-kite-maps-vendor-readiness/",
@@ -12857,6 +14119,21 @@
    "date": "2026-10-21T18:22:20Z",
    "first_seen": "2026-10-21T19:11:42Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/black-kite-maps-vendor-readiness-quantum.png"
+  },
+  {
+   "id": "bccc8d1c9500eae8",
+   "title": "NVIDIA Ising AI reads qubit charts like a human engineer",
+   "url": "https://quantumzeitgeist.com/nvidia-ising-ai-reads-qubit/",
+   "summary": "AI, powered by NVIDIA Ising, calibrated all 20 qubits on an IQM chip, interpreting tuning charts and explaining decisions.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-21T18:15:29Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nvidia-ising-ai-reads-qubit-charts-like-a.jpg"
   },
   {
    "id": "dc74de3bc41df60b",
@@ -12935,6 +14212,21 @@
    ],
    "date": "2026-10-21T09:05:49Z",
    "first_seen": "2026-10-24T16:52:50Z"
+  },
+  {
+   "id": "b11e8205f7324b67",
+   "title": "Niu leads UCF effort to cut quantum computing costs",
+   "url": "https://quantumzeitgeist.com/ucf-quantum-computing-costs-niu-leads/",
+   "summary": "Siyuan Niu, an assistant professor at the UCF Department of Electrical and Computer Engineering, is working with her team to explore if a partially fault-tolerant quantum computer can balance hardware demands and accuracy. The project, supported by a $400,000 grant from the Department of Energy, aims to improve simulations by optimizing quantum…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-21T08:06:49Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/niu-leads-ucf-effort-cut-quantum.png"
   },
   {
    "id": "173ee86dbe20917f",
@@ -13346,6 +14638,21 @@
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/10/2026-10-20_18-20.png"
   },
   {
+   "id": "d6d84d6973e79a6e",
+   "title": "Three cat-qubit chips tested by Alice & Bob in France",
+   "url": "https://quantumzeitgeist.com/proqcima-cat-qubit-chips-three-tested/",
+   "summary": "Alice & Bob tested three operational demonstrators featuring their unique cat qubit technology, as part of France’s PROQCIMA quantum program.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-20T08:48:48Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/three-cat-qubit-chips-tested-alice-scaled.jpg"
+  },
+  {
    "id": "467631ab169d15ea",
    "title": "Quantinuum Reports Record Error Suppression on Helios, at About a Fifth of a Second per Correction Round",
    "url": "https://postquantum.com/industry-news/quantinuum-color-code-helios/",
@@ -13565,6 +14872,21 @@
    ],
    "date": "2026-10-19T20:44:12Z",
    "first_seen": "2026-10-26T08:46:11Z"
+  },
+  {
+   "id": "19ca2ec5fdf2c070",
+   "title": "NVIDIA’s Record simulation of a 104-qubit fault-tolerant quantum computer",
+   "url": "https://quantumzeitgeist.com/nvidia-simulation-quantum-104-qubit-fault/",
+   "summary": "NVIDIA researchers ran a record 104-qubit simulation of fault-tolerant quantum computing on JUPITER, the largest supercomputer in Europe built at Jülich Supercomputing Centre. This is the largest comprehensive simulation of a fault-tolerant quantum processor to date, validating an approach using 90% fewer physical qubits than previous methods.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-19T19:43:04Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nvidia-simulates-a-104-qubit-fault-tolerant-quantum-1.jpg"
   },
   {
    "id": "695caeabf6314763",
@@ -13946,6 +15268,21 @@
    "lang": "en"
   },
   {
+   "id": "fa53370ed50272f3",
+   "title": "Reinforcement learning cuts gate count for 4-qubit states",
+   "url": "https://quantumzeitgeist.com/ecole-polytechnique-reinforcement-learning-4-qubit/",
+   "summary": "Researchers used reinforcement learning to reduce the gate count when preparing 4-qubit states, achieving more efficient.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-17T19:31:20Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/reinforcement-learning-cuts-gate-count-4.png"
+  },
+  {
    "id": "d74384c381ff8b9e",
    "title": "Quantum magic state cleanup cuts errors 40-fold in first successful hardware test",
    "url": "https://phys.org/news/2026-10-quantum-magic-state-cleanup-errors.html",
@@ -14065,7 +15402,8 @@
    "lang": "en",
    "themes": [
     "Ordinateurs quantiques",
-    "PQC"
+    "PQC",
+    "Menace quantique"
    ],
    "date": "2026-10-17T08:23:09Z",
    "first_seen": "2026-10-26T09:55:10Z",
@@ -14236,6 +15574,21 @@
    "lang": "en"
   },
   {
+   "id": "6fb4a908f025cbe6",
+   "title": "Zhou’s group’s MIT-Harvard team designs compact quantum error correction codes",
+   "url": "https://quantumzeitgeist.com/ultracold-atoms-quantum-error-correction-zhous/",
+   "summary": "Hengyun Zhou’s MIT team designed compact codes to protect fragile quantum information, encoding over one logical qubit per two physical qubits.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-15T19:05:31Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/zhous-groups-mit-harvard-team-designs-compact-quantum.png"
+  },
+  {
    "id": "d3a6e20710a63cd1",
    "title": "Luxquanta’s QKD system joins Canada’s Kirq testbed",
    "url": "https://quantumzeitgeist.com/qkd-system-joins-luxquantas-canadas/",
@@ -14329,6 +15682,21 @@
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-safe-pqc-integration-relies-on-asymmetric-cryptography-1-scaled.jpg",
    "lang": "en"
+  },
+  {
+   "id": "318868fbade161ba",
+   "title": "D-Wave installs Italy’s first quantum annealer in Como",
+   "url": "https://quantumzeitgeist.com/d-wave-deployment-quantum-installs-italys/",
+   "summary": "D-Wave announced that its Advantage2 annealing quantum computer has arrived in Lombardy, Italy, for installation at Villa Saporiti in Como. Funded by Swiss Quantum Technology SA, the system will give European researchers, universities and businesses access to powerful, production-grade annealing quantum computing technology once installed.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-15T13:52:52Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/d-wave-installs-italys-first-quantum-annealer-in.png"
   },
   {
    "id": "28db2d85e8b215fd",
@@ -14497,11 +15865,27 @@
    "lang": "en",
    "themes": [
     "Ordinateurs quantiques",
+    "Menace quantique",
     "PQC"
    ],
    "date": "2026-10-14T15:58:31Z",
    "first_seen": "2026-10-26T09:55:10Z",
    "image": "https://postquantum.com/wp-content/uploads/2026/10/ecdsa-fail-1170x744.png"
+  },
+  {
+   "id": "74631dee135a2edc",
+   "title": "SQC builds quantum processors atom by atom, now at scale",
+   "url": "https://quantumzeitgeist.com/sqc-quantum-processors-atom/",
+   "summary": "SQC’s Ludwik Kranz and Michelle Simmons detail the progression from a single-atom transistor to manufacturable quantum processors in silicon, a process now executed hundreds of thousands of times per day. This journey, spanning 25+ years, demonstrates how precision becomes routine, moving from single-atom devices to qubits, processors, and…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-14T11:45:12Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/sqc-builds-quantum-processors-atom-by-atom-now.png"
   },
   {
    "id": "c1ead893cfbe1277",
@@ -14598,6 +15982,36 @@
    "first_seen": "2026-10-26T08:46:11Z"
   },
   {
+   "id": "9e7ac66de642577c",
+   "title": "SkyWater’s US fab helps D-Wave build quantum processors",
+   "url": "https://quantumzeitgeist.com/d-wave-quantum-processors-skywaters-fab/",
+   "summary": "SkyWater Technology’s US fab will continue supporting D-Wave’s development of superconducting quantum systems, including its unique approach to building quantum processors.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-13T11:52:29Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/skywaters-us-fab-helps-d-wave.jpg"
+  },
+  {
+   "id": "b2b00993b1e9bc6d",
+   "title": "Hyperbolic codes could quadruple efficiency of quantum error correction",
+   "url": "https://quantumzeitgeist.com/saskatchewan-hyperbolic-codes-quantum-error-quadruple/",
+   "summary": "Hyperbolic surface codes leverage the optimal efficiency scaling kd^2/n = C( logk)^2 attainable by surface codes with bounded local geometry, and optimizing periodic identifications can double the code distance, increasing efficiency by a factor of four at fixed qubit count, encoding rate, and parity-check weight. These results strengthen the case…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-13T11:52:26Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/hyperbolic-codes-quadruple-efficiency-quantum-error.jpeg"
+  },
+  {
    "id": "86e55145f644253b",
    "title": "NCSC launches pilot to certify quantum-safe cyber advisors",
    "url": "https://quantumzeitgeist.com/ncsc-pilot-certify-quantum-safe-cyber/",
@@ -14614,6 +16028,21 @@
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/ncsc-pilot-certify-quantum-safe-cyber-scaled.png",
    "lang": "en"
+  },
+  {
+   "id": "b9952a1cf0972270",
+   "title": "Grover’s search runs on three logical qubits with this new code",
+   "url": "https://quantumzeitgeist.com/eastin-knill-grovers-search-runs-three/",
+   "summary": "This code-switching protocol enables fault-tolerant quantum computation, and demonstrates how Grover’s search can run on three logical qubits using the [[8,3,2]] code.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-13T10:18:55Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/grovers-search-runs-three-logical-qubits-scaled.png"
   },
   {
    "id": "4ed7d2f0b81a93e7",
@@ -14771,6 +16200,21 @@
    "first_seen": "2026-10-26T08:46:11Z"
   },
   {
+   "id": "22fd056017dcb925",
+   "title": "Hamad Bin Khalifa University and Quantum Computing Inc. Partner on Quantum Skills",
+   "url": "https://quantumzeitgeist.com/qci-hamad-bin-quantum-partnership-khalifa/",
+   "summary": "Hamad Bin Khalifa University & Quantum Computing Inc. launched a three-year agreement to advance quantum computing, sensing, and communications.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-11T09:59:01Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/hamad-bin-khalifa-university-quantum-computing.jpg"
+  },
+  {
    "id": "79613f0b80a566b7",
    "title": "PQC for MSSPs and Consultancies: Opportunity and Risk",
    "url": "https://postquantum.com/post-quantum/pqc-mssps-security-consultancies/",
@@ -14848,6 +16292,21 @@
    "first_seen": "2026-11-05T17:56:59Z"
   },
   {
+   "id": "d7bbda41c67d2ac3",
+   "title": "Fujitsu to establish quantum computing research center in NM",
+   "url": "https://quantumzeitgeist.com/quantum-computing-research-fujitsu-establish/",
+   "summary": "Governor Michelle Lujan Grisham announced a new collaboration with Tokyo-based Fujitsu, one of the world’s largest technology companies, to establish a quantum computing research center in New Mexico. The center will focus on quantum computing hardware, software, algorithms and theory, and support education and workforce programs, building on a…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-09T16:10:30Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/fujitsu-to-establish-quantum-computing-research-center-in-scaled.jpg"
+  },
+  {
    "id": "d18cfbd97165b6ef",
    "title": "Dell Technologies asks—Is your PC ready for the quantum threat?",
    "url": "https://quantumzeitgeist.com/quantum-threat-dell-technologies-asksis/",
@@ -14861,6 +16320,21 @@
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/dell-technologies-asks-your-pc-ready.jpg",
    "lang": "en"
+  },
+  {
+   "id": "55cbaf6d4362c9d5",
+   "title": "Can PsiQuantum’s Construct unlock faster quantum innovation?",
+   "url": "https://quantumzeitgeist.com/psiquantum-construct-unlock-psiquantums-faster/",
+   "summary": "PsiQuantum’s software was built to address the scale required for fault-tolerant quantum computing, offering tools to design algorithms, develop circuits, and estimate resources. This software, now available through the open access platform Construct, aims to unlock faster innovation and strengthen the research community’s collective capability.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-10-09T05:53:14Z",
+   "first_seen": "2026-12-03T15:22:48Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/can-psiquantums-construct-unlock-faster-quantum-innovation.webp"
   },
   {
    "id": "3d8107973374a669",
@@ -17195,7 +18669,8 @@
    "category": "Officiel",
    "lang": "en",
    "themes": [
-    "PQC"
+    "PQC",
+    "QKD"
    ],
    "date": "2026-08-27T18:16:00Z",
    "first_seen": "2026-10-26T09:55:10Z"
@@ -20592,7 +22067,8 @@
    "category": "Industrie",
    "lang": "en",
    "themes": [
-    "PQC"
+    "PQC",
+    "Menace quantique"
    ],
    "date": "2025-11-24T00:00:00Z",
    "first_seen": "2026-10-26T09:55:10Z",
