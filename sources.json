@@ -88,6 +88,12 @@
   {
     "name": "Quantum Zeitgeist – cryptographie",
     "url": "https://quantumzeitgeist.com/category/quantum-cryptography/feed/",
+    "category": "Presse spécialisée",
+    "all": true
+  },
+  {
+    "name": "Quantum Zeitgeist – informatique quantique",
+    "url": "https://quantumzeitgeist.com/category/quantum-computing-news/feed/",
     "category": "Presse spécialisée"
   },
   {

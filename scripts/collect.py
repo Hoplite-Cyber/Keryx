@@ -66,6 +66,7 @@ THEMES: dict[str, list[str]] = {
         r"crypto[- ]?agil",
         r"harvest[- ]now[- ]decrypt[- ]later",
         r"store[- ]now[- ](decrypt|break)",
+        r"isogeny[- ]based",
         # français
         r"post[- ]quantiques?",
         r"résistant\w*\s+(au|aux|à l[ae']?)\s*(calcul |ordinateurs? )?quantiques?",
@@ -80,6 +81,7 @@ THEMES: dict[str, list[str]] = {
         r"\bBB84\b",
         r"quantum[- ]random(ness)?\b",
         r"quantum internet",
+        r"quantum[- ]keys?\b",
         # français
         r"distribution quantique de cl[ée]s?",
         r"cryptographie quantique",
@@ -94,6 +96,8 @@ THEMES: dict[str, list[str]] = {
         r"break(ing)? (RSA|ECC|elliptic)",
         r"quantum.{0,120}(encrypt|cryptograph|decrypt)",
         r"(encrypt|cryptograph|decrypt).{0,120}quantum",
+        r"\bRSA[- ]?(1024|2048|3072|4096)\b",
+        r"quantum[- ]attacks?\b",
         # français
         r"menace quantique",
         r"algorithme de shor",

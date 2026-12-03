@@ -103,6 +103,29 @@ class QuantumComputersTests(unittest.TestCase):
         self.assertNotIn(self.THEME, themes)
 
 
+class BroaderKeywordsTests(unittest.TestCase):
+    """Titres réels de Quantum Zeitgeist que les premiers motifs laissaient passer."""
+
+    def test_quantum_attack_detected(self):
+        self.assertIn("Menace quantique", collect.match_themes("Quantum attack could break blockchain security in under four hours"))
+
+    def test_rsa_2048_detected(self):
+        self.assertIn("Menace quantique", collect.match_themes("Fewer than one billion Toffoli gates now needed for RSA-2048 factoring"))
+
+    def test_pki_articles_stay_out(self):
+        self.assertEqual(collect.match_themes("Perils of DIY Private PKI | DigiCert"), [])
+        self.assertEqual(collect.match_themes("Public Key Cryptography Explained Guide | DigiCert"), [])
+
+    def test_quantum_keys_are_qkd(self):
+        self.assertIn("QKD", collect.match_themes("Hollow-core fiber sends quantum keys and data over 18km link"))
+
+    def test_isogeny_is_pqc(self):
+        self.assertIn("PQC", collect.match_themes("Researchers speed up attacks on isogeny-based quantum money"))
+
+    def test_unrelated_key_word_still_rejected(self):
+        self.assertEqual(collect.match_themes("Keyboard makers report a record sales rate this quarter"), [])
+
+
 class ExcludeThemesTests(unittest.TestCase):
     def run_source(self, source, title):
         entry = {"title": title, "url": "https://example.org/a", "summary": "", "date": None, "image": None}
