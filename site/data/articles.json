@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-02T10:40:59Z",
- "count": 1384,
+ "generated_at": "2026-12-03T12:56:06Z",
+ "count": 1419,
  "sources": [
   {
    "name": "ANSSI",
    "category": "Officiel",
    "ok": true,
-   "fetched": 193,
+   "fetched": 194,
    "kept": 14
   },
   {
@@ -21,7 +21,7 @@
    "category": "Officiel",
    "ok": true,
    "fetched": 40,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "NIST Cybersecurity Insights",
@@ -49,35 +49,35 @@
    "category": "Officiel",
    "ok": true,
    "fetched": 20,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 24
+   "kept": 23
   },
   {
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 195,
-   "kept": 11
+   "fetched": 167,
+   "kept": 5
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 110,
-   "kept": 5
+   "fetched": 55,
+   "kept": 2
   },
   {
    "name": "Cloudflare Blog",
    "category": "Industrie",
    "ok": true,
    "fetched": 20,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Google Security Blog",
@@ -98,14 +98,14 @@
    "category": "Industrie",
    "ok": true,
    "fetched": 20,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Quantum Zeitgeist – cryptographie",
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 177
+   "kept": 178
   },
   {
    "name": "The Quantum Insider",
@@ -118,7 +118,7 @@
    "name": "ETSI – actualités",
    "category": "Officiel",
    "ok": true,
-   "fetched": 0,
+   "fetched": 15,
    "kept": 0
   },
   {
@@ -133,7 +133,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Phys.org – physique quantique",
@@ -147,7 +147,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "BleepingComputer",
@@ -203,14 +203,14 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "ZDNet France",
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Usine Digitale",
@@ -251,14 +251,14 @@
    "category": "Industrie",
    "ok": true,
    "fetched": 20,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Quantinuum",
    "category": "Industrie",
    "ok": true,
    "fetched": 100,
-   "kept": 49
+   "kept": 50
   },
   {
    "name": "IonQ",
@@ -286,7 +286,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Futura Sciences",
@@ -306,7 +306,7 @@
    "name": "DigiCert",
    "category": "Industrie",
    "ok": true,
-   "fetched": 793,
+   "fetched": 794,
    "kept": 40
   },
   {
@@ -357,9 +357,543 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-02T10:40:59Z",
+   "date": "2026-12-03T12:56:06Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "662513d50a826ce6",
+   "title": "NSA Urging Transition to Post-Quantum Cryptography",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "summary": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the…",
+   "source": "Schneier on Security",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-03T12:25:37Z",
+   "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "b7bcbd75411bbe93",
+   "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+   "source": "Cloudflare Blog",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-03T12:13:29Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW5ACYZGC7G61ZND6QJ3T2.01M8XW5AWP5A00KPWV22ZYWQX8.png"
+  },
+  {
+   "id": "fef3c0ea2a13f771",
+   "title": "Air Force tests quantum-safe crypto in four weeks with QuSecure",
+   "url": "https://quantumzeitgeist.com/quantum-safe-crypto-air-force-qusecure/",
+   "summary": "QuSecure rapidly deployed ML-KEM 768 and mTLS protection for a certified Air Force system in just four weeks, enabling post-quantum cryptography without code changes.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-03T11:21:05Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/air-force-tests-quantum-safe-crypto-in-four.jpg"
+  },
+  {
+   "id": "7dc877a18c3d276f",
+   "title": "Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement",
+   "url": "https://thequantuminsider.com/2026/12/03/creotech-quantum-merqury-cybersecurity-qkd-integration-agreement/",
+   "summary": "Insider Brief PRESS RELEASE — Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing and commercializing quantum technologies, has signed a Memorandum of Understanding (MoU) with Merqury Cybersecurity Limited, a Malta-based technology company specialising in quantum cybersecurity, cryptographic key management, and network control…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-03T11:13:38Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_16-12.png"
+  },
+  {
+   "id": "ea5b53987f059cdf",
+   "title": "QuProtect finds AI notes ML-KEM isn’t broken, change is key",
+   "url": "https://quantumzeitgeist.com/isnt-broken-quprotect-notes-ml-kem/",
+   "summary": "Anthropic’s AI found a theoretical attack on ML-KEM, but independent cryptographers confirmed it doesn’t compromise the algorithm. The key lesson?",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-03T10:53:08Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quprotect-ai-notes-ml-kem-isnt-scaled.jpeg"
+  },
+  {
+   "id": "46b44398a077ff9f",
+   "title": "Japanese firm NEC achieves 3 Key steps in Daytime Quantum Key Distribution",
+   "url": "https://quantumzeitgeist.com/nec-quantum-key-distribution-japanese-firm/",
+   "summary": "NEC Corporation has successfully demonstrated, for the first time in Japan, secure sharing of encryption keys using quantum key distribution (QKD) that propagates through outdoor spaces, without optical fiber. Specifically, NEC securely shared encryption keys outdoors at the NEC Tamagawa Plant over approximately 340 meters, including during sunny…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-03T10:20:36Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/japanese-firm-nec-3-key-steps.png"
+  },
+  {
+   "id": "b8cff792a3e02199",
+   "title": "NSA urges faster crypto switch after Anthropic’s quantum attack",
+   "url": "https://quantumzeitgeist.com/nsa-urges-faster-crypto-switch-quantum/",
+   "summary": "Following an Anthropic AI breakthrough against ML-KEM/ML-DSA, the NSA is now urging accelerated post-quantum cryptography migration, especially for ExeQuantum systems.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques",
+    "QKD"
+   ],
+   "date": "2026-12-03T10:19:48Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nsa-urges-faster-crypto-switch-anthropics.jpeg"
+  },
+  {
+   "id": "3302c1aca658224c",
+   "title": "Silent Waves Secures €8 Million to Expand Production Capacity",
+   "url": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
+   "summary": "Insider Brief PRESS RELEASE — Silent Waves, a leading provider of cryogenic amplification and integrated readout solutions for quantum computing, today announces an €8 million funding round to expand its industrial manufacturing capabilities. The round was led by Pléiade Venture and the French Tech Seed fund, managed by Bpifrance on behalf of the…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-03T10:08:31Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Silent-Waves-quantum-signal-1.png"
+  },
+  {
+   "id": "1e623de6ffa3f7ca",
+   "title": "Quantum-Ready PQC plans urged by National Cyber Security Centre for agility",
+   "url": "https://quantumzeitgeist.com/ncsc-cyber-security-quantum-ready-pqc/",
+   "summary": "The National Cyber Security Centre (NCSC) stated that ‘cryptographic agility’ should be an important part of the transition to post-quantum cryptography (PQC), as cryptography is developing more quickly than NCSC are used to. National Cyber Security Centre’ll explain what cryptographic agility means, and why it’s important for PQC migration within…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-03T10:00:09Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-ready-pqc-plans-urged-cyber-scaled.jpeg"
+  },
+  {
+   "id": "7265c341738772c9",
+   "title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+   "url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
+   "summary": "Insider Brief Eight technology companies backed a U.S. government call to speed the adoption of quantum-resistant security standards after federal officials warned that advances in artificial intelligence could put some cryptographic protections at risk. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said Wednesday…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-03T09:49:50Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Eight-tech-leaders-support-post-quantum-cryptography-1.png"
+  },
+  {
+   "id": "6d3d330c6c084e3c",
+   "title": "Why the rush to post-quantum crypto is now urgent",
+   "url": "https://quantumzeitgeist.com/organizations-post-quantum-crypto-internet-engineering/",
+   "summary": "As organizations push to post-quantum cryptography (PQC), there are steps between planning and fully transitioned that can provide interim security boosts, including gaining visibility, updating TLS and trust/signing dependencies, and enabling needed capabilities through updates and upgrades. These actions need to be part of the organization's…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-03T09:37:42Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/rush-post-quantum-crypto-urgent-scaled.png"
+  },
+  {
+   "id": "08d583c39b7f47c0",
+   "title": "« On nous a briefés » : le gotha de la tech appelle à migrer d’urgence vers un chiffrement « post-IA »",
+   "url": "https://www.numerama.com/cyberguerre/2390739-on-nous-a-briefes-le-gotha-de-la-tech-appelle-a-migrer-durgence-vers-un-chiffrement-post-ia.html",
+   "summary": "Dans la nuit du 2 au 3 décembre 2026, Amazon, Apple, Google, Microsoft, Anthropic ou encore OpenAI ont soutenu d'une même voix l'appel du gouvernement américain à migrer vers la cryptographie post-quantique. Une alerte déclenchée par les progrès des modèles d'IA les plus avancés, capables de fragiliser une partie du chiffrement actuel.",
+   "source": "Numerama",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-12-03T09:07:53Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/banque-populaire-1.png?resize=1200,675&key=42bc7ee5"
+  },
+  {
+   "id": "1eb7f6cb006ddbb6",
+   "title": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance",
+   "url": "https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/",
+   "summary": "Insider Brief PRESS RELEASE — Alice & Bob, leader in fault-tolerant quantum computing, today announced it has joined the Quantum Scaling Alliance (QSA). Launched by HPE in 2025, the coalition brings together leaders from industry, academia, startups and national labs to make quantum computing scalable and practical. Notably, the organization…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-03T08:01:59Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_12-58.png"
+  },
+  {
+   "id": "01a2e5c361f3f0f7",
+   "title": "CleanStart Introduces PQC Readiness Capabilities for Containerized Software",
+   "url": "https://thequantuminsider.com/2026/12/03/cleanstart-pqc-readiness-containerized-software/",
+   "summary": "Insider Brief PRESS RELEASE — CleanStart, a provider of verified software artifacts for modern software supply chains, today announced new post-quantum cryptography (PQC) readiness capabilities for containerized software. The capabilities combine cryptographic visibility through CleanSight with PQC-enabled hardened container images, helping…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-03T07:41:06Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_12-36.png"
+  },
+  {
+   "id": "6b4cd4452552dfc6",
+   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+   "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the…",
+   "source": "The Hacker News",
+   "category": "Actualité cyber",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-03T07:03:36Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDZJVNwZN3up4JMVl8DkpLz0hYj_iebr6J4am14ryyyWWiFLihY2M_2QpHygQ3XMao68MPO-wzjIzyZlua1e88JG1UQJHNoezfJ1sT1atx9sNTK2NDneCXbRZ3c1gvG4FiizP8BTRDb5OTwtjCt1iwKZpchGIRRQVSemypxBPISWZkn5Hrg0I2Dt2iAUo/s1600/nsa.jpg"
+  },
+  {
+   "id": "a3b2c715122927d6",
+   "title": "Practical semi-device-independent quantum random number generation with information leakage",
+   "url": "https://arxiv.org/abs/2612.03494",
+   "summary": "We develop a semi-device-independent model for certifying true quantum randomness in a prepare-and-measure scenario which takes into account possible leakage of information from both the preparation and measurement devices. Our model requires two assumptions on the prepared states: (i) a lower bound on their distinguishability, quantified by their…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-03T05:00:00Z",
+   "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "68bbfc699c4d137e",
+   "title": "An epsilon-framework analysis of the split-trust AY19 protocol",
+   "url": "https://arxiv.org/abs/2612.04107",
+   "summary": "We present a prepare-and-measure Quantum Key Distribution protocol, AY19, that establishes a shared secret between two receivers which is distributed using a transmitter. AY19 extends BB84 to an adversarial split-trust model. In this threat model, we consider two types of attacker: an adversary (external to the transmitter and receivers) with…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-03T05:00:00Z",
+   "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "3ac755b024cfc41c",
+   "title": "A fermionic framework for quantum machine learning benchmarks",
+   "url": "https://arxiv.org/abs/2611.31458",
+   "summary": "We present a framework for building and benchmarking scalable machine learning (ML) models based on simulating free-fermion systems. Our fermionic ML (FermiML) framework is (i) versatile enough to encompass kernel methods and neural networks, (ii) applicable to classification and regression, and (iii) scalable to real-world datasets. FermiML…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-03T05:00:00Z",
+   "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "9c404e700cbe2ec2",
+   "title": "Factoring $2048$ bit RSA integers with a half-million-qubit modular atomic processor",
+   "url": "https://arxiv.org/abs/2605.03951",
+   "summary": "Shor's algorithm is one of the most promising applications of quantum computers. However, since $\\sim 10^6$ physical qubits are believed to be required for established approaches, the algorithm will need to be distributed across many modules. In this paper, we provide a distributed compilation of Shor's algorithm (DShor) on a modular atomic…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-03T05:00:00Z",
+   "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "30665db2d5c10ad6",
+   "title": "Three ways to find comfort with the Bell proof and the results of the Bell experiments",
+   "url": "https://arxiv.org/abs/2605.13154",
+   "summary": "Bell's theorem states that no description of a Bell experiment can be simultaneously local, realistic in the sense of counterfactual definiteness, and free of conspiracy between settings and hidden state. The recent generation of experiments has confirmed the predicted violation of the CHSH inequality, so one of the assumptions must be abandoned.…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-03T05:00:00Z",
+   "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "20b28366e2e90cca",
+   "title": "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries",
+   "url": "https://arxiv.org/abs/2612.03088",
+   "summary": "A large-scale quantum computer would break the public-key cryptography that protects today's communications, and NIST has standardized ML-KEM, ML-DSA, and SLH-DSA (FIPS 203-205) as replacements that cryptographic libraries must implement. It remains unexplored whether coding agents can turn such a standard into a working and conforming patch for…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "Menace quantique"
+   ],
+   "date": "2026-12-03T05:00:00Z",
+   "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "1afdca69d7c83352",
+   "title": "Computational Bernoulli Smoothing and Worst-Case Errors in LPN Reductions",
+   "url": "https://arxiv.org/abs/2612.04023",
+   "summary": "Learning Parity with Noise (LPN) is a central problem in modern post-quantum cryptography. Recently, Aggarwal et al. (TCC 2026) proposed a new approach toward establishing worst-case foundations for the hardness of LPN in the low-noise regime. Their reduction turns an average-case LPN solver into two algorithms such that, for every (worst-case)…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-03T05:00:00Z",
+   "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "5e85d368ec260cf4",
+   "title": "Accelerating the adoption of post-quantum cryptography",
+   "url": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
+   "summary": "AWS joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) urging companies to adopt post-quantum cryptography (PQC). AWS has been preparing for this transition for more than a decade, and we were among the first companies to develop post-quantum cryptography that was validated by…",
+   "source": "AWS Security Blog",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-03T03:45:45Z",
+   "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "20fb848556dcf9db",
+   "title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+   "url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+   "summary": "Insider Brief Qubit Pharmaceuticals, a Paris-based startup that used supercomputers and explored quantum computing to discover drugs, is shutting down, according to reports. The company announced the closure in a LinkedIn post after six years of work on quantum simulation and artificial intelligence for drug discovery. “After 6 years trying to…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-02T22:04:44Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/x2cooe_mag8.jpg"
+  },
+  {
+   "id": "257b412dc14bd1c4",
+   "title": "OpenSSH 9.0 launched post-quantum key agreement algorithms",
+   "url": "https://quantumzeitgeist.com/openssh-9-0-launched-post-quantum-agreement/",
+   "summary": "OpenSSH supports cryptographic key agreement algorithms considered safe against attacks from quantum computers, and has offered post-quantum key agreement since release 9.0 in April 2022. More recently, in OpenSSH 9.9, a second post-quantum key agreement was added and became the new default scheme in OpenSSH 10.0 (April 2025).",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-02T20:59:14Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/openssh-90-launched-post-quantum-key.jpg"
+  },
+  {
+   "id": "d31c3a947d25672b",
+   "title": "Networks must adapt to cryptographic change quickly",
+   "url": "https://quantumzeitgeist.com/anthropic-cryptographic-quickly-networks-must-adapt/",
+   "summary": "As of December 1, claims that AI broke RSA-2048 lack published evidence, but research on November 30th from Anthropic published a quantum algorithm targeting ML-KEM and ML-DSA, two NIST post-quantum cryptography standards. This highlights how AI is speeding up cryptanalysis and organizations must ensure networks can adapt to cryptographic change…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-02T20:55:06Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/networks-must-adapt-cryptographic-quickly.jpeg"
+  },
+  {
+   "id": "d5b652183bd1465d",
+   "title": "Quantinuum Demonstrates Real-Time Decoding with Universal Logic",
+   "url": "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic",
+   "summary": "Helios demonstrated a universal fault-tolerant gate set using Bring’s code, which encodes eight logical qubits in 30 physical qubits.",
+   "source": "Quantinuum",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-02T19:21:42Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/6b0f148f8a0037a0ca7c86eb_Quantinuum-Demonstrates-Real-Time-Decoding-with-Universal-Logic-MP.png"
+  },
+  {
+   "id": "3d72ed39352e4ede",
+   "title": "NSA urges rapid switch to quantum-safe encryption for US systems",
+   "url": "https://quantumzeitgeist.com/quantum-safe-encryption-nsa-urges-systems/",
+   "summary": "The NSA urges immediate adoption of post-quantum cryptography (PQC) for National Security Systems, citing new discoveries and the looming threat of quantum computing.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques",
+    "QKD"
+   ],
+   "date": "2026-12-02T18:22:59Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nsa-urges-rapid-switch-quantum-safe.png"
+  },
+  {
+   "id": "cd1139df73b1b8f6",
+   "title": "NCSC says Transport Layer Security updates are key to quantum protection",
+   "url": "https://quantumzeitgeist.com/transport-layer-security-ncsc-updates-quantum/",
+   "summary": "NCSC advises urgent action on migration to post-quantum cryptography, with Richard Horne, NCSC CEO, noting organizations with critical systems should be working towards the NCSC’s timelines, completing highest priority actions by 1st January 2031. Adopting the NCSC’s recommendation PQC profiles for Transport Layer Security (TLS) is among the…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques",
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-02T18:22:54Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ncsc-transport-layer-security-updates-key.png"
+  },
+  {
+   "id": "d08d1cd85aa67590",
+   "title": "Anthropic’s AI finds a flaw in quantum-resistant encryption",
+   "url": "https://quantumzeitgeist.com/quantum-resistant-encryption-anthropic-flaw/",
+   "summary": "Anthropic’s AI identified a potential flaw in ML-KEM and ML-DSA, algorithms designed for post-quantum cryptography and used by Google.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-02T16:34:28Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/anthropics-ai-flaw-quantum-resistant-encryption-scaled.jpeg"
+  },
+  {
+   "id": "a7ce212bd3d64118",
+   "title": "CleanSight inventories crypto, guides quantum migration, CleanStart says",
+   "url": "https://quantumzeitgeist.com/cleansight-inventories-crypto-guides-quantum-cleanstart/",
+   "summary": "CleanStart’s new capabilities address post-quantum risks, with CleanSight identifying cryptographic assets & building a Cryptographic Bill of Materials.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-02T14:21:56Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/cleansight-inventories-crypto-guides-quantum-migration.png"
+  },
+  {
+   "id": "49dfaea7d7ee9ac3",
+   "title": "Post-quantique : 40 % des RSSI sans urgence ni budget dédié",
+   "url": "https://www.silicon.fr/cybersecurite-1371/post-quantique-40-des-rssi-sans-urgence-ni-budget-dedie-230793",
+   "summary": "Keyfactor a sondé des responsables sécurité de grandes entreprises sur la menace quantique. Le risque est identifié, mais faute de budget et de pilote désigné, la transition post-quantique reste embryonnaire. The post Post-quantique : 40 % des RSSI sans urgence ni budget dédié appeared first on Silicon.fr .",
+   "source": "Silicon.fr",
+   "category": "Actualité cyber",
+   "lang": "fr",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-02T12:53:21Z",
+   "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "1c76477d64d1d655",
+   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+   "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+   "source": "NCSC (Royaume-Uni)",
+   "category": "Officiel",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques",
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-02T12:00:00Z",
+   "first_seen": "2026-12-03T12:56:06Z"
   },
   {
    "id": "bba7b93e0cb5ff7c",
@@ -618,6 +1152,21 @@
    ],
    "date": "2026-12-02T05:00:00Z",
    "first_seen": "2026-12-02T10:40:59Z"
+  },
+  {
+   "id": "f1ab82c23897c0eb",
+   "title": "Quantique : Quandela passe le cap des 130 millions d'euros de levée de fonds",
+   "url": "https://www.zdnet.fr/actualites/quantique-quandela-passe-le-cap-des-130-millions-deuros-de-levee-de-fonds-509123.htm#xtor=RSS-1",
+   "summary": "La société Quandela annonce une levée de fonds de 130 millions d'euros, la troisième de la société. Cette annonce fait de Quandela la deuxième entreprise française d'informatique quantique à dépasser la barre des 100 millions d'investissement sur un seul tour de table, aux cotés de Pasqal.",
+   "source": "ZDNet France",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-02T04:12:44Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/02/Argent20fonds-e1712246003291.jpg"
   },
   {
    "id": "d850832338a61468",
@@ -5583,6 +6132,23 @@
    "date": "2026-11-17T00:00:00Z",
    "first_seen": "2026-11-28T13:41:00Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/ccoe-needs-quantum-data-from-posture-management-for-scaled.jpg"
+  },
+  {
+   "id": "c49205e93ab3ef3b",
+   "title": "IonQ and IDEMIA validate quantum key distribution for secure networks",
+   "url": "https://quantumzeitgeist.com/quantum-key-distribution-ionq-idemia/",
+   "summary": "IDEMIA Secure Transactions and IonQ validated Quantum Key Distribution (QKD) interoperability, showcasing how organizations can combine Hardware Security Modules, Post-Quantum Cryptography and QKD to build quantum-safe cybersecurity architectures for financial services, telecommunications and government networks. The demonstration shows how…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-11-17T00:00:00Z",
+   "first_seen": "2026-12-03T12:56:06Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ionq-idemia-validate-quantum-key-distribution-1.png"
   },
   {
    "id": "8fd8349fb2d6f891",
