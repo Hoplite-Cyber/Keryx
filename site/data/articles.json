@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T17:03:30Z",
- "count": 1577,
+ "generated_at": "2026-12-04T23:47:41Z",
+ "count": 1610,
  "sources": [
   {
    "name": "ANSSI",
@@ -55,8 +55,8 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 0,
-   "kept": 0
+   "fetched": 100,
+   "kept": 25
   },
   {
    "name": "arXiv quant-ph",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 74
+   "kept": 75
   },
   {
    "name": "The Quantum Insider",
@@ -161,7 +161,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Silicon.fr",
@@ -181,8 +181,8 @@
    "name": "Le Monde Informatique – sécurité",
    "category": "Actualité cyber",
    "ok": true,
-   "fetched": 48,
-   "kept": 5
+   "fetched": 49,
+   "kept": 6
   },
   {
    "name": "InCyber",
@@ -217,13 +217,14 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Usine Digitale",
    "category": "Presse spécialisée",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "fetched": 9,
+   "kept": 0
   },
   {
    "name": "Wavestone RiskInsight",
@@ -293,7 +294,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Futura Sciences",
@@ -364,9 +365,89 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-04T17:03:30Z",
+   "date": "2026-12-04T23:47:41Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "d5d8a38264485f93",
+   "title": "New codes yield more logical qubits without Clifford corrections",
+   "url": "https://quantumzeitgeist.com/tecnun-navarra-logical-qubits-without-codes/",
+   "summary": "Researchers detail matrix product codes, a framework building codes with many logical qubits—and achieving a transversal Z-rotation by π/2^(r-1) without Clifford corrections.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-04T22:20:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/codes-yield-logical-qubits-without-clifford-scaled.jpeg"
+  },
+  {
+   "id": "3b74c9545ab49a0d",
+   "title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
+   "url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/",
+   "summary": "Insider Brief PRESS RELEASE — The Department of Government Enablement (DGE) has launched a new program with QuantumGate, part of the Advanced Technology Research Council (ATRC), to help Abu Dhabi Government entities prepare for emerging cybersecurity challenges posed by advances in quantum computing. Under the guidance of the UAE Cyber Security…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-04T18:29:09Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-04_23-27.png"
+  },
+  {
+   "id": "ae222cd99fc68e81",
+   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+   "source": "BleepingComputer",
+   "category": "Actualité cyber",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-04T18:09:49Z",
+   "first_seen": "2026-12-04T23:47:41Z"
+  },
+  {
+   "id": "cdf074cd8db7747b",
+   "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+   "summary": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi. L'agence française appelle néanmoins les organisations à donner la priorité à la transition post-quantique, avec un objectif de migration des…",
+   "source": "Le Monde Informatique – quantique",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-04T18:04:33Z",
+   "first_seen": "2026-12-04T23:47:41Z"
+  },
+  {
+   "id": "4f8b3dfaf8209451",
+   "title": "Bitget launches lab to shield Bitcoin from quantum threats",
+   "url": "https://quantumzeitgeist.com/bitget-lab-shield-bitcoin-quantum/",
+   "summary": "Bitget, the world's largest Universal Exchange (UEX), announced the “Bitget Quantum-Resilient Research Lab” on December 4, 2026, a cryptography research initiative with doctoral-level specialists. The commitment arrives as major U.S. technology and AI companies back U.S. government guidance on post-quantum cryptography, and the National Security…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-04T17:05:40Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/bitget-lab-shield-bitcoin-quantum-threats.png"
   },
   {
    "id": "38b8f7d11e9bc782",
@@ -726,6 +807,23 @@
    "date": "2026-12-04T08:40:10Z",
    "first_seen": "2026-12-04T17:03:30Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-04_13-38.png"
+  },
+  {
+   "id": "058b36b7a2a3128f",
+   "title": "Menace IA sur le chiffrement : l’Anssi veut du post-quantique dès 2027 pour les produits critiques",
+   "url": "https://www.zdnet.fr/actualites/menace-ia-sur-le-chiffrement-lanssi-veut-du-post-quantique-des-2027-pour-les-produits-critiques-509300.htm#xtor=RSS-1",
+   "summary": "L’Anssi écarte tout risque immédiat lié aux récentes attaques théoriques découvertes par l’IA d’Anthropic. L’agence confirme toutefois un calendrier de transition post-quantique, avec des exigences de qualification dès 2027 et une migration totale d’ici fin 2030.",
+   "source": "ZDNet France",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "Normes & politiques",
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-04T06:12:12Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/02/Chiffrement-1.jpg"
   },
   {
    "id": "7b3e4acb611a2c7d",
@@ -1120,6 +1218,22 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/microsoft-adds-post-quantum-encryption-windows.png"
   },
   {
+   "id": "396066902bac0d69",
+   "title": "Cloudflare Moves Its Post-Quantum Deadline to 2027 and Sets the Same Date for Its Critical Vendors",
+   "url": "https://postquantum.com/security-pqc/cloudflare-post-quantum-acceleration/",
+   "summary": "Matthew Prince said Cloudflare's timeline would show how much time the company thinks it has. Cloudflare starts with its internal certificate authority, due this month. What other organizations should copy, and what Cloudflare leaves to its customers. The post Cloudflare Moves Its Post-Quantum Deadline to 2027 and Sets the Same Date for Its…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-03T16:30:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/cloudflare-quantum-1170x612.jpeg"
+  },
+  {
    "id": "7b10678abb4d4189",
    "title": "Le chiffrement en ébullition : la NSA sonne l’alarme, et en 24 heures Cloudflare, WireGuard et Solana avancent leur calendrier d’urgence",
    "url": "https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme-et-en-24-heures-cloudflare-wireguard-et-solana-avancent-leur-calendrier-durgence.html",
@@ -1415,6 +1529,22 @@
    "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/banque-populaire-1.png?resize=1200,675&key=42bc7ee5"
   },
   {
+   "id": "d857a4f8a44e0b66",
+   "title": "NSA Urges Faster Post-Quantum Migration After Undisclosed AI Discoveries, and We Already Know What to Do",
+   "url": "https://postquantum.com/security-pqc/nsa-post-quantum-advisory/",
+   "summary": "Citing undisclosed discoveries by AI companies, the NSA told national security system operators to accelerate their post-quantum migration immediately. The agency named no algorithm and changed no deadline. What the P-256 theory is based on, and what to do now. The post NSA Urges Faster Post-Quantum Migration After Undisclosed AI Discoveries, and…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques",
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-03T08:30:00Z",
+   "first_seen": "2026-12-04T23:47:41Z"
+  },
+  {
    "id": "1eb7f6cb006ddbb6",
    "title": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance",
    "url": "https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/",
@@ -1445,6 +1575,22 @@
    "date": "2026-12-03T07:41:06Z",
    "first_seen": "2026-12-03T12:56:06Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_12-36.png"
+  },
+  {
+   "id": "beb5727a45c338dc",
+   "title": "If an AI Breaks P-256, Run This Incident Playbook for the First 30 Days",
+   "url": "https://postquantum.com/post-quantum/p256-break-incident-response/",
+   "summary": "In 2026, AI-assisted cryptanalysis substantially weakened HAWK and contributed to new attacks on Classic McEliece. If a similar result reached P-256, this is who decides, what to stop, how to map exposure in 72 hours and how to re-key. The post If an AI Breaks P-256, Run This Incident Playbook for the First 30 Days appeared first on PostQuantum -…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-03T07:30:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/03/Shor-RSA-ECC-Diffie-Hellman-1170x745.jpg"
   },
   {
    "id": "6b4cd4452552dfc6",
@@ -1793,6 +1939,23 @@
    ],
    "date": "2026-12-02T12:00:00Z",
    "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "900ed4157f743cb6",
+   "title": "Quantinuum Steers a Logical Toffoli on Helios With Real-Time GPU Decoding That Takes Milliseconds",
+   "url": "https://postquantum.com/engineering-news/quantinuum-gpu-decoding-helios/",
+   "summary": "Quantinuum and NVIDIA decoded a universal logical computation on a high-rate qLDPC code in real time on Helios, with a 1.17 ms median decoder call. Gidney's and Iceberg's RSA-2048 estimates assume a 10 μs reaction time. The post Quantinuum Steers a Logical Toffoli on Helios With Real-Time GPU Decoding That Takes Milliseconds appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-02T12:00:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-11.50.06-PM-1170x711.png"
   },
   {
    "id": "57d4891558b82a29",
@@ -2304,6 +2467,20 @@
    "image": "https://next.ink/wp-content/uploads/2023/12/Informatique-quantique6.jpg"
   },
   {
+   "id": "a2ab5c5592701584",
+   "title": "Karuta: Lattice-Based Re-Encryption Mix-Nets Without Noise Flooding",
+   "url": "https://eprint.iacr.org/2026/3154",
+   "summary": "Mix-nets are a core component of verifiable Internet voting and one of the main mechanisms protecting vote privacy. Building efficient post-quantum mix-nets, however, remains a challenge. Previous lattice-based mix-nets, such as those of Aranha et al. (ACM CCS 2023) and Hough et al. (IACR CiC 2025), rely on noise flooding to protect the decryption…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-01T14:58:48Z",
+   "first_seen": "2026-12-04T23:47:41Z"
+  },
+  {
    "id": "fae163e7d0564756",
    "title": "Pasqal Uses Neutral-Atom Quantum Processor to Improve Molecular AI Models",
    "url": "https://thequantuminsider.com/2026/12/01/pasqal-quantum-enhanced-features-machine-learning-molecules/",
@@ -2332,6 +2509,36 @@
    "date": "2026-12-01T14:28:19Z",
    "first_seen": "2026-12-02T10:40:59Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/ggdotdds-mq.jpg"
+  },
+  {
+   "id": "0a11e2ba6beb8507",
+   "title": "An Intuitive Guide, Formal Complexity Audit, and $\\mathrm{rank}^4$ Upper-Bound Compression for Galactic Quantum Module-Lattice Algorithms",
+   "url": "https://eprint.iacr.org/2026/3153",
+   "summary": "Kernel verification guarantees that a formal proof establishes its stated theorem, but it makes neither a 540-page proof accessible to human readers nor the complexity bounds extracted along the proof automatically tight. This paper provides both a self-contained exposition and a machine-checked complexity audit for the 540-page, 160,666-line Lean…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-01T14:23:25Z",
+   "first_seen": "2026-12-04T23:47:41Z"
+  },
+  {
+   "id": "7be60eb602b1d49c",
+   "title": "So You Think PC Oracle Attacks Are Already Optimized? -- Reduced Queries and More Practical Template Attacks",
+   "url": "https://eprint.iacr.org/2026/3152",
+   "summary": "Plaintext-Checking Oracles represent one of the most prominent attack vectors in side-channel analysis of ML-KEM, the new NIST standard for post-quantum key exchanges. Recent work shows that highly noisy side channels may be used to instantiate Plaintext-Checking Oracles that allow for key recovery in relatively few traces. Although these…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-01T14:02:27Z",
+   "first_seen": "2026-12-04T23:47:41Z"
   },
   {
    "id": "cdb061b6547d2d0e",
@@ -2470,6 +2677,22 @@
    "date": "2026-12-01T11:13:08Z",
    "first_seen": "2026-12-01T11:54:41Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_16-11.png"
+  },
+  {
+   "id": "a9c19f6b2f20c774",
+   "title": "Ethereum Argues Over 2027, 2028 or 2029 While Bitcoin Has No Post-Quantum Date",
+   "url": "https://postquantum.com/security-pqc/ethereum-bitcoin-post-quantum-deadlines/",
+   "summary": "Ethereum's developers ended November with three target years for the post-quantum transition, each defined differently. Bitcoin's quantum proposals remain drafts with no activation date, because nobody in Bitcoin can schedule one alone. The post Ethereum Argues Over 2027, 2028 or 2029 While Bitcoin Has No Post-Quantum Date appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-01T11:00:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/03/Bitcoin-Quantum-Risk-ECC-RSA-1170x745.jpg"
   },
   {
    "id": "559bcfa47d6eeaa3",
@@ -2622,6 +2845,38 @@
    "date": "2026-12-01T09:49:16Z",
    "first_seen": "2026-12-01T11:54:41Z",
    "image": "https://cdn.overlord.media/Dario_Amodei_Anthropic_Tech_Crunch_Disrupt_2023_389710481e.jpg"
+  },
+  {
+   "id": "16f83da8ee47da31",
+   "title": "Anthropic’s Lattice Attack Is Real, Galactic and Not the Rumored RSA Break",
+   "url": "https://postquantum.com/post-quantum/anthropic-lattice-attack-ml-kem/",
+   "summary": "For a week, people repeated a rumor that an AI lab had broken RSA. Anthropic then published a quantum attack on structured lattices, slower at deployed key sizes than known attacks. What it means for migration, and what's next. The post Anthropic’s Lattice Attack Is Real, Galactic and Not the Rumored RSA Break appeared first on PostQuantum -…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-01T09:45:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
+  },
+  {
+   "id": "08bb96b1670973ab",
+   "title": "Ideal Lattices, Ideal Class Groups and Parameter Choices for Ring-LWE",
+   "url": "https://eprint.iacr.org/2026/3149",
+   "summary": "The Ring Learning with Errors (RLWE) problem is widely believed to be computationally hard and underpins many modern lattice-based cryptographic constructions. Its hardness is supported by a quantum worst-case to average-case reduction from the approximate Shortest Vector Problem (SVP) on ideal lattices to average-case instances of RLWE…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-01T09:43:29Z",
+   "first_seen": "2026-12-04T23:47:41Z"
   },
   {
    "id": "e7d482451d3dece4",
@@ -2795,6 +3050,20 @@
    "date": "2026-12-01T07:30:00Z",
    "first_seen": "2026-12-01T11:54:41Z",
    "image": "https://cdn.overlord.media/cryptographie_cle_rsa_2048_bits_9109dc658c.png"
+  },
+  {
+   "id": "68c56345e69f22d0",
+   "title": "Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?",
+   "url": "https://eprint.iacr.org/2026/3141",
+   "summary": "Advances in artificial intelligence affect both the cost of cryptanalytic attacks and the process of discovering them. In 2026, research with frontier language models led to the withdrawal of a lattice signature candidate from the NIST process, improved an attack on seven-round AES-128, and produced quasi-polynomial quantum algorithms for…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques"
+   ],
+   "date": "2026-12-01T06:03:01Z",
+   "first_seen": "2026-12-04T23:47:41Z"
   },
   {
    "id": "eb0aa5930c7cb13b",
@@ -3136,6 +3405,23 @@
    "date": "2026-11-30T09:25:58Z",
    "first_seen": "2026-11-30T23:16:25Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/November-2026.png"
+  },
+  {
+   "id": "ad4230b84ea65edb",
+   "title": "Eight Listed Quantum Companies Held $6.1 Billion Against $213 Million of Q3 Revenue, but You Can’t Date Q-Day From Their Reports",
+   "url": "https://postquantum.com/industry-news/quantum-computing-earnings-crqc/",
+   "summary": "IonQ reported a $564 million third-quarter profit after booking an $896 million non-cash warrant gain. Its newly acquired chip foundry earned about two-fifths of eight listed quantum companies' combined revenue. Q-CTRL and Riverlane raised $430 million in November. The post Eight Listed Quantum Companies Held $6.1 Billion Against $213 Million of…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-30T09:00:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2024/06/Superconducting-Quantum-Computer-1170x745.jpg"
   },
   {
    "id": "9b031612aab26e39",
@@ -3589,6 +3875,23 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/banks-lead-uk-firms-adopting-post.jpg"
   },
   {
+   "id": "47931e2238deb91d",
+   "title": "AI-Assisted Groups Take RSA-2048 Below a Billion Toffoli Gates and Split the secp256k1 Attack Into Shorter Runs",
+   "url": "https://postquantum.com/security-pqc/ai-shor-circuits-rsa-secp256k1/",
+   "summary": "Researchers in Singapore and Beijing used AI models to take RSA-2048's Shor circuit below a billion Toffoli gates. A CU Boulder group split the secp256k1 attack into 102 shorter runs, at about ten times the baseline's total Toffoli count. The post AI-Assisted Groups Take RSA-2048 Below a Billion Toffoli Gates and Split the secp256k1 Attack Into…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-27T12:05:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/11/Screenshot-2026-12-05-at-12.05.46-AM-1170x728.png"
+  },
+  {
    "id": "ee4ca99ee44c7031",
    "title": "Researchers Measure QKD Equipment’s EM Vulnerability",
    "url": "https://quantumzeitgeist.com/quantum-key-distribution-electromagnetic-vulnerability-measurement/",
@@ -3986,6 +4289,22 @@
    "image": "https://cdn.overlord.media/pexels_jonas_horsch_102497290_11682403_809b4f1ca4.jpg"
   },
   {
+   "id": "c8f4bb6237380844",
+   "title": "Zhejiang Researchers Add a Third Subexponential ECDLP Claim, but No One Has Shown an Advantage at Real Key Sizes",
+   "url": "https://postquantum.com/security-pqc/subexponential-ecdlp-attacks/",
+   "summary": "Zhejiang researchers have added a deterministic algorithm to two earlier claims of subexponential attacks on prime-field elliptic curves. In every published estimate, Pollard's rho stays faster until the field's bit length has tens of thousands of digits. The post Zhejiang Researchers Add a Third Subexponential ECDLP Claim, but No One Has Shown an…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-26T08:15:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/11/Screenshot-2026-12-05-at-12.06.51-AM-1170x733.png"
+  },
+  {
    "id": "ff2201f4c5005760",
    "title": "Robust Quantum Key Distribution Arbitrarily Close to Local Correlations",
    "url": "https://arxiv.org/abs/2608.22603",
@@ -4289,6 +4608,22 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/spain-sets-2035-deadline-for-medium-risk-quantum.jpg"
   },
   {
+   "id": "e83097c27c6ea84c",
+   "title": "Google Researchers Say Their AI Proved a Rigorous Bound on Integer Factoring That Mathematicians Have Sought Since 1992",
+   "url": "https://postquantum.com/security-pqc/cogentic-factoring-proof/",
+   "summary": "Cogentic, a Google Research AI system, produced papers claiming an assumption-free proof that integers can be factored in L(1/3) time. Nobody outside Google has verified the proof yet, and the papers claim no practical speedup. The post Google Researchers Say Their AI Proved a Rigorous Bound on Integer Factoring That Mathematicians Have Sought…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-25T21:30:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/03/Google-PQC-Migration-2029-1170x745.jpg"
+  },
+  {
    "id": "d220cacae4c64705",
    "title": "IQM to Deploy 54-Qubit Quantum Computer at South Korean Data Centre",
    "url": "https://thequantuminsider.com/2026/11/25/iqm-deploy-54-qubit-quantum-computer-south-korea-data-centre/",
@@ -4500,6 +4835,22 @@
    "date": "2026-11-25T11:49:23Z",
    "first_seen": "2026-12-03T15:22:48Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/doe-prepares-for-quantum-computers-with-10000-100000.jpg"
+  },
+  {
+   "id": "a886e6c0c9c52f71",
+   "title": "The EU Quantum Act Would Define Quantum Sovereignty as Control of the Supplier",
+   "url": "https://postquantum.com/quantum-policy/eu-quantum-act-sovereignty/",
+   "summary": "The Commission's Quantum Act would limit public quantum contracts, strategic projects and infrastructure to EU-controlled companies and partner-country firms, and make crypto-agility a condition of government IT purchases. The Commission has published no cost estimate for the control test. The post The EU Quantum Act Would Define Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-25T11:30:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/08/eu-ai-quantum-sovereignty-1170x745.jpg"
   },
   {
    "id": "b05a3bece1fef2de",
@@ -6349,6 +6700,22 @@
    "first_seen": "2026-11-19T17:15:24Z"
   },
   {
+   "id": "7b9104e2583241f5",
+   "title": "On Willow, Google Beats Three Proven Classical Limits With Circuits a Laptop Can Simulate",
+   "url": "https://postquantum.com/quantum-research/google-willow-contextuality/",
+   "summary": "Google's team won the magic square game about 59 rounds in 60 and beat a proven classical limit with 71 qubits. At 105 qubits, the team compared Willow with a classical bound that it has only conjectured. The post On Willow, Google Beats Three Proven Classical Limits With Circuits a Laptop Can Simulate appeared first on PostQuantum - Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques",
+    "PQC"
+   ],
+   "date": "2026-11-19T14:00:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2025/02/Google-Willow-Quantum-Computing-Chip-1170x745.jpg"
+  },
+  {
    "id": "6f43c0101feebc45",
    "title": "Securities Regulators Warn That Slow Progress on Quantum Security is a Mistake",
    "url": "https://thequantuminsider.com/2026/11/19/securities-regulators-warn-that-slow-progress-on-quantum-security-is-a-mistake/",
@@ -6376,6 +6743,22 @@
    "date": "2026-11-19T11:51:36Z",
    "first_seen": "2026-11-19T17:15:24Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/BMO-Financial-Group-Communications-BMO-Demonstrates-Quantum-Ut.jpg"
+  },
+  {
+   "id": "0771cf5e08a2e661",
+   "title": "IOSCO Tells Financial Firms to Prepare for Quantum Now but Sets No Migration Deadline",
+   "url": "https://postquantum.com/quantum-policy/iosco-quantum-report-deadline/",
+   "summary": "IOSCO, the global securities standard-setter, found no surveyed jurisdiction reporting operational quantum computing applications in regulated finance and warned about quantum washing. Singapore's MAS proposed end-2030 for critical systems 13 days before IOSCO published. The post IOSCO Tells Financial Firms to Prepare for Quantum Now but Sets No…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-19T10:00:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/11/Screenshot-2026-12-05-at-12.11.37-AM-1170x730.png"
   },
   {
    "id": "28c54f9822c14376",
@@ -6671,6 +7054,23 @@
    "image": "https://cdn.overlord.media/Capture_d_ecran_2026_11_18_110350_fb2ebb400a.png"
   },
   {
+   "id": "ecd38be8df81a613",
+   "title": "Q-CTRL Reports 99.1% Magic-State Fidelity Ten Rounds After a Surface-Code Escape on IBM Hardware, Keeping Fewer Than One Shot in 20",
+   "url": "https://postquantum.com/quantum-research/q-ctrl-magic-state-cultivation/",
+   "summary": "Q-CTRL grew a T state on IBM's ibm_phoenix and moved it into a surface code by lattice surgery. Every headline number depends on discarded shots, and the pre-escape error bound is 200 times Gidney's RSA-2048 input. The post Q-CTRL Reports 99.1% Magic-State Fidelity Ten Rounds After a Surface-Code Escape on IBM Hardware, Keeping Fewer Than One Shot…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-18T13:20:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/11/Screenshot-2026-12-05-at-12.12.44-AM-1170x710.png"
+  },
+  {
    "id": "6b0ac5878a01a26f",
    "title": "New OQI Impact Tool Supports The Responsible Design of Quantum Computing Applications",
    "url": "https://thequantuminsider.com/2026/11/18/new-oqi-impact-tool-supports-the-responsible-design-of-quantum-computing-applications/",
@@ -6849,6 +7249,23 @@
    ],
    "date": "2026-11-18T09:49:17Z",
    "first_seen": "2026-11-18T09:59:56Z"
+  },
+  {
+   "id": "ecae905298f48d63",
+   "title": "Alice & Bob Targets an RSA-2048 Stress Test in 2034, on a Machine of 89,600 Cat Qubits",
+   "url": "https://postquantum.com/engineering-news/alice-bob-roadmap-rsa-2048/",
+   "summary": "Alice & Bob dates Neon, a 2,048-logical-qubit machine for stress-testing RSA-2048 and Bitcoin, to 2034. Oxygen, in 2032, has too few logical qubits for the October RSA-2048 circuit. The first milestone with an error-rate target is Beryllium, in 2028. The post Alice & Bob Targets an RSA-2048 Stress Test in 2034, on a Machine of 89,600 Cat Qubits…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques",
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-11-18T09:30:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/11/AB-Roadmap-2026-1170x827.png"
   },
   {
    "id": "e673270aca859c9c",
@@ -7253,6 +7670,22 @@
    "date": "2026-11-17T12:38:47Z",
    "first_seen": "2026-11-17T19:44:52Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/Qluster_levee_preseed_16x9_EN_web.jpg"
+  },
+  {
+   "id": "230228310d9b8e68",
+   "title": "Microsoft Expands Post-Quantum TLS in Windows, but Leaves It Off by Default on Windows 11 and Server 2025",
+   "url": "https://postquantum.com/security-pqc/windows-post-quantum-tls/",
+   "summary": "Schannel now negotiates hybrid and standalone ML-KEM and, by Microsoft's protocol documentation, ML-DSA authentication, yet Windows 11 and Windows Server 2025 ship every post-quantum group disabled. What administrators can enable now, and why STIG-bound systems can't. The post Microsoft Expands Post-Quantum TLS in Windows, but Leaves It Off by…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-17T10:40:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/07/microsoft-pqc-quantum-1170x745.jpg"
   },
   {
    "id": "46ab1507319811ac",
@@ -8483,6 +8916,22 @@
    ],
    "date": "2026-11-13T12:40:54Z",
    "first_seen": "2026-11-16T18:56:58Z"
+  },
+  {
+   "id": "1788f258000fd543",
+   "title": "IBM Hit Its 2026 Nighthawk Targets but Left Kookaburra Off Its New Roadmap",
+   "url": "https://postquantum.com/engineering-news/ibm-quantum-roadmap-kookaburra/",
+   "summary": "IBM ran 7,500-gate error-mitigated circuits on Nighthawk r2, a 2026 roadmap target. It has not publicly demonstrated Kookaburra, the fault-tolerant module also due in 2026. Its chip-to-chip links average 1% state-transfer error against a 0.1% Starling requirement. The post IBM Hit Its 2026 Nighthawk Targets but Left Kookaburra Off Its New Roadmap…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-13T10:10:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/11/IBM-Quantum-Nighthawk-r2-and-r3-processors-comparison-1170x658.jpg"
   },
   {
    "id": "845e30241d1ef325",
@@ -10324,6 +10773,22 @@
    "date": "2026-11-07T11:26:15Z",
    "first_seen": "2026-11-07T15:44:09Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/scanosss-earnie-maps-crypto-code-flags-scaled.png"
+  },
+  {
+   "id": "d9ded83b0b800dfc",
+   "title": "Google DeepMind Says AI Agents Found Cheaper Attacks on 1024-Bit RSA, but the 1,600x Gain Is an Estimate",
+   "url": "https://postquantum.com/security-pqc/deepmind-rsa-1024-attacks/",
+   "summary": "AI agents re-ran September's 1024-bit RSA signature forgery on 391 CPU core-years instead of about 1,380. The 1,600x signature gain and the 30x factoring gain are leading-order estimates. DeepMind says the results do not threaten deployed 2048-bit RSA. The post Google DeepMind Says AI Agents Found Cheaper Attacks on 1024-Bit RSA, but the 1,600x…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-11-07T11:15:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/11/Google-DeepMind-1170x468.jpeg"
   },
   {
    "id": "a5ae6a35eaaeec42",
@@ -20351,12 +20816,12 @@
    "id": "0deaace4dacb45af",
    "title": "ZKPoSP: Post-Quantum Zero-Knowledge Proofs for Hierarchical Deterministic Wallets",
    "url": "https://eprint.iacr.org/2026/1508",
-   "summary": "In the blockchain setting, where key derivation standards such as BIP32, BIP44, and SLIP-10 are the dominant infrastructure for wallet management, a quantum computer running Shor's algorithm can recover any elliptic-curve private key from the corresponding public key, threatening every wallet in production today. Migrating to post-quantum…",
+   "summary": "Hierarchical deterministic wallets (HDWs) derive multiple cryptographic keys from a single seed, but their elliptic-curve signatures are vulnerable to quantum adversaries. We present ZKPoSP (Zero-Knowledge Proof of Seed Provenance), a proof-based signature construction that preserves existing wallet public keys. ZKPoSP separates authentication…",
    "source": "IACR ePrint",
    "category": "Recherche",
    "themes": [
-    "PQC",
     "Menace quantique",
+    "PQC",
     "QKD"
    ],
    "date": "2026-07-23T19:28:41Z",
@@ -21603,6 +22068,22 @@
    "image": "https://www.pasqal.com/wp-content/uploads/2026/04/4k-cryogenic-shield-Pasqal-QPU.png"
   },
   {
+   "id": "a189b0f9a66a4235",
+   "title": "(Mis)using the Lattice Isomorphism Problem. Cryptanalysis of the double-LIP and Construction of LIP-Based Blind Signatures",
+   "url": "https://eprint.iacr.org/2026/722",
+   "summary": "We explore the design of blind schemes based on the Lattice Isomorphism Problem (LIP), a recently proposed group-action-based assumption for post-quantum cryptography. Our work highlights both the potential and the limitations of LIP-based constructions. In particular, we analyze the Abe–Okamoto framework and demonstrate that it does not yield a…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-04-13T22:18:36Z",
+   "first_seen": "2026-12-04T23:47:41Z"
+  },
+  {
    "id": "51521de3322610e2",
    "title": "Gauge theory could give quantum error correction a boost",
    "url": "https://physicsworld.com/a/gauge-theory-could-give-quantum-error-correction-a-boost/",
@@ -21898,6 +22379,21 @@
    ],
    "date": "2026-03-09T16:14:27Z",
    "first_seen": "2026-10-26T08:46:11Z"
+  },
+  {
+   "id": "f15333cff0ce69ee",
+   "title": "Descent into Broken Trust: Uncovering ML-DSA Subkeys with Scarce Leakage and Local Optimization",
+   "url": "https://eprint.iacr.org/2026/472",
+   "summary": "ML-DSA (formerly CRYSTALS-Dilithium), the primary NIST post-quantum signature standard, relies on rejection sampling to ensure that released signatures are statistically independent of the secret key. Recent work by Liu et al. and Damm et al. showed that this protection breaks down as soon as an attacker obtains even a single bit of the generated…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-03-06T22:03:15Z",
+   "first_seen": "2026-12-04T23:47:41Z"
   },
   {
    "id": "c94c010bfdc57033",
@@ -23397,6 +23893,21 @@
    "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/68c8cce682004723ddf9cd7a_QWC-2025-media-preview%201.png"
   },
   {
+   "id": "82c536b3aeea92e1",
+   "title": "Differential Fault Attacks on MQOM, Breaking the Heart of Multivariate Evaluation",
+   "url": "https://eprint.iacr.org/2025/1895",
+   "summary": "MQOM is one of the fourteen remaining candidates in the second round of the NIST post-quantum signature standardization process. Introduced in 2023, MQOM instantiates the Multi-Party Computation in the Head (MPCitH) paradigm over the well-established hard problem of solving Multivariate Quadratic (MQ) equations. In this paper, we present the first…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2025-10-10T13:30:47Z",
+   "first_seen": "2026-12-04T23:47:41Z"
+  },
+  {
    "id": "3cf6fb54bcd78067",
    "title": "From quantum curiosity to quantum computers: the 2025 Nobel Prize for Physics",
    "url": "https://physicsworld.com/a/from-quantum-curiosity-to-quantum-computers-the-2025-nobel-prize-for-physics/",
@@ -23989,6 +24500,20 @@
    ],
    "date": "2025-06-30T06:34:46Z",
    "first_seen": "2026-10-27T19:41:15Z"
+  },
+  {
+   "id": "91a1eb00a0362452",
+   "title": "Non-Homomorphic Key Blinding from Symmetric Primitives",
+   "url": "https://eprint.iacr.org/2025/1193",
+   "summary": "Key Blinding Signature Schemes allow to derive so-called blinded keys from public keys, which can be used to verify signatures created with the secret key. At the same time, neither the blinded keys nor their signatures disclose from which public key they were derived, effectively implementing pseudonyms for one's identity. In search of…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2025-06-26T08:38:53Z",
+   "first_seen": "2026-12-04T23:47:41Z"
   },
   {
    "id": "a9fbbb0b6087d3cd",
