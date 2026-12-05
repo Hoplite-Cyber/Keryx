@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T04:45:11Z",
- "count": 1610,
+ "generated_at": "2026-12-05T13:49:46Z",
+ "count": 1622,
  "sources": [
   {
    "name": "ANSSI",
@@ -56,21 +56,21 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 25
+   "kept": 24
   },
   {
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 182,
-   "kept": 6
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 88,
-   "kept": 7
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "Cloudflare Blog",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 75
+   "kept": 76
   },
   {
    "name": "The Quantum Insider",
@@ -364,9 +364,169 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-05T04:45:11Z",
+   "date": "2026-12-05T13:49:46Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "7382047b90dd806e",
+   "title": "New algorithm may factor 960-bit numbers in under a day",
+   "url": "https://quantumzeitgeist.com/ibm-research-factor-960-bit-numbers/",
+   "summary": "IBM researchers detail an improved quantum algorithm, potentially able to factor integers with about 960 bits in under a day, using 1900 logical qubits.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T12:17:07Z",
+   "first_seen": "2026-12-05T13:49:46Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/algorithm-factor-960-bit-numbers-day.png"
+  },
+  {
+   "id": "4ec7172cb752a7b8",
+   "title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
+   "url": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
+   "summary": "Insider Brief PRESS RELEASE — IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced it has achieved selection to a Phase 1 contract under ProQure: Scaling UK Quantum Computing. ProQure is the UK Government’s flagship program to identify, grow, and deploy world-leading quantum computing capability in the…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T12:05:30Z",
+   "first_seen": "2026-12-05T13:49:46Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/IonQ-on-golden-quantum-circuitry-1.png"
+  },
+  {
+   "id": "9839010f24800c79",
+   "title": "Virginia Tech details quantum threats to digital security",
+   "url": "https://quantumzeitgeist.com/quantum-threats-digital-virginia-tech-security/",
+   "summary": "The NSA recently urged a faster shift to post-quantum cryptography due to advancements in AI and quantum computing, impacting encryption protocols and digital security.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "Normes & politiques",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-05T11:59:09Z",
+   "first_seen": "2026-12-05T13:49:46Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/virginia-tech-details-quantum-threats-digital-scaled.jpeg"
+  },
+  {
+   "id": "1fb50b5feb54922d",
+   "title": "What Keeps Quantum Talent in Europe? Panelists Point to ‘Social Safety’ and Lifestyle But Warn It’s Too Small-Scale to Compete",
+   "url": "https://thequantuminsider.com/2026/12/05/what-keeps-quantum-talent-in-europe-panelists-point-to-social-safety-and-lifestyle-but-warn-its-too-small-scale-to-compete/",
+   "summary": "Guest Post from The Quantum Flagship Quantum encryption has been in the headlines this week: a coalition of US tech companies urged organizations to speed up their move to post-quantum cryptography after a US National Security Agency warning. While officials in the US, the UK and Germany stressed there is no immediate, widespread threat, these…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-05T10:55:00Z",
+   "first_seen": "2026-12-05T13:49:46Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/pcs3mol14sk.jpg"
+  },
+  {
+   "id": "ea0aa7d43d6f091c",
+   "title": "Snyk Labs maps crypto dependencies as NSA urges quantum upgrade",
+   "url": "https://quantumzeitgeist.com/snyk-labs-maps-crypto-dependencies-quantum/",
+   "summary": "On December 2, NSA advised accelerating a move to post-quantum cryptography, as adversaries are collecting encrypted information. Snyk Code now flags quantum-vulnerable cryptography, and Snyk Labs built a toolkit to map cryptographic dependencies, identifying what’s exposed and whether fixes require configuration changes or upgrades.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "Normes & politiques",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-05T10:51:00Z",
+   "first_seen": "2026-12-05T13:49:46Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/snyk-labs-maps-crypto-dependencies-nsa.png"
+  },
+  {
+   "id": "1ce6129bc3a92d80",
+   "title": "NSA demands immediate switch to post-quantum cryptography this week",
+   "url": "https://quantumzeitgeist.com/post-quantum-cryptography-nsa-demands-week/",
+   "summary": "The NSA, Google Chrome and others are responding to recent discoveries impacting the security of cryptographic systems, and the NSA memorandum tells national security system owners to immediately accelerate the transition to post-quantum cryptography (PQC). Delaying modernization, the NSA warns, exposes sensitive information and increases costs.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques",
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-05T10:50:01Z",
+   "first_seen": "2026-12-05T13:49:46Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nsa-demands-immediate-switch-post-quantum.png"
+  },
+  {
+   "id": "95c40317f4748d63",
+   "title": "Campus Team Shrinks Ethereum Validator Certificates to 0.8MB",
+   "url": "https://quantumzeitgeist.com/ethereum-validator-certificate-size-reduction-proof/",
+   "summary": "Compact certificate security, once assumed at 128 bits, degrades to roughly 60 under classical parameters, but now can be restored via a simple rule detailed within PQ-Vault. This system designs an end-to-end secure custody solution for unmodified Ethereum against future quantum computer attacks, producing certificates that are 260 times smaller…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-05T10:48:04Z",
+   "first_seen": "2026-12-05T13:49:46Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/campus-team-shrinks-ethereum-validator-certificates-to-08mb.jpeg"
+  },
+  {
+   "id": "69eba89366d72e6c",
+   "title": "Quantum Motion wins £14 million UK contract for silicon quantum computer",
+   "url": "https://quantumzeitgeist.com/quantum-motion-wins-million-contract-silicon/",
+   "summary": "Quantum Motion wins a £14 million contract by Innovate UK to deliver the world’s most advanced quantum computer based on silicon transistor technology. This marks Quantum Motion’s second deployment at the UK National Quantum Computing Centre (NQCC), building on its 2025 system.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T10:27:12Z",
+   "first_seen": "2026-12-05T13:49:46Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-motion-wins-14-million-uk-contract-for.png"
+  },
+  {
+   "id": "146bc01767faf1e4",
+   "title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+   "url": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+   "summary": "Insider Brief PRESS RELEASE — Sheffield-based Aegiq has secured a £14m contract through the UK government’s ProQure programme, developed and delivered by Innovate UK to accelerate the development, validation and future deployment of quantum computing technologies in the UK. The programme advances Aegiq’s ambition to bring quantum computing from…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T10:10:24Z",
+   "first_seen": "2026-12-05T13:49:46Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/AegiqSensorsStudio_7.jpg"
+  },
+  {
+   "id": "85b5271dd3a03603",
+   "title": "IonQ | IonQ Selected for UK ProQure Program to Build 256-Qubit System",
+   "url": "https://ionq.com/news/ionq-selected-for-uks-proqure-national-quantum-computing-programme-becomes-only-company-with-validation-from-multiple-uk-and-u-s-national-quantum-programs",
+   "summary": "IonQ wins a £12.9M UK ProQure contract to build OCTET, a 256-qubit quantum computer in Oxford for the NQCC, adding to its three DARPA program selections.",
+   "source": "IonQ",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T09:00:41Z",
+   "first_seen": "2026-12-05T13:49:46Z"
   },
   {
    "id": "d5d8a38264485f93",
@@ -1576,22 +1736,6 @@
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_12-36.png"
   },
   {
-   "id": "beb5727a45c338dc",
-   "title": "If an AI Breaks P-256, Run This Incident Playbook for the First 30 Days",
-   "url": "https://postquantum.com/post-quantum/p256-break-incident-response/",
-   "summary": "In 2026, AI-assisted cryptanalysis substantially weakened HAWK and contributed to new attacks on Classic McEliece. If a similar result reached P-256, this is who decides, what to stop, how to map exposure in 72 hours and how to re-key. The post If an AI Breaks P-256, Run This Incident Playbook for the First 30 Days appeared first on PostQuantum -…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-12-03T07:30:00Z",
-   "first_seen": "2026-12-04T23:47:41Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/03/Shor-RSA-ECC-Diffie-Hellman-1170x745.jpg"
-  },
-  {
    "id": "6b4cd4452552dfc6",
    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
    "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
@@ -1756,6 +1900,22 @@
    ],
    "date": "2026-12-03T00:00:00Z",
    "first_seen": "2026-12-04T08:16:02Z"
+  },
+  {
+   "id": "fcde84e7986c548b",
+   "title": "Algorand 2.0 brings post-quantum security to the digital economy",
+   "url": "https://quantumzeitgeist.com/post-quantum-security-algorand-2-0-economy/",
+   "summary": "The digital asset industry faces a critical question, as impending AI and quantum computing threats may break the cryptography protecting wallets, tokens, and transactions. Algorand 2.0 focuses on bringing Algorand’s proven post-quantum security, which began with Falcon-signed State Proofs in 2022 and quantum-resistant transactions in 2025, to the…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-03T00:00:00Z",
+   "first_seen": "2026-12-05T13:49:46Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/algorand-20-brings-post-quantum-security-to-the.webp"
   },
   {
    "id": "20fb848556dcf9db",
@@ -2030,6 +2190,22 @@
    "date": "2026-12-02T08:57:35Z",
    "first_seen": "2026-12-04T17:03:30Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/nvidia-gpu-decodes-quantum-data-real.png"
+  },
+  {
+   "id": "beb5727a45c338dc",
+   "title": "If an AI Breaks P-256, Run This Incident Playbook for the First 30 Days",
+   "url": "https://postquantum.com/post-quantum/p256-break-incident-response/",
+   "summary": "In 2026, AI-assisted cryptanalysis substantially weakened HAWK and contributed to new attacks on Classic McEliece. If a similar result reached P-256, this is who decides, what to stop, how to map exposure in 72 hours and how to re-key. The post If an AI Breaks P-256, Run This Incident Playbook for the First 30 Days appeared first on PostQuantum -…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-02T06:30:00Z",
+   "first_seen": "2026-12-04T23:47:41Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/03/Shor-RSA-ECC-Diffie-Hellman-1170x745.jpg"
   },
   {
    "id": "3271b8c4dd5e26e3",
@@ -2613,6 +2789,22 @@
    ],
    "date": "2026-12-01T12:22:34Z",
    "first_seen": "2026-12-02T10:40:59Z"
+  },
+  {
+   "id": "203fcbdf7e5d5753",
+   "title": "Quantum key distribution works with 16.68 dB of channel loss",
+   "url": "https://quantumzeitgeist.com/superior-tecnico-quantum-key-distribution-works/",
+   "summary": "Lisbon university deployed fiber Quantum Key Distribution with Post-Quantum bootstrapping AUTHORS AND AFFILIATIONS: Gonçalo Lobato Teixeira Affiliation: Quantum Physics of Information (QPI) group, Instituto de Telecomunicações, Lisbon, 1049-001, Portugal Affiliation: Quantum Information and Quantum Optics (QIQO) Laboratory, Instituto Superior…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "PQC"
+   ],
+   "date": "2026-12-01T12:18:28Z",
+   "first_seen": "2026-12-05T13:49:46Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-key-distribution-works-with-1668-db-of.png"
   },
   {
    "id": "ce5999cec858f09e",
