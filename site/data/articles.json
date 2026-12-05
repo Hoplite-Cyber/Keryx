@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:47:41Z",
+ "generated_at": "2026-12-05T04:45:11Z",
  "count": 1610,
  "sources": [
   {
@@ -222,9 +222,8 @@
   {
    "name": "Usine Digitale",
    "category": "Presse spécialisée",
-   "ok": true,
-   "fetched": 9,
-   "kept": 0
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Wavestone RiskInsight",
@@ -365,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-04T23:47:41Z",
+   "date": "2026-12-05T04:45:11Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
