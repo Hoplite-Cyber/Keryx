@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T13:49:46Z",
- "count": 1622,
+ "generated_at": "2026-12-05T21:34:14Z",
+ "count": 1633,
  "sources": [
   {
    "name": "ANSSI",
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 24
+   "kept": 25
   },
   {
    "name": "arXiv quant-ph",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 76
+   "kept": 77
   },
   {
    "name": "The Quantum Insider",
@@ -210,7 +210,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "ZDNet France",
@@ -364,9 +364,155 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-05T13:49:46Z",
+   "date": "2026-12-05T21:34:14Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "5e0d797bae423153",
+   "title": "What I’m Hearing About a Possible P-256 Break, and Why I’d Migrate Fast and With Discipline",
+   "url": "https://postquantum.com/post-quantum/is-p256-broken/",
+   "summary": "No agency has said which algorithm the December 2026 discoveries affect. I set out what officials and others in a position to know have told me, why broken doesn't mean every key is compromised overnight, and how I'd migrate. The post What I’m Hearing About a Possible P-256 Break, and Why I’d Migrate Fast and With Discipline appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T18:40:00Z",
+   "first_seen": "2026-12-05T21:34:14Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/ECC-P-256-Broken-1170x745.jpg"
+  },
+  {
+   "id": "a6b19973d6f95958",
+   "title": "Why Move to Post-Quantum Cryptography If AI Is the Threat? Build Crypto-Agility as You Migrate",
+   "url": "https://postquantum.com/post-quantum/ai-cryptanalysis-crypto-agility/",
+   "summary": "The NSA answered discoveries disclosed by AI companies by telling organizations to accelerate their move to post-quantum cryptography. The destination is right. Organizations should also build the ability to change algorithms again into the migration from the start. The post Why Move to Post-Quantum Cryptography If AI Is the Threat? Build…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD",
+    "Normes & politiques",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T18:35:00Z",
+   "first_seen": "2026-12-05T21:34:14Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/AI-Post-Quantum-1170x745.jpg"
+  },
+  {
+   "id": "6f6a3f81ffef6c84",
+   "title": "If Elliptic-Curve Cryptography Has Six Months Left, This Is the Playbook for Banks",
+   "url": "https://postquantum.com/post-quantum/six-month-ecc-playbook-banks/",
+   "summary": "Suppose the agencies give six months' notice that every elliptic curve, finite-field Diffie-Hellman and DSA will fall. In this ECC playbook for banks, I set out what to move first, what to restrict and what banks cannot fix alone. The post If Elliptic-Curve Cryptography Has Six Months Left, This Is the Playbook for Banks appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T18:30:00Z",
+   "first_seen": "2026-12-05T21:34:14Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/ECC-project-plan-1170x744.jpg"
+  },
+  {
+   "id": "c2c7c80ad2ed1a95",
+   "title": "If Elliptic-Curve Cryptography Has Six Months Left, This Is the Playbook for Critical Infrastructure Operators",
+   "url": "https://postquantum.com/post-quantum/six-month-ecc-playbook-ot/",
+   "summary": "Power, water, pipeline and rail operators cannot re-key their field estates in six months. A planning scenario for a dated elliptic-curve break: secure the boundary and remote access, control the firmware path, enclose the rest, rehearse the fallback. The post If Elliptic-Curve Cryptography Has Six Months Left, This Is the Playbook for Critical…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T18:25:00Z",
+   "first_seen": "2026-12-05T21:34:14Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/P-256-OT-1170x745.jpg"
+  },
+  {
+   "id": "cf1d30fedf716081",
+   "title": "Where Banking and Payments Depend on Elliptic Curves, and Who Can Replace Them",
+   "url": "https://postquantum.com/post-quantum/elliptic-curve-cryptography-banking-payments/",
+   "summary": "The NSA has told organizations to check their inventories for elliptic-curve and other discrete-log keys. Here is where banks, card schemes, wallets and identity documents use them, how exposed each key is, and who can replace it. The post Where Banking and Payments Depend on Elliptic Curves, and Who Can Replace Them appeared first on PostQuantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T18:20:00Z",
+   "first_seen": "2026-12-05T21:34:14Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/Banking-Payments-Elliptic-Curves-1170x745.jpg"
+  },
+  {
+   "id": "8e686bf0dc5ae19e",
+   "title": "Can symmetries of secp256k1 shrink the largest quantum run?",
+   "url": "https://quantumzeitgeist.com/colorado-boulder-symmetries-secp256k1-shrink-largest/",
+   "summary": "Can Ekerå’s tradeoff, leveraging inherent structure in secp256k1, significantly reduce the largest quantum run needed to break it?",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-05T17:38:00Z",
+   "first_seen": "2026-12-05T21:34:14Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/symmetries-secp256k1-shrink-largest-quantum-run.png"
+  },
+  {
+   "id": "c2d1d64898dd6101",
+   "title": "Rétrospectives de l’année, migration Revolut et cryptographie post-quantique – le récap tech de la semaine",
+   "url": "https://www.numerama.com/tech/2392479-retrospectives-de-lannee-migration-revolut-et-cryptographie-post-quantique-le-recap-tech-de-la-semaine.html",
+   "summary": "Cette semaine, Spotify, Deezer, Apple Music, YouTube, Strava et la SNCF ont lancé leurs rétrospectives annuelles. Revolut, de son côté, est devenue une vraie banque en migrant ses 9 millions de clients français sur sa nouvelle entité bancaire. Enfin, sur un note plus négative, tous les acteurs de la tech ont fait peur à tout le monde en appelant…",
+   "source": "Numerama",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-05T16:10:00Z",
+   "first_seen": "2026-12-05T21:34:14Z",
+   "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2025/08/design-sans-titre-2025-08-22t100925923.jpg?resize=1200,675&key=8ce205d4"
+  },
+  {
+   "id": "1111013dcbf318f4",
+   "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+   "url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+   "summary": "Insider Brief PRESS RELEASE — OQC will bring together British quantum leaders Riverlane and Phasecraft to lay the foundations for the UK’s future fault-tolerant quantum computing infrastructure, strengthening the country’s technological independence, economic competitiveness and national security. OQC, a global leader in quantum computing, today…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T15:26:51Z",
+   "first_seen": "2026-12-05T21:34:14Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-10.24.53-AM.png"
+  },
+  {
+   "id": "ff4b869138baf7d5",
+   "title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+   "url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+   "summary": "Insider Brief PRESS RELEASE — Quantum computing company Diraq today announced its expansion into the United Kingdom. Innovate UK, part of UK Research Innovation (UKRI), has awarded the company a £14 million ($18.2 million) contract to build and deploy two quantum computers. This project is supported through ProQure, the UK government’s program…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T15:17:20Z",
+   "first_seen": "2026-12-05T21:34:14Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-10.16.31-AM.png"
   },
   {
    "id": "7382047b90dd806e",
@@ -1916,6 +2062,21 @@
    "date": "2026-12-03T00:00:00Z",
    "first_seen": "2026-12-05T13:49:46Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/algorand-20-brings-post-quantum-security-to-the.webp"
+  },
+  {
+   "id": "64da1587fc5632de",
+   "title": "Superconducting qubits perform error-corrected operations, a key milestone",
+   "url": "https://quantumzeitgeist.com/ustc-quantum-error-corrected-operations-superconducting/",
+   "summary": "Researchers demonstrated superconducting qubits performing logical operations, and implementing a scheme to correct the errors that plague quantum computers.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-03T00:00:00Z",
+   "first_seen": "2026-12-05T21:34:14Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/superconducting-qubits-perform-error-corrected-operations.png"
   },
   {
    "id": "20fb848556dcf9db",
@@ -24067,6 +24228,21 @@
    ],
    "date": "2025-10-12T22:11:24Z",
    "first_seen": "2026-11-21T09:38:03Z"
+  },
+  {
+   "id": "bef661c7bfb4b547",
+   "title": "Multi-Party Functional Encryption (MPFE): A tool in the distributed and decentralized world",
+   "url": "https://eprint.iacr.org/2025/1902",
+   "summary": "Functional Encryption (FE) generalizes public-key encryption, allowing a party that owns a private key to find a function of the plaintext (instead of the plaintext itself). Multi-Party Functional Encryption (MPFE) extends this concept and adapts it to multi-party settings, allowing for decentralization in both the ciphertexts—which might…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2025-10-11T14:08:46Z",
+   "first_seen": "2026-12-05T21:34:14Z"
   },
   {
    "id": "d8f7b2dc07b2c2f0",
