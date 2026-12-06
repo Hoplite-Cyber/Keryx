@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T02:40:39Z",
- "count": 1633,
+ "generated_at": "2026-12-06T10:56:11Z",
+ "count": 1645,
  "sources": [
   {
    "name": "ANSSI",
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 25
+   "kept": 27
   },
   {
    "name": "arXiv quant-ph",
@@ -112,14 +112,14 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 77
+   "kept": 76
   },
   {
    "name": "The Quantum Insider",
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "ETSI – actualités",
@@ -300,7 +300,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Post-Quantum.com",
@@ -364,25 +364,151 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-06T02:40:39Z",
+   "date": "2026-12-06T10:56:11Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
   {
-   "id": "5e0d797bae423153",
-   "title": "What I’m Hearing About a Possible P-256 Break, and Why I’d Migrate Fast and With Discipline",
-   "url": "https://postquantum.com/post-quantum/is-p256-broken/",
-   "summary": "No agency has said which algorithm the December 2026 discoveries affect. I set out what officials and others in a position to know have told me, why broken doesn't mean every key is compromised overnight, and how I'd migrate. The post What I’m Hearing About a Possible P-256 Break, and Why I’d Migrate Fast and With Discipline appeared first on…",
-   "source": "Post-Quantum.com",
+   "id": "031046648f4d51ca",
+   "title": "OpenAI & Anthropic find quantum flaws in internet cryptography",
+   "url": "https://quantumzeitgeist.com/openai-anthropic-quantum-flaws-internet-cryptography/",
+   "summary": "Researchers at OpenAI and Anthropic found weaknesses in some of the cryptography that protects the internet, weaknesses that exist in the underlying mathematics. These findings, reported to the US government in recent months, do not affect NIST’s post-quantum standards and are not an immediate threat to the public.",
+   "source": "Quantum Zeitgeist – cryptographie",
    "category": "Presse spécialisée",
    "lang": "en",
    "themes": [
     "PQC",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-06T10:38:29Z",
+   "first_seen": "2026-12-06T10:56:11Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/openai-anthropic-find-quantum-flaws-in-internet-cryptography.jpg"
+  },
+  {
+   "id": "9c0b6e43a93d9a05",
+   "title": "The Truth Behind Shkreli’s P=BQP Rumour",
+   "url": "https://quantumzeitgeist.com/pbqp-rumour-shkreli-openai/",
+   "summary": "Martin Shkreli shared unsourced headlines claiming OpenAI proved P=BQP. OpenAI denied it. Here is what P=BQP means and why it would not break encryption overnight.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-06T10:32:07Z",
+   "first_seen": "2026-12-06T10:56:11Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/p-bqp-rumour-featured-scaled.jpg"
+  },
+  {
+   "id": "b3351936a146d927",
+   "title": "AntChain open-sources zkDTVM virtual machine with post-quantum security",
+   "url": "https://quantumzeitgeist.com/virtual-machine-antchain-sources-zkdtvm-security/",
+   "summary": "AntChain OpenLabs announced the open-source release of zkDTVM, a zero-knowledge virtual machine. Built with post-quantum security as a core design consideration, zkDTVM utilizes hash-based proof protocols and supports use cases including rollup and signature aggregation.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-06T10:31:52Z",
+   "first_seen": "2026-12-06T10:56:11Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/antchain-open-sources-zkdtvm-virtual-machine-with-post.jpg"
+  },
+  {
+   "id": "398d67f3197dfeee",
+   "title": "Quantum key reuse is secure up to a precise copy threshold, study finds",
+   "url": "https://quantumzeitgeist.com/ibm-quantum-key-reuse-precise-copy/",
+   "summary": "A new study defines a secure limit for reusing keys in quantum communication, finding perfect secrecy is possible up to tmax = d0-1 copies.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-06T10:25:52Z",
+   "first_seen": "2026-12-06T10:56:11Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-key-reuse-up-precise-copy.png"
+  },
+  {
+   "id": "d73cb16e8cd530a4",
+   "title": "Microsoft browsers ship post-quantum crypto algorithms now",
+   "url": "https://quantumzeitgeist.com/microsoft-quantum-post-crypto-algorithms-browsers/",
+   "summary": "Most modern web browsers have a built-in networking/crypto stack, allowing support for hybrid Post-Quantum Cryptography even if the underlying operating system does not. At a minimum, browsers should be able to use post-quantum resilient algorithms such as SecP384r1_MLKEM1024 or X25519_MLKEM768, with implementations available on most platforms as…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-06T10:20:55Z",
+   "first_seen": "2026-12-06T10:56:11Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/microsoft-browsers-ship-post-quantum-crypto.jpg"
+  },
+  {
+   "id": "3907a715125211eb",
+   "title": "ASD urges firms to plan for quantum-safe data now",
+   "url": "https://quantumzeitgeist.com/quantum-safe-data-asd-urges-plan/",
+   "summary": "ASD urges firms to prepare for the impact of AI & potential quantum computers on data, accelerating the transition to post-quantum cryptography.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-06T10:14:09Z",
+   "first_seen": "2026-12-06T10:56:11Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/asd-urges-firms-plan-quantum-safe.png"
+  },
+  {
+   "id": "b05fd75ea08c826d",
+   "title": "Quantum random oracles cannot secure public-key encryption, new proof shows",
+   "url": "https://quantumzeitgeist.com/uiuc-quantum-random-oracles-cannot-public/",
+   "summary": "New research proves public-key encryption (PKE) is impossible even with imperfect correctness within the Quantum-Accessible Random Oracle Model (QROM).",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-06T10:06:58Z",
+   "first_seen": "2026-12-06T10:56:11Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-random-oracles-cannot-public-key.png"
+  },
+  {
+   "id": "bfc9535e71a7d974",
+   "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+   "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+   "summary": "Insider Brief PRESS RELEASE — Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop a quantum computing development platform in the UK market. The project is intended as a first step toward a future large-scale, fault-tolerant quantum computer based in…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
     "Ordinateurs quantiques"
    ],
-   "date": "2026-12-05T18:40:00Z",
-   "first_seen": "2026-12-05T21:34:14Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/12/ECC-P-256-Broken-1170x745.jpg"
+   "date": "2026-12-06T09:31:34Z",
+   "first_seen": "2026-12-06T10:56:11Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-4.27.57-AM.png"
+  },
+  {
+   "id": "758d7471a2740bb9",
+   "title": "VPN post-quantique : que protège-t-il dès aujourd’hui ?",
+   "url": "https://www.futura-sciences.com/conso/guides-achat/guides-vpn-vpn-post-quantique-protege-t-il-aujourdhui-1705/#xtor%3DRSS-8",
+   "summary": "VPN post-quantique : ce qu’il protège dès aujourd’hui, ses limites et l’état réel de NordVPN, Proton VPN, CyberGhost, ExpressVPN et Surfshark.",
+   "source": "Futura Sciences",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-06T09:30:00Z",
+   "first_seen": "2026-12-06T10:56:11Z",
+   "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/5/3/1/531827848b_50264234_cadenas-quantique-holographique.jpg"
   },
   {
    "id": "a6b19973d6f95958",
@@ -467,6 +593,22 @@
    "date": "2026-12-05T17:38:00Z",
    "first_seen": "2026-12-05T21:34:14Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/symmetries-secp256k1-shrink-largest-quantum-run.png"
+  },
+  {
+   "id": "5e0d797bae423153",
+   "title": "What I’m Hearing About a Possible P-256 Break, and Why I’d Migrate Fast and With Discipline",
+   "url": "https://postquantum.com/post-quantum/is-p256-broken/",
+   "summary": "No agency has said which algorithm the December 2026 discoveries affect. I set out what officials and others in a position to know have told me, why broken doesn't mean every key is compromised overnight, and how I'd migrate. The post What I’m Hearing About a Possible P-256 Break, and Why I’d Migrate Fast and With Discipline appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-05T16:40:00Z",
+   "first_seen": "2026-12-05T21:34:14Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/ECC-P-256-Broken-1170x745.jpg"
   },
   {
    "id": "c2d1d64898dd6101",
@@ -1112,6 +1254,21 @@
    "date": "2026-12-04T08:40:10Z",
    "first_seen": "2026-12-04T17:03:30Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-04_13-38.png"
+  },
+  {
+   "id": "5c91aeda5958ac98",
+   "title": "Entanglement distillation rates beat a long-held limit",
+   "url": "https://quantumzeitgeist.com/nist-entanglement-distillation-rates-beat-long/",
+   "summary": "Entanglement distribution is crucial for quantum communication and cryptography, but is hindered by channel loss and decoherence. Noiseless linear amplification (NLA) is a probabilistic protocol aiding in tasks like entanglement distillation, and this work demonstrates a technique to increase NLA success probability while maintaining amplification…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-04T08:00:00Z",
+   "first_seen": "2026-12-06T10:56:11Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/entanglement-distillation-rates-beat-long-held.png"
   },
   {
    "id": "058b36b7a2a3128f",
@@ -2077,6 +2234,23 @@
    "date": "2026-12-03T00:00:00Z",
    "first_seen": "2026-12-05T21:34:14Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/superconducting-qubits-perform-error-corrected-operations.png"
+  },
+  {
+   "id": "7c25b7bcd56bd350",
+   "title": "DigiCert completes quantum preparations, shares playbook for customers",
+   "url": "https://quantumzeitgeist.com/digicert-completes-quantum-preparations-shares/",
+   "summary": "DigiCert has finished preparing its infrastructure for post-quantum cryptography (PQC), and is now sharing a “Customer Zero” playbook.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-03T00:00:00Z",
+   "first_seen": "2026-12-06T10:56:11Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/digicert-completes-quantum-preparations-shares-playbook-scaled.png"
   },
   {
    "id": "20fb848556dcf9db",
@@ -23133,6 +23307,20 @@
    ],
    "date": "2026-01-24T15:09:46Z",
    "first_seen": "2026-10-26T08:46:11Z"
+  },
+  {
+   "id": "39a6839248e0c514",
+   "title": "New Quantum Circuits for ECDLP: Breaking Prime Elliptic Curve Cryptography",
+   "url": "https://eprint.iacr.org/2026/106",
+   "summary": "This paper presents new quantum point addition circuits for Shor's algorithm on elliptic curves, focusing on reducing circuit depth at the cost of more qubits. While recent works minimize the qubit count or the product of the qubit and Toffoli counts, we target a low Toffoli depth, which can largely determine the runtime of Shor's algorithm. Our…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-01-23T04:43:20Z",
+   "first_seen": "2026-12-06T10:56:11Z"
   },
   {
    "id": "7eabedd81ee54bc1",
