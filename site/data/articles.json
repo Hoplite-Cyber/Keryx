@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T10:56:11Z",
- "count": 1645,
+ "generated_at": "2026-12-06T19:09:38Z",
+ "count": 1651,
  "sources": [
   {
    "name": "ANSSI",
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 27
+   "kept": 29
   },
   {
    "name": "arXiv quant-ph",
@@ -210,7 +210,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 15,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "ZDNet France",
@@ -300,7 +300,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Post-Quantum.com",
@@ -364,9 +364,24 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-06T10:56:11Z",
+   "date": "2026-12-06T19:09:38Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "2b74498bc050c1cc",
+   "title": "Théau Peronnin, le physicien qui veut dompter les erreurs de l’ordinateur quantique",
+   "url": "https://www.futura-sciences.com/sciences/actualites/ordinateur-quantique-theau-peronnin-physicien-veut-dompter-erreurs-ordinateur-quantique-138338/#xtor%3DRSS-8",
+   "summary": "En 2020, à l'âge de 27 ans, Théau Peronnin a cofondé Alice & Bob avec Raphaël Lescanne. L'objectif de ce physicien devenu entrepreneur est de construire un ordinateur quantique réellement utile car dépourvu d'erreurs et de pannes.",
+   "source": "Futura Sciences",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-06T19:08:30Z",
+   "first_seen": "2026-12-06T19:09:38Z",
+   "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/a/8/1/a814e1863c_50261731_the-au-peronnin-ordinateur-quantique.jpg"
   },
   {
    "id": "031046648f4d51ca",
@@ -509,6 +524,23 @@
    "date": "2026-12-06T09:30:00Z",
    "first_seen": "2026-12-06T10:56:11Z",
    "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/5/3/1/531827848b_50264234_cadenas-quantique-holographique.jpg"
+  },
+  {
+   "id": "2e5cc5753f502cf5",
+   "title": "Anthropic and OpenAI Disclose Weaknesses in Some Internet Cryptography and Target the First Half of 2027 for Their Own Migration",
+   "url": "https://postquantum.com/post-quantum/anthropic-openai-cryptography-weaknesses/",
+   "summary": "Researchers at Anthropic and OpenAI reported cryptographic weaknesses they found while testing unreleased models to the U.S. government before its December 2 warnings. Neither company named an algorithm or published its methods. What they disclosed and what they left out. The post Anthropic and OpenAI Disclose Weaknesses in Some Internet…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-06T07:05:00Z",
+   "first_seen": "2026-12-06T19:09:38Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-2.11.35-PM-1170x706.png"
   },
   {
    "id": "a6b19973d6f95958",
@@ -1464,6 +1496,23 @@
    "first_seen": "2026-12-04T08:16:02Z"
   },
   {
+   "id": "915d4708f94f31fe",
+   "title": "Cloudflare, NSA & quantum risks keep polyproto with Ed25519",
+   "url": "https://quantumzeitgeist.com/quantum-risks-keep-polyproto-cloudflare-ed25519/",
+   "summary": "Cloudflare & the NSA’s concerns about Ed25519 haven’t triggered an immediate shift for polyproto, but the organization will monitor evolving quantum risks. polyproto still aims for quantum-secure cryptography, even as it assesses current claims.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques",
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-06T19:09:38Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/cloudflare-nsa-quantum-risks-keep-polyproto-with-ed25519.png"
+  },
+  {
    "id": "d24763651472c859",
    "title": "Physicists run a logical operation on a superconducting qubit",
    "url": "https://quantumzeitgeist.com/quantumctek-logical-operation-physicists-run-superconducting/",
@@ -2251,6 +2300,23 @@
    "date": "2026-12-03T00:00:00Z",
    "first_seen": "2026-12-06T10:56:11Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/digicert-completes-quantum-preparations-shares-playbook-scaled.png"
+  },
+  {
+   "id": "37538596d800334e",
+   "title": "Why Google says a crypto shift is urgent by 2029",
+   "url": "https://quantumzeitgeist.com/google-crypto-shift-urgent/",
+   "summary": "Google says a shift to post-quantum cryptography is urgent, accelerating its timeline to 2029 to support U.S. government guidance.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-03T00:00:00Z",
+   "first_seen": "2026-12-06T19:09:38Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/internet-needs-2026-post-quantum-security.jpeg"
   },
   {
    "id": "20fb848556dcf9db",
@@ -22433,6 +22499,20 @@
    "first_seen": "2026-10-26T09:55:10Z"
   },
   {
+   "id": "07704a5845171cf6",
+   "title": "Lattice Group Signatures, Revisited",
+   "url": "https://eprint.iacr.org/2026/847",
+   "summary": "Group signatures are one of the central privacy-preserving authentication mechanisms, offering an interesting trade-off between accountability and anonymity. Their versatility has led to many applications and even standardization at ISO/IEC. Unfortunately, they lack so far efficient quantum-safe constructions, despite several works implementing…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-04-30T12:12:33Z",
+   "first_seen": "2026-12-06T19:09:38Z"
+  },
+  {
    "id": "813590a486ebf7cb",
    "title": "The weirdness of quantum contextuality is not a bug – it’s a feature",
    "url": "https://physicsworld.com/a/the-weirdness-of-quantum-contextuality-is-not-a-bug-its-a-feature/",
@@ -23321,6 +23401,20 @@
    ],
    "date": "2026-01-23T04:43:20Z",
    "first_seen": "2026-12-06T10:56:11Z"
+  },
+  {
+   "id": "c67f5650f9095d8e",
+   "title": "Tag-Friendly Lattice Sampler and Applications",
+   "url": "https://eprint.iacr.org/2026/083",
+   "summary": "The NIST lattice-based cryptographic standards are set to be widely adopted, offering solutions to the most common cryptographic needs, namely key establishment and authentication (signature). This shifted the attention to more advanced primitives such as threshold cryptography as well as privacy-enhanced technologies, where the transition is…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-01-19T10:23:12Z",
+   "first_seen": "2026-12-06T19:09:38Z"
   },
   {
    "id": "7eabedd81ee54bc1",
