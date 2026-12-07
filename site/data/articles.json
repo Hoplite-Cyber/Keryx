@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T19:09:38Z",
- "count": 1651,
+ "generated_at": "2026-12-07T01:15:02Z",
+ "count": 1655,
  "sources": [
   {
    "name": "ANSSI",
@@ -55,8 +55,8 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 100,
-   "kept": 29
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv quant-ph",
@@ -364,9 +364,57 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-06T19:09:38Z",
+   "date": "2026-12-07T01:15:02Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "c951fd300f1a4587",
+   "title": "I’ve Concluded 256-Bit Elliptic Curves (ECC) Are Broken. What You Should Do in the Next Six Months",
+   "url": "https://postquantum.com/security-pqc/256-bit-elliptic-curves-broken/",
+   "summary": "I can't prove it, but after comparing private accounts with everything published since December 2, I've concluded that P-256, Curve25519 and the other 256-bit curves are weaker than designed. How I got there, and how I'd use the coming months. The post I’ve Concluded 256-Bit Elliptic Curves (ECC) Are Broken. What You Should Do in the Next Six…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-06T23:04:10Z",
+   "first_seen": "2026-12-07T01:15:02Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/06/pqc-post-quantum-algorithm-1170x745.jpg"
+  },
+  {
+   "id": "4ccb5e8d83991740",
+   "title": "The First 30 Days After an Elliptic-Curve Break in Energy and Utility Operations",
+   "url": "https://postquantum.com/post-quantum/ecc-break-incident-response-ot/",
+   "summary": "If P-256 or every elliptic curve breaks, a utility must decide which disconnections, export limits and firmware updates it still accepts while national PKIs, alliances and vendors replace keys it does not hold. The post The First 30 Days After an Elliptic-Curve Break in Energy and Utility Operations appeared first on PostQuantum - Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-06T19:38:41Z",
+   "first_seen": "2026-12-07T01:15:02Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/ECC-OT-Cryptography-Post-Quantum-1170x745.jpg"
+  },
+  {
+   "id": "d81e72d2217a1913",
+   "title": "Where Energy and Utility Operations Depend on Elliptic Curves, and Who Can Replace Them",
+   "url": "https://postquantum.com/post-quantum/elliptic-curve-cryptography-energy-utilities/",
+   "summary": "Britain's smart meters, Germany's gateways, solar inverters, EV chargers and grid market messages all depend on elliptic curves. I map each use by curve, by how an attacker gets the key and by who can replace it. The post Where Energy and Utility Operations Depend on Elliptic Curves, and Who Can Replace Them appeared first on PostQuantum - Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-06T19:35:24Z",
+   "first_seen": "2026-12-07T01:15:02Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/OT-ECC-P-256-Cryptography-Post-Quantum-1170x745.jpg"
   },
   {
    "id": "2b74498bc050c1cc",
@@ -540,6 +588,23 @@
    ],
    "date": "2026-12-06T07:05:00Z",
    "first_seen": "2026-12-06T19:09:38Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-2.11.35-PM-1170x706.png"
+  },
+  {
+   "id": "a8a9d8f38c8dda84",
+   "title": "Anthropic and OpenAI Disclose Weaknesses in Some Internet Cryptography and Target the First Half of 2027 for Their Own Migration",
+   "url": "https://postquantum.com/security-pqc/anthropic-openai-cryptography-weaknesses/",
+   "summary": "Researchers at Anthropic and OpenAI reported cryptographic weaknesses they found while testing unreleased models to the U.S. government before its December 2 warnings. Neither company named an algorithm or published its methods. What they disclosed and what they left out. The post Anthropic and OpenAI Disclose Weaknesses in Some Internet…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-06T07:05:00Z",
+   "first_seen": "2026-12-07T01:15:02Z",
    "image": "https://postquantum.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-2.11.35-PM-1170x706.png"
   },
   {
@@ -3453,7 +3518,7 @@
    ],
    "date": "2026-12-01T09:45:00Z",
    "first_seen": "2026-12-04T23:47:41Z",
-   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-8.16.28-PM-1170x643.png"
   },
   {
    "id": "08bb96b1670973ab",
