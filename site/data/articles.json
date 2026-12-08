@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T23:43:39Z",
- "count": 1721,
+ "generated_at": "2026-12-08T08:37:54Z",
+ "count": 1727,
  "sources": [
   {
    "name": "ANSSI",
@@ -56,21 +56,21 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 22
+   "kept": 26
   },
   {
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 171,
-   "kept": 11
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 76,
-   "kept": 10
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "Cloudflare Blog",
@@ -166,8 +166,9 @@
   {
    "name": "Silicon.fr",
    "category": "Actualité cyber",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 521: <none>"
+   "ok": true,
+   "fetched": 50,
+   "kept": 5
   },
   {
    "name": "LeMagIT",
@@ -179,8 +180,9 @@
   {
    "name": "Le Monde Informatique – sécurité",
    "category": "Actualité cyber",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 502: Bad Gateway"
+   "ok": true,
+   "fetched": 50,
+   "kept": 8
   },
   {
    "name": "InCyber",
@@ -289,8 +291,9 @@
   {
    "name": "Le Monde Informatique – quantique",
    "category": "Presse spécialisée",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 502: Bad Gateway"
+   "ok": true,
+   "fetched": 50,
+   "kept": 6
   },
   {
    "name": "Futura Sciences",
@@ -361,9 +364,26 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-07T23:43:39Z",
+   "date": "2026-12-08T08:37:54Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "3d36251f8bc5e0b3",
+   "title": "BaFin finds banks need action cryptography",
+   "url": "https://quantumzeitgeist.com/bafin-banks-need-action-cryptography/",
+   "summary": "BaFin’s Supervisory Communication 11/2026 (BA) details expectations for firms transitioning to Post-Quantum Cryptography, as quantum computing risks loom around 2030.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-08T07:51:27Z",
+   "first_seen": "2026-12-08T08:37:54Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/bafin-finds-banks-need-action-cryptography.png"
   },
   {
    "id": "18c57aa10403061a",
@@ -892,6 +912,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/iqm-vtts-work-europe-grow-quantum-scaled.jpeg"
   },
   {
+   "id": "5a6b77be504e2e40",
+   "title": "Post-quantique : Cloudflare avance sa migration complète à 2027",
+   "url": "https://www.silicon.fr/cybersecurite-1371/post-quantique-cloudflare-avance-sa-migration-complete-a-230900",
+   "summary": "Cloudflare avance à fin 2027 l'abandon de RSA et des courbes elliptiques. Le chiffrement post-quantique est déjà largement déployé. L'authentification des connexions reste à migrer. The post Post-quantique : Cloudflare avance sa migration complète à 2027 appeared first on Silicon.fr .",
+   "source": "Silicon.fr",
+   "category": "Actualité cyber",
+   "lang": "fr",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-07T11:05:00Z",
+   "first_seen": "2026-12-08T08:37:54Z"
+  },
+  {
    "id": "ac732aaa4f37eb35",
    "title": "Four 256-bit keys need 128-byte request with quantum random number generator API",
    "url": "https://quantumzeitgeist.com/palo-alto-quantum-random-number-generator/",
@@ -1030,9 +1065,9 @@
   },
   {
    "id": "314b4ae75742f985",
-   "title": "Binance engage 10 M$ pour préparer les cryptomonnaies au risque quantique",
+   "title": "Binance engage 10 Md$ pour préparer les cryptomonnaies au risque quantique",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
-   "summary": "Binance lance un programme d'au moins 10 M$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses portefeuilles hors ligne, sur fond d'inquiétudes liées aux progrès de l'intelligence artificielle en cryptanalyse.",
+   "summary": "Binance lance un programme d'au moins 10 Md$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses portefeuilles hors ligne, sur fond d'inquiétudes liées aux progrès de l'intelligence artificielle en cryptanalyse.",
    "source": "Le Monde Informatique – quantique",
    "category": "Presse spécialisée",
    "lang": "fr",
@@ -1609,6 +1644,24 @@
    "date": "2026-12-06T07:05:00Z",
    "first_seen": "2026-12-07T01:15:02Z",
    "image": "https://postquantum.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-2.11.35-PM-1170x706.png"
+  },
+  {
+   "id": "5bc4ca402a813399",
+   "title": "Binance commits $10mn to bolster post-quantum blockchain security",
+   "url": "https://quantumzeitgeist.com/binance-commits-10mn-bolster-post-blockchain/",
+   "summary": "Binance commits $10 million to fund cryptography research, open-source software, and pilot projects, helping blockchain networks prepare for security risks posed by quantum computing. The announcement, made on December 5 in Abu Dhabi, follows a joint statement from nine technology companies supporting US government guidance to speed up the…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-06T00:00:00Z",
+   "first_seen": "2026-12-08T08:37:54Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/binance-commits-10mn-bolster-post-quantum.jpg"
   },
   {
    "id": "a6b19973d6f95958",
@@ -3141,6 +3194,21 @@
    "first_seen": "2026-12-04T23:47:41Z"
   },
   {
+   "id": "5a07fb449e5256ff",
+   "title": "Combining Securely Is Hard: Understanding Security Risks in Hybrid Post-Quantum KEM Implementations",
+   "url": "https://eprint.iacr.org/2026/3182",
+   "summary": "The advent of quantum computing and the “Harvest Now, Decrypt Later” threat have accelerated the adoption of hybrid Key Encapsulation Mechanisms (KEMs), which combine two component KEMs so that security is preserved as long as at least one remains unbroken. However, the security of their implementations remains largely unexplored. We present the…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-03T08:22:25Z",
+   "first_seen": "2026-12-08T08:37:54Z"
+  },
+  {
    "id": "1eb7f6cb006ddbb6",
    "title": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance",
    "url": "https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/",
@@ -4541,8 +4609,8 @@
    "title": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
    "summary": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens. Réalisées à l’aide d’un modèle Claude encore inédit, ces découvertes soulèvent des interrogations sur la robustesse à long terme de certains…",
-   "source": "Le Monde Informatique – quantique",
-   "category": "Presse spécialisée",
+   "source": "Le Monde Informatique – sécurité",
+   "category": "Actualité cyber",
    "lang": "fr",
    "themes": [
     "PQC",
@@ -4746,8 +4814,8 @@
    "title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
    "summary": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses systèmes les plus avancés dans le développement de leurs successeurs. En parallèle, selon Reuters, le spécialiste de l'IA prépare une annonce concernant la sécurité de…",
-   "source": "Le Monde Informatique – quantique",
-   "category": "Presse spécialisée",
+   "source": "Le Monde Informatique – sécurité",
+   "category": "Actualité cyber",
    "lang": "fr",
    "themes": [
     "PQC",
@@ -7323,6 +7391,21 @@
    "date": "2026-11-24T00:00:00Z",
    "first_seen": "2026-12-03T15:22:48Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/google-threshold-error-correction.png"
+  },
+  {
+   "id": "35dfab8808e10419",
+   "title": "Arqit, Juniper Networks pair quantum security with existing networks",
+   "url": "https://quantumzeitgeist.com/juniper-networks-arqit-pair-quantum/",
+   "summary": "Arqit pairs quantum security with existing infrastructure, including platforms from Juniper, to address NSM-10 and NCSC deadlines.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques"
+   ],
+   "date": "2026-11-24T00:00:00Z",
+   "first_seen": "2026-12-08T08:37:54Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/arqit-juniper-networks-pair-quantum-security.png"
   },
   {
    "id": "8a05d52e0684d11b",
@@ -10204,7 +10287,7 @@
    "id": "8f676560fb4108a9",
    "title": "Improving the Efficiency of 4-Dimensional SQIsign",
    "url": "https://eprint.iacr.org/2026/2906",
-   "summary": "SQIsignHD verifies a dimension-4 isogeny where SQIsign verifies a dimension-2 one, which removes the auxiliary curve from the signature but makes verification much costlier. We show that the verifier's chain of dimension-4 isogenies respects an automorphism of order 4 that acts on its theta coordinates as one fixed permutation, for every input…",
+   "summary": "SQIsignHD verifies a dimension-4 isogeny where SQIsign verifies a dimension-2 one. This removes the auxiliary curve from the signature, but makes verification much costlier. We show that the chain of dimension-4 isogenies of SQIsignHD's verifier respects an automorphism of order 4, which acts as one fixed permutation of the theta coordinates in…",
    "source": "IACR ePrint",
    "category": "Recherche",
    "lang": "en",
@@ -22101,6 +22184,22 @@
    ],
    "date": "2026-08-14T12:56:01Z",
    "first_seen": "2026-10-26T08:46:11Z"
+  },
+  {
+   "id": "d39399daf6ec3ed7",
+   "title": "A Hybrid Post-Quantum Encryption Architecture with Self-Hosted Key Management for SME Cloud Data Protection",
+   "url": "https://eprint.iacr.org/2026/1689",
+   "summary": "Small and medium-sized enterprises (SMEs) keep long-lived data with public cloud providers under classical public-key protection, and few employ anyone able to migrate it before harvested ciphertext becomes readable. Quantum Cloud Guard (QCG) is a software-only architecture that separates key custody from data custody. Files are encrypted on the…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "Menace quantique"
+   ],
+   "date": "2026-08-14T10:11:37Z",
+   "first_seen": "2026-12-08T08:37:54Z"
   },
   {
    "id": "bd8dd5ea2867939e",
