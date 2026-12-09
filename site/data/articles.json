@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T05:30:40Z",
- "count": 1806,
+ "generated_at": "2026-12-09T19:19:21Z",
+ "count": 1827,
  "sources": [
   {
    "name": "ANSSI",
@@ -55,8 +55,8 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 100,
-   "kept": 34
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv quant-ph",
@@ -77,7 +77,7 @@
    "category": "Industrie",
    "ok": true,
    "fetched": 20,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Google Security Blog",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 78
+   "kept": 79
   },
   {
    "name": "The Quantum Insider",
@@ -124,8 +124,9 @@
   {
    "name": "ETSI – actualités",
    "category": "Officiel",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "fetched": 15,
+   "kept": 0
   },
   {
    "name": "PQShield – actualités",
@@ -146,14 +147,14 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 30,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "The Hacker News",
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "BleepingComputer",
@@ -167,14 +168,14 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "LeMagIT",
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 20,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Le Monde Informatique – sécurité",
@@ -202,7 +203,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Numerama",
@@ -257,14 +258,14 @@
    "category": "Industrie",
    "ok": true,
    "fetched": 20,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Quantinuum",
    "category": "Industrie",
    "ok": true,
    "fetched": 100,
-   "kept": 49
+   "kept": 50
   },
   {
    "name": "IonQ",
@@ -285,21 +286,21 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 20,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Le Monde Informatique – quantique",
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 8
+   "kept": 6
   },
   {
    "name": "Futura Sciences",
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Post-Quantum.com",
@@ -363,9 +364,333 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-09T05:30:40Z",
+   "date": "2026-12-09T19:19:21Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "c81e679b6d7e8fd7",
+   "title": "Rhonexum Launches Cryo-CMOS Switch Matrix for Quantum Computers",
+   "url": "https://thequantuminsider.com/2026/12/09/rhonexum-launches-first-commercial-product-bernina-sm-bb/",
+   "summary": "Insider Brief Rhonexum has introduced the Bernina Switch Matrix Baseband (SM-BB), its first commercial product, designed to multiplex quantum computer control lines inside cryogenic refrigerators. The cryo-CMOS switch matrix supports multiplexing ratios of 2, 4 and 16 and is designed to work across five major quantum computing modalities. SM-BB is…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T16:35:41Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-09_21-34.png"
+  },
+  {
+   "id": "241e887ce19ade15",
+   "title": "AI & Quantum Are Better Together",
+   "url": "https://www.quantinuum.com/blog/ai-quantum-are-better-together",
+   "summary": "Will AI replace quantum computing? Quantinuum Chief Scientist Harry Buhrman explains why quantum computers will remain essential and how AI can help put them to work.",
+   "source": "Quantinuum",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T16:25:55Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/6b197d7423f6464a14588e85_1796770170035.jpeg"
+  },
+  {
+   "id": "69e5f6ebe430ef7c",
+   "title": "liboqs version 0.17.0",
+   "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0",
+   "summary": "The Open Quantum Safe (OQS) project has the goal of developing and prototyping quantum-resistant cryptography. More information on OQS can be found on our website: https://openquantumsafe.org/ and on GitHub at https://github.com/open-quantum-safe/ . liboqs is an open source C library for quantum-resistant cryptographic algorithms. Details about…",
+   "source": "Open Quantum Safe (liboqs)",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-09T16:04:32Z",
+   "first_seen": "2026-12-09T19:19:21Z"
+  },
+  {
+   "id": "efdfde5890220c92",
+   "title": "Google places quantum computer at MIT’s new lab",
+   "url": "https://quantumzeitgeist.com/google-quantum-computer-places-mit/",
+   "summary": "MIT will site Google’s first on-premises commercial quantum computer at the new Quantum Systems Laboratory, giving researchers access to a scientific instrument. Under a multi-year agreement, MIT is purchasing dedicated access to a quantum computing system to be built, deployed, and operated by Google Quantum AI in Cambridge, MA.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T15:39:15Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/20261202-QMIT-L2QC_3MB.width-2000.format-webp.webp"
+  },
+  {
+   "id": "518da46ba0054fc4",
+   "title": "IBM et AWS montent une équipe commune pour déployer des agents IA",
+   "url": "https://www.silicon.fr/data-ia-1372/ibm-et-aws-montent-une-equipe-commune-pour-deployer-des-231005",
+   "summary": "IBM et AWS créent une équipe commune pour brancher des agents IA sur les systèmes cœur de métier, mainframe et SAP compris. Elle doit aussi préparer les clients à la cryptographie post-quantique. The post IBM et AWS montent une équipe commune pour déployer des agents IA appeared first on Silicon.fr .",
+   "source": "Silicon.fr",
+   "category": "Actualité cyber",
+   "lang": "fr",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-09T15:38:34Z",
+   "first_seen": "2026-12-09T19:19:21Z"
+  },
+  {
+   "id": "21f9787939268763",
+   "title": "CertiPath cross-certifies quantum bridge with U.S. Government in hours",
+   "url": "https://quantumzeitgeist.com/certipath-cross-certifies-quantum-bridge-hours/",
+   "summary": "CertiPath established interoperability with the U.S. Government’s BRAWL in hours, cross-certifying a Post-Quantum Cryptography Bridge.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-09T15:34:02Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/certipath-cross-certifies-quantum-bridge-us.png"
+  },
+  {
+   "id": "9730aec8d2b2b386",
+   "title": "Google va installer un ordinateur quantique au MIT",
+   "url": "https://www.silicon.fr/business-1367/google-va-installer-un-ordinateur-quantique-au-mit-231000",
+   "summary": "Un ordinateur quantique de Google sera installe dans le futur Quantum Systems Laboratory (QSL) sur le campus du MIT à Cambridge, dans le Massachusetts. The post Google va installer un ordinateur quantique au MIT appeared first on Silicon.fr .",
+   "source": "Silicon.fr",
+   "category": "Actualité cyber",
+   "lang": "fr",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T15:24:52Z",
+   "first_seen": "2026-12-09T19:19:21Z"
+  },
+  {
+   "id": "c1d35e3382bdebf3",
+   "title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership",
+   "url": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/",
+   "summary": "Insider Brief PsiQuantum and GlobalFoundries have extended and expanded their silicon photonics partnership by three years to advance manufacturing for utility-scale, fault-tolerant quantum computers. PsiQuantum expects its total investment in the programme to reach approximately $360 million by the end of 2029, covering the development and…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T15:24:22Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-09_20-22.png"
+  },
+  {
+   "id": "c74054f3468c2b19",
+   "title": "MemQ boosts speed of Quantum circuit execution",
+   "url": "https://quantumzeitgeist.com/oxford-quantum-circuit-execution-memq-boosts/",
+   "summary": "memQ, with NVIDIA, University of Oxford, and Illinois Institute of Technology, announced results of reinforcement learning applied to distributed quantum circuit execution, showing a repea % boost versus standard approaches. The paper applies to multiple quantum computing modalities and builds on memQ’s distributed quantum compiler, using…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T14:34:22Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/memq-boosts-speed-quantum-circuit-execution.png"
+  },
+  {
+   "id": "4d57c6b7f951d1f1",
+   "title": "Wellcome Leap launches Quantum for Bio 2.0, IBM to support",
+   "url": "https://research.ibm.com/blog/q4bio-2-0?utm_medium=rss&utm_source=rss",
+   "summary": "IBM will give research teams in Wellcome Leap's new $40 million program access to its quantum computers.",
+   "source": "IBM Research",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T14:00:00Z",
+   "first_seen": "2026-12-09T19:19:21Z"
+  },
+  {
+   "id": "d45862dd6ed5a9b1",
+   "title": "ZenaTech Announces Development of AI Chips for Drones",
+   "url": "https://quantumzeitgeist.com/post-quantum-cybersecurity-zenatech-chips-drones/",
+   "summary": "ZenaTech, Inc. (Nasdaq: ZENA) announces a new development program for proprietary low-power AI semiconductor technology incorporating post-quantum cybersecurity for its next generation of autonomous drone systems. The Company will evaluate post-quantum cryptographic standards established by the National Institute of Standards and Technology (NIST)…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques",
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-09T13:49:40Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/zenatech-announces-development-of-ai-chips-for-drones.png"
+  },
+  {
+   "id": "1ae75a3084210815",
+   "title": "memQ Selects Infleqtion Technology for Quantum Networking Interoperability Testbed",
+   "url": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed/",
+   "summary": "Insider Brief memQ has selected Infleqtion‘s magneto-optical trap (MOT) technology as the initial qubit platform for its quantum networking interoperability and validation testbed. The Chicago-based testbed will combine Infleqtion‘s neutral-atom hardware with memQ‘s xQNA technology to test connectivity between quantum computing systems. The…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T13:02:37Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-09_17-35.png"
+  },
+  {
+   "id": "4b2b88eab9519f25",
+   "title": "Toobit Launches $5 Million Fund for Post-Quantum Security Research",
+   "url": "https://thequantuminsider.com/2026/12/09/toobit-5-million-post-quantum-security-research-fund/",
+   "summary": "Insider Brief Toobit has announced a $5 million post-quantum research fund and a dedicated research team to address quantum computing threats to cryptocurrency security. The fund will support independent developers, academic researchers and security firms working on open-source wallet tools, security audits and migration research. Toobit will also…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T12:10:04Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-09_17-08.png"
+  },
+  {
+   "id": "ff5bcb33fe1c571c",
+   "title": "Google Quantum Computer to be Installed at MIT’s New Quantum Systems Laboratory",
+   "url": "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/",
+   "summary": "Insider Brief Google Quantum AI plans to install its first on-premises quantum computer at MIT, where it is expected to be available when the university’s Quantum Systems Laboratory opens in 2028. The shared facility will give MIT researchers, students and eligible outside collaborators access to specialized quantum hardware. Google and MIT…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T11:50:06Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-6.48.39-AM.png"
+  },
+  {
+   "id": "ca24a81038489cde",
+   "title": "£14M ProQure project gains neutral atom quantum boost",
+   "url": "https://quantumzeitgeist.com/infleqtion-neutral-atom-quantum-14m-proqure/",
+   "summary": "Infleqtion Partners with Professor Jonathan Pritchard of the University of Strathclyde to advance neutral atom quantum computing, beginning with the system built under the £14 million Phase 1 contract from Innovate UK through ProQure. Pritchard founded his neutral atom quantum computing group in 2015, and will work with the Infleqtion team that…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T11:11:04Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/14m-proqure-project-gains-neutral-atom-quantum-boost.jpg"
+  },
+  {
+   "id": "60b976678b13f9f3",
+   "title": "Toobit launches $5M fund for post-quantum crypto security",
+   "url": "https://quantumzeitgeist.com/toobit-fund-post-quantum-crypto-5m/",
+   "summary": "Toobit, a global cryptocurrency exchange, today announced the launch of a $5 million open research fund and a dedicated research team to address the security challenges posed by quantum computing. The Toobit Post-Quantum Research Fund aims to help crypto holders migrate safely to quantum-resistant wallets through open-source tooling, security…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T11:11:02Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/toobit-5m-fund-post-quantum-crypto.png"
+  },
+  {
+   "id": "9184cb06fe794188",
+   "title": "Canton Network’s MainNet gains post-quantum protection",
+   "url": "https://quantumzeitgeist.com/canton-strategic-post-quantum-protection-network/",
+   "summary": "Canton Network’s MainNet, activating December 19, will immediately incorporate cryptographic signing designed to safeguard against the threat of quantum computing.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-12-09T11:04:07Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/canton-networks-mainnet-gains-post-quantum.png"
+  },
+  {
+   "id": "db328a473c4182a4",
+   "title": "IonQ & Oxford firms to build UK’s first fault-tolerant quantum computer",
+   "url": "https://quantumzeitgeist.com/fault-tolerant-quantum-computer-ionq-first/",
+   "summary": "Four companies with ties to the University of Oxford—Oxford Ionics (IonQ), OQC, ORCA Computing, and Quantum Motion—were selected to help build the UK’s first fault-tolerant quantum computer, as part of the government’s £140 million ProQure programme. These businesses will scale up technologies needed for next-generation quantum computers, with the…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T11:02:15Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ionq-oxford-firms-to-build-uks-first-fault.jpg"
+  },
+  {
+   "id": "3e8182642531b207",
+   "title": "Post-quantum ClientHello doubles QUIC handshake budget",
+   "url": "https://quantumzeitgeist.com/nokia-bell-post-quantum-clienthello-doubles/",
+   "summary": "Post-quantum signatures increase the size of the TLS 1.3 handshake, and QUIC limits server responses to three times the bytes received from an unvalidated client. A post-quantum ClientHello doubles the QUIC handshake budget, causing stalls with certain certificates that function normally after an X25519 ClientHello.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-09T11:02:00Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/post-quantum-clienthello-doubles-quic-handshake-scaled.jpeg"
+  },
+  {
+   "id": "56892c5db0c8503e",
+   "title": "Ethereum Foundation Enters ‘War Mode,’ Backs Q1 2027 Quantum Security Upgrade",
+   "url": "https://thequantuminsider.com/2026/12/09/ethereum-foundation-enters-war-mode-backs-q1-2027-quantum-security-upgrade/",
+   "summary": "Insider Brief The Ethereum Foundation made defenses against quantum and AI-related cryptographic threats its top priority and backed a first-quarter 2027 network upgrade. The proposed Hegotá upgrade would let users adopt quantum-resistant digital signatures without automatically migrating existing accounts. Developers are testing quantum-resistant…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-09T09:31:58Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-4.29.59-AM.png"
+  },
+  {
+   "id": "745c46256d647cff",
+   "title": "[Récap] Le chiffrement dans tous ses états : nos articles à (re)lire",
+   "url": "https://next.ink/272821/recap-le-chiffrement-dans-tous-ses-etats-nos-articles-a-relire/",
+   "summary": "Le chiffrement, les risques liés à l’informatique quantique, les algorithmes post-quantiques et hybrides, les attaques des chercheurs et des IA... Ces sujets, nous les connaissons parfaitement bien sur Next, nous en parlons pour certains depuis plus de 10 ans. Dans ce récap’, nous avons regroupé une quarantaine d’actus à lire sur le sujet !…",
+   "source": "Next",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T08:09:00Z",
+   "first_seen": "2026-12-09T19:19:21Z",
+   "image": "https://next.ink/wp-content/uploads/2023/12/Souverainete-echanges.jpg"
   },
   {
    "id": "2bbfb7f9bc66c71b",
@@ -960,6 +1285,20 @@
    "date": "2026-12-08T17:40:11Z",
    "first_seen": "2026-12-08T20:55:25Z",
    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-demonstrat-15.jpg"
+  },
+  {
+   "id": "bb59cdf3dadbf62f",
+   "title": "DigiCert is quantum ready. Use our playbook. | DigiCert",
+   "url": "https://www.digicert.com/blog/digicert-is-quantum-ready",
+   "summary": "A year ago, we began using our own technology to prepare DigiCert’s infrastructure for the post-quantum transition. We have completed our own preparations for PQC. And now we’re working with our vendors like firewall and load balancer providers and even the browsers as they finalize PQC support in their products.",
+   "source": "DigiCert",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-08T16:53:10Z",
+   "first_seen": "2026-12-07T23:43:39Z"
   },
   {
    "id": "e3fa025504744602",
@@ -1629,20 +1968,6 @@
    "date": "2026-12-07T19:47:11Z",
    "first_seen": "2026-12-03T12:56:06Z",
    "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/6b0f148f8a0037a0ca7c86eb_Quantinuum-Demonstrates-Real-Time-Decoding-with-Universal-Logic-MP.png"
-  },
-  {
-   "id": "bb59cdf3dadbf62f",
-   "title": "DigiCert is quantum ready. Use our playbook. | DigiCert",
-   "url": "https://www.digicert.com/blog/digicert-is-quantum-ready",
-   "summary": "A year ago, we began using our own technology to prepare DigiCert’s infrastructure for the post-quantum transition. We have completed our own preparations for PQC. And now we’re working with our vendors like firewall and load balancer providers and even the browsers as they finalize PQC support in their products.",
-   "source": "DigiCert",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-12-07T17:08:26Z",
-   "first_seen": "2026-12-07T23:43:39Z"
   },
   {
    "id": "a2040ca13939f9ea",
@@ -3488,8 +3813,8 @@
    "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
    "summary": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alors que les autorités américaines et britanniques appellent à accélérer la transition vers la cryptographie post-quantique, les banques doivent également anticiper les…",
-   "source": "Le Monde Informatique – quantique",
-   "category": "Presse spécialisée",
+   "source": "Le Monde Informatique – sécurité",
+   "category": "Actualité cyber",
    "lang": "fr",
    "themes": [
     "Menace quantique",
@@ -3995,8 +4320,8 @@
    "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
    "summary": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements matériels difficiles à mettre à jour et demande aux fournisseurs d'anticiper cette migration.",
-   "source": "Le Monde Informatique – quantique",
-   "category": "Presse spécialisée",
+   "source": "Le Monde Informatique – sécurité",
+   "category": "Actualité cyber",
    "lang": "fr",
    "themes": [
     "Menace quantique",
