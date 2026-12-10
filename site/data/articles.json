@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T19:19:21Z",
- "count": 1827,
+ "generated_at": "2026-12-10T08:21:23Z",
+ "count": 1840,
  "sources": [
   {
    "name": "ANSSI",
@@ -55,22 +55,22 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 0,
-   "kept": 0
+   "fetched": 100,
+   "kept": 32
   },
   {
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 179,
-   "kept": 15
+   "fetched": 157,
+   "kept": 9
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 83,
-   "kept": 8
+   "fetched": 63,
+   "kept": 3
   },
   {
    "name": "Cloudflare Blog",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 79
+   "kept": 81
   },
   {
    "name": "The Quantum Insider",
@@ -217,7 +217,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Usine Digitale",
@@ -364,9 +364,200 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-09T19:19:21Z",
+   "date": "2026-12-10T08:21:23Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "30665db2d5c10ad6",
+   "title": "Three ways to find comfort with the Bell proof and the results of the Bell experiments",
+   "url": "https://arxiv.org/abs/2605.13154",
+   "summary": "Bell's theorem states that no description of a Bell experiment can be simultaneously local, realistic in the sense of counterfactual definiteness, and free of conspiracy between settings and hidden state. The recent generation of experiments has confirmed the predicted violation of the CHSH inequality, so one of the assumptions must be abandoned.…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-10T05:00:00Z",
+   "first_seen": "2026-12-03T12:56:06Z"
+  },
+  {
+   "id": "7195cb215bf8aef6",
+   "title": "Quantum Cryptography without Entanglement",
+   "url": "https://arxiv.org/abs/2612.14154",
+   "summary": "One-way functions (OWFs) constitute the minimal assumption in classical cryptography, whereas this is not necessarily the case in quantum cryptography. Pseudorandom unitaries (PRUs) and pseudorandom function-like state generators (PRFSGs) could exist even if OWFs do not, yet enable many applications including IND-CPA SKE, EUF-CMA MACs…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-10T05:00:00Z",
+   "first_seen": "2026-12-10T08:21:23Z"
+  },
+  {
+   "id": "152f89da788e6271",
+   "title": "Reliable global entanglement distribution based on probabilistic photon sources",
+   "url": "https://arxiv.org/abs/2612.14214",
+   "summary": "Probabilistic photon sources (PPS) are the most mature quantum light sources and offer a practical route toward a quantum-repeater-based quantum internet. However, the intrinsic noise from multi-photon emission has hindered the construction of global-scale quantum repeaters with multiple elementary links. Recently, the multiplexed quantum repeater…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-10T05:00:00Z",
+   "first_seen": "2026-12-10T08:21:23Z"
+  },
+  {
+   "id": "129cb94f9570dd83",
+   "title": "Machine-learning-enabled predictive polarization channel stabilization in fiber-optic quantum networks",
+   "url": "https://arxiv.org/abs/2612.14286",
+   "summary": "Preserving the integrity of photonic quantum states transmitted through dynamically fluctuating optical fibers remains a fundamental challenge in realizing practical and scalable quantum networks. Conventional polarization stabilization schemes predominantly rely on reactive feedback, correcting channel-induced distortions only after they have…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-10T05:00:00Z",
+   "first_seen": "2026-12-10T08:21:23Z"
+  },
+  {
+   "id": "39c3210dc0e9002b",
+   "title": "Integrated quantum key distribution:devices to networks",
+   "url": "https://arxiv.org/abs/2612.14841",
+   "summary": "Quantum key distribution (QKD) is widely recognized as a foundational technology for future quantum-secure communications systems and networks.In recent years, advances in photonic integration have expanded QKD research from chip-level quantum-state preparation and measurement toward packaged systems, field-deployed transmission experiments, and…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "PQC"
+   ],
+   "date": "2026-12-10T05:00:00Z",
+   "first_seen": "2026-12-10T08:21:23Z"
+  },
+  {
+   "id": "b733b6a3b8ee4769",
+   "title": "Tight error tolerance thresholds for quantum key distribution",
+   "url": "https://arxiv.org/abs/2612.15380",
+   "summary": "The security of quantum key distribution rests on the principle that information gain entails disturbance. How much disturbance can Alice and Bob tolerate and still extract a secret key? For equal error rates in the tested bases, we prove that the BB84 threshold under general classical postprocessing of the prescribed $X/Z$ measurement outcomes is…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-10T05:00:00Z",
+   "first_seen": "2026-12-10T08:21:23Z"
+  },
+  {
+   "id": "a06ca7e3195cede5",
+   "title": "Hello Quantum World! A rigorous, non-mathematical introduction to quantum information science",
+   "url": "https://arxiv.org/abs/2612.14278",
+   "summary": "Quantum information science promises to revolutionize computing, communication, and information processing by harnessing the remarkable properties of quantum mechanics. However, learning the fundamental principles of quantum information traditionally requires substantial mathematical preparation, particularly in linear algebra. Hello Quantum…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-10T05:00:00Z",
+   "first_seen": "2026-12-10T08:21:23Z"
+  },
+  {
+   "id": "8323cf6f01d65883",
+   "title": "Quantum Nonlocality and Device-Independent Randomness are Robust to Noisy Signaling Channels",
+   "url": "https://arxiv.org/abs/2605.21293",
+   "summary": "Given a pair of isolated devices that accept random inputs and return outputs, a user can deduce from the observed data alone if it can be explained by a local hidden variable (LHV) model, satisfying the assumptions of parameter, measurement and outcome independence. Bell's theorem states that LHV explanations can be ruled out if the devices…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-10T05:00:00Z",
+   "first_seen": "2026-12-10T08:21:23Z"
+  },
+  {
+   "id": "5ba8d18447be0dd7",
+   "title": "$d$-pod realization of nonadiabatic holonomic quantum computation",
+   "url": "https://arxiv.org/abs/2609.16216",
+   "summary": "Holonomic quantum computation (HQC) realizes quantum gates through non-Abelian geometric phases, providing an experimentally accessible approach to quantum control. While the nonadiabatic HQC framework has been extensively developed for three-level $\\Lambda$ systems encoding qubits, its systematic extension to higher-dimensional qudits remains…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-10T05:00:00Z",
+   "first_seen": "2026-12-10T08:21:23Z"
+  },
+  {
+   "id": "096968ba63ba917a",
+   "title": "Post-quantum cryptography (PQC) in higher education: quantum security awareness, threat perception and anxiety among campus IT and cybersecurity leaders",
+   "url": "https://arxiv.org/abs/2612.14013",
+   "summary": "This study examines post-quantum cryptography (PQC) awareness, threat perception and anxiety among higher education IT and cybersecurity leaders, whose understanding shapes institutional preparation for quantum cybersecurity risks. Semi-structured interviews with 13 leaders at US colleges and universities, conducted in Summer 2026, were analyzed…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-10T05:00:00Z",
+   "first_seen": "2026-12-10T08:21:23Z"
+  },
+  {
+   "id": "0fd09e8cfb1dff06",
+   "title": "pqc-mlir: Performance-Portable Compilation of Post-Quantum Cryptography Across CPU Architectures",
+   "url": "https://arxiv.org/abs/2612.14665",
+   "summary": "Fast implementations of standardized post-quantum cryptography rely heavily on architecture-specific optimizations, making performance portability difficult to achieve. We present pqc-mlir, an MLIR-based compiler that generates high-performance implementations of ML-KEM and ML-DSA for RISC-V, x86-64, and AArch64 from a unified algorithmic…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-10T05:00:00Z",
+   "first_seen": "2026-12-10T08:21:23Z"
+  },
+  {
+   "id": "b17282e73efbe069",
+   "title": "Superconducting qubits act as a quantum switch in new experiment",
+   "url": "https://quantumzeitgeist.com/beijing-key-superconducting-qubits-quantum-act/",
+   "summary": "Superconducting qubits were realized as a quantum switch, demonstrated by Z. H. Yang, Z. T. Wang, Kaixuan Huang, and others affiliated with the Beijing Key Laboratory of Fault-Tolerant Quantum Computing, Beijing Academy of Quantum Information Sciences, Beijing 100193, China. This experiment showcases a new method utilizing qubits to function as a…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T23:25:00Z",
+   "first_seen": "2026-12-10T08:21:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/superconducting-qubits-act-quantum-switch-experiment.png"
+  },
+  {
+   "id": "ea91fc740d0889ce",
+   "title": "Single ions now encode qubits protected against gate errors",
+   "url": "https://quantumzeitgeist.com/mit-single-ions-encode-qubits-protected/",
+   "summary": "Researchers demonstrated an error-tolerant gate set using logical qubits encoded in the internal states of individual ions, achieving protection against correlated gate errors.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-09T19:56:00Z",
+   "first_seen": "2026-12-10T08:21:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/single-ions-encode-qubits-protected-against.jpg"
   },
   {
    "id": "c81e679b6d7e8fd7",
@@ -4878,20 +5069,6 @@
    "lang": "en",
    "themes": [
     "Menace quantique"
-   ],
-   "date": "2026-12-03T05:00:00Z",
-   "first_seen": "2026-12-03T12:56:06Z"
-  },
-  {
-   "id": "30665db2d5c10ad6",
-   "title": "Three ways to find comfort with the Bell proof and the results of the Bell experiments",
-   "url": "https://arxiv.org/abs/2605.13154",
-   "summary": "Bell's theorem states that no description of a Bell experiment can be simultaneously local, realistic in the sense of counterfactual definiteness, and free of conspiracy between settings and hidden state. The recent generation of experiments has confirmed the predicted violation of the CHSH inequality, so one of the assumptions must be abandoned.…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "QKD"
    ],
    "date": "2026-12-03T05:00:00Z",
    "first_seen": "2026-12-03T12:56:06Z"
@@ -25400,6 +25577,23 @@
    "image": "https://www.pasqal.com/wp-content/uploads/2026/04/2026.04-Blog-Logiqa.png?w=570&h=352&quality=80&strip=all"
   },
   {
+   "id": "139e7ca651210cf0",
+   "title": "A Dual-Enhanced Two-Stage Algebraic Algorithm for LWE: New Polynomial Construction and Resultant-Based Solving",
+   "url": "https://eprint.iacr.org/2026/688",
+   "summary": "The Learning with Errors (LWE) problem underpins numerous post-quantum cryptographic schemes, including the NIST-selected CRYSTALS-KYBER and CRYSTALS-DILITHIUM. Traditional algebraic attacks on LWE typically construct an Arora-Ge polynomial system and solve it using Gr\\\"obner bases. However, these approaches are far from satisfactory when only a…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-04-08T07:27:14Z",
+   "first_seen": "2026-12-10T08:21:23Z"
+  },
+  {
    "id": "bcb714dd695185d7",
    "title": "A Cryptography Engineer’s Perspective on Quantum Computing Timelines",
    "url": "https://words.filippo.io/crqc-timeline/",
@@ -26053,6 +26247,22 @@
    ],
    "date": "2026-01-26T16:00:06Z",
    "first_seen": "2026-10-26T08:46:11Z"
+  },
+  {
+   "id": "607117d3b53afa58",
+   "title": "Masking Out of Order: Side-Channel Leaks from Software-Masked Cryptography on Out-of-Order Processors",
+   "url": "https://eprint.iacr.org/2026/123",
+   "summary": "Masking is the primary countermeasure against differential power analysis, with formal guarantees derived under simplified execution models. These models, however, fail to capture the micro-architectural behavior of modern features such as out-of-order execution, which is increasingly adopted in embedded platforms. Consequently, the security of…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-01-26T15:30:46Z",
+   "first_seen": "2026-12-10T08:21:23Z"
   },
   {
    "id": "d77e940e7afe8c54",
@@ -28197,21 +28407,6 @@
     "Menace quantique"
    ],
    "date": "2025-01-21T00:00:00Z",
-   "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "f5de5802596d0702",
-   "title": "liboqs version 0.12.0",
-   "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.12.0",
-   "summary": "liboqs version 0.12.0 About The Open Quantum Safe (OQS) project has the goal of developing and prototyping quantum-resistant cryptography. More information on OQS can be found on our website: https://openquantumsafe.org/ and on Github at https://github.com/open-quantum-safe/ . liboqs is an open source C library for quantum-resistant cryptographic…",
-   "source": "Open Quantum Safe (liboqs)",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2024-12-10T01:29:13Z",
    "first_seen": "2026-10-26T09:55:10Z"
   }
  ]
