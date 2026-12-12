@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T17:11:06Z",
- "count": 1911,
+ "generated_at": "2026-12-12T08:46:40Z",
+ "count": 1921,
  "sources": [
   {
    "name": "ANSSI",
@@ -55,22 +55,22 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 100,
-   "kept": 27
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 176,
-   "kept": 8
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 73,
-   "kept": 3
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "Cloudflare Blog",
@@ -112,14 +112,14 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 83
+   "kept": 81
   },
   {
    "name": "The Quantum Insider",
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "ETSI – actualités",
@@ -364,9 +364,170 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-11T17:11:06Z",
+   "date": "2026-12-12T08:46:40Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "2ee537092e64897b",
+   "title": "AI attacks hint at quantum risk for lattice cryptography migration",
+   "url": "https://quantumzeitgeist.com/anthropic-attacks-hint-quantum-risk-lattice/",
+   "summary": "Recent research from Anthropic demonstrates how AI could advance methods to attack lattice-based cryptography, underpinning NIST’s ML-KEM and ML-DSA standards.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-11T21:56:09Z",
+   "first_seen": "2026-12-12T08:46:40Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ai-attacks-hint-quantum-risk-lattice.png"
+  },
+  {
+   "id": "72c9994c2a9f058a",
+   "title": "Signed record batches speed up quantum-safe data logging",
+   "url": "https://quantumzeitgeist.com/qedgechaindb-quantum-safe-data-logging-record/",
+   "summary": "QEdgeChainDB improves resilient IoT telemetry with post-quantum signatures, finalizing 187,200 logical records on a standard host.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-11T21:04:21Z",
+   "first_seen": "2026-12-12T08:46:40Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/signed-record-batches-speed-up-quantum-safe-data.jpg"
+  },
+  {
+   "id": "c23bf96b64bc5c8d",
+   "title": "Half of US interviewed have no post-quantum plans",
+   "url": "https://quantumzeitgeist.com/u-s-post-quantum-plans-half/",
+   "summary": "The researchers interviewed 13 IT and cybersecurity leaders at U.S. colleges and universities in summer 2026, finding about half of participants reported no post-quantum cryptography (PQC) plans, and only one described concrete goals. Funding, knowledge and capacity were the main barriers to PQC readiness.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-11T21:01:44Z",
+   "first_seen": "2026-12-12T08:46:40Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/half-us-interviewed-post-quantum-plans.png"
+  },
+  {
+   "id": "aefde5fa8fe82485",
+   "title": "Chip design framework assesses security of quantum key distribution",
+   "url": "https://quantumzeitgeist.com/qkd-quantum-key-distribution-chip-design/",
+   "summary": "Integrated photonics offers a platform for compact quantum key distribution (QKD) systems, but standard design kits for classical optical communications may introduce security risks due to minor device imperfections. A framework is introduced to evaluate components in chip-based QKD, combining electromagnetic simulations with compact modeling to…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-11T20:56:17Z",
+   "first_seen": "2026-12-12T08:46:40Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/chip-design-framework-assesses-security-quantum-scaled.jpeg"
+  },
+  {
+   "id": "efa9a52586ad5f1a",
+   "title": "Simula UiB wins 60M NOK to build quantum-safe data sharing",
+   "url": "https://quantumzeitgeist.com/simula-uib-wins-60m-nok-data/",
+   "summary": "Simula UiB received NOK 60 million from the Research Council of Norway to build Norway’s capacity in quantum-safe cryptography and secure data sharing, as part of NOK 200 million in funding for digital resilience. Two projects led by Simula UiB—Priennor and Cryptagile—received NOK 30 million each to address secure data sharing and prepare…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-11T20:52:31Z",
+   "first_seen": "2026-12-12T08:46:40Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/simula-uib-wins-60m-nok-to-build-quantum.webp"
+  },
+  {
+   "id": "9e870640b4e38523",
+   "title": "Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme",
+   "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
+   "summary": "Insider Brief Alice & Bob has been selected to join Phase 2 of PROQCIMA, France’s national programme to develop a sovereign fault-tolerant quantum computer. The company is one of three candidates advancing to the programme’s competition phase, which will focus on experimental quantum error correction and algorithmic demonstrations on logical…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-11T19:30:52Z",
+   "first_seen": "2026-12-12T08:46:40Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-12_00-29.png"
+  },
+  {
+   "id": "5914fe837f79938d",
+   "title": "Akamai urges calm, swift action on post-quantum encryption",
+   "url": "https://quantumzeitgeist.com/post-quantum-encryption-akamai-urges-action/",
+   "summary": "In three days, post-quantum cryptography transitioned from long-range planning to front-page news, prompting the NSA to advise accelerating the move to PQC, though recent AI advances do not pose an immediate widespread threat to encryption. Akamai’s Chief Security Officer noted organizations running long-deprecated ciphers are already at risk…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-11T19:19:21Z",
+   "first_seen": "2026-12-12T08:46:40Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/akamai-urges-calm-swift-action-on-post-quantum.jpg"
+  },
+  {
+   "id": "c53d29601026e930",
+   "title": "Alice & Bob tests cat qubits in France’s PROQCIMA programme",
+   "url": "https://quantumzeitgeist.com/alice-bob-tests-cat-qubits-proqcima/",
+   "summary": "Alice & Bob shares first results from Phase 1 of PROQCIMA, the French government’s quantum computing programme, which aims to develop two prototypes of universal quantum computers supporting 1,000 logical qubits by 2032. The company assembled and operated three cat-qubit demonstrators, two on 6-qubit chips and one on a 12-qubit chip, beginning…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-11T19:18:19Z",
+   "first_seen": "2026-12-12T08:46:40Z"
+  },
+  {
+   "id": "b5712d047988be0b",
+   "title": "Hybrid email passes 136 tests, resists simulated quantum attacks",
+   "url": "https://quantumzeitgeist.com/ml-kem-hybrid-email-passes-tests/",
+   "summary": "A ten-layer architecture successfully integrates ML-KEM-768 and ML-DSA-65, ensuring all 136 automated tests completed and resisting simulated quantum attacks.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-11T18:48:00Z",
+   "first_seen": "2026-12-12T08:46:40Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/hybrid-email-passes-136-tests-resists.png"
+  },
+  {
+   "id": "174110c7f293bbcd",
+   "title": "Financial regulator pushes banks to speed up quantum-safe encryption plans",
+   "url": "https://quantumzeitgeist.com/osfi-quantum-safe-encryption-plans-financial/",
+   "summary": "OSFI urges federally regulated banks to expedite migration to post-quantum cryptography (PQC), aligning with its 2024 & 2026 bulletins.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-11T18:41:15Z",
+   "first_seen": "2026-12-12T08:46:40Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/financial-regulator-pushes-banks-speed-up-scaled.jpg"
   },
   {
    "id": "965607b760f5598d",
