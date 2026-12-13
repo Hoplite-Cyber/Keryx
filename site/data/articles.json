@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T08:46:40Z",
- "count": 1921,
+ "generated_at": "2026-12-13T00:36:26Z",
+ "count": 1934,
  "sources": [
   {
    "name": "ANSSI",
@@ -55,8 +55,8 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 0,
-   "kept": 0
+   "fetched": 100,
+   "kept": 26
   },
   {
    "name": "arXiv quant-ph",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 81
+   "kept": 80
   },
   {
    "name": "The Quantum Insider",
@@ -364,9 +364,42 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-12T08:46:40Z",
+   "date": "2026-12-13T00:36:26Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "22133def015079ec",
+   "title": "Ubuntu launches preview of post-quantum cryptography for Noble Numbat",
+   "url": "https://quantumzeitgeist.com/ubuntu-preview-post-quantum-cryptography-noble/",
+   "summary": "The Ubuntu Crypto Squad has started an effort to bring post-quantum resistant cryptography to Ubuntu 24.04 LTS (Noble Numbat), with the first testing PPA now live. This is in response to the recent NSA advisory, accelerating Ubuntu’s transition to defend against “harvest now, decrypt later” attacks.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-12T09:17:29Z",
+   "first_seen": "2026-12-13T00:36:26Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ubuntu-launches-preview-of-post-quantum-cryptography-for.jpg"
+  },
+  {
+   "id": "c43de677905584a0",
+   "title": "A classical computer can now check quantum graph states for errors",
+   "url": "https://quantumzeitgeist.com/quantum-graph-states-classical-computer-check/",
+   "summary": "Measurement-based quantum computation (MBQC) uses entangled graph states as computational resources, making verification of these states essential, and stabilizer testing is a natural approach. Researchers have presented a protocol where a fully classical verifier can certify a broad family of graph states, including cycle graph states and…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-12T09:16:47Z",
+   "first_seen": "2026-12-13T00:36:26Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/classical-computer-check-quantum-graph-states.png"
   },
   {
    "id": "2ee537092e64897b",
@@ -1828,6 +1861,21 @@
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-09_17-35.png"
   },
   {
+   "id": "b273b02f11e9df10",
+   "title": "Researchers show quantum attacks within crypto block times",
+   "url": "https://quantumzeitgeist.com/kth-royal-quantum-attacks-within-crypto/",
+   "summary": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies are possible, and researchers show how to distribute private key recovery across a network of quantum computers to reduce latency to a single operation. For the secp256k1 elliptic curve group used by major cryptocurrencies, at most 13 quantumly networked…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-09T12:56:26Z",
+   "first_seen": "2026-12-13T00:36:26Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-attacks-within-crypto-block-times.jpg"
+  },
+  {
    "id": "4b2b88eab9519f25",
    "title": "Toobit Launches $5 Million Fund for Post-Quantum Security Research",
    "url": "https://thequantuminsider.com/2026/12/09/toobit-5-million-post-quantum-security-research-fund/",
@@ -1842,6 +1890,21 @@
    "date": "2026-12-09T12:10:04Z",
    "first_seen": "2026-12-09T19:19:21Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-09_17-08.png"
+  },
+  {
+   "id": "3130de23f0be2668",
+   "title": "ML-DSA sustains at least 3,630 attestations/s at 4,000 PLCs",
+   "url": "https://quantumzeitgeist.com/ohio-university-ml-dsa-sustains-least/",
+   "summary": "A new attestation system for PLCs evaluates post-quantum signature performance, showing ML-DSA achieving at least 3,630 attestations/s across 4,000 controllers.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-09T11:57:30Z",
+   "first_seen": "2026-12-13T00:36:26Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ml-dsa-sustains-least-3630-attestationss.png"
   },
   {
    "id": "ff5bcb33fe1c571c",
@@ -1950,6 +2013,23 @@
    "date": "2026-12-09T09:31:58Z",
    "first_seen": "2026-12-09T19:19:21Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-4.29.59-AM.png"
+  },
+  {
+   "id": "56cbc67c0e2e5e6e",
+   "title": "A High-Performance HW/SW Co-Design for ML-KEM and ML-DSA on Cortex-M0 SoC FPGA",
+   "url": "https://eprint.iacr.org/2026/3277",
+   "summary": "The standardization of ML-KEM (a.k.a. CRYSTALS-Kyber) and ML-DSA (a.k.a. CRYSTALS-Dilithium) by NIST marks a pivotal milestone in the transition to post-quantum cryptography (PQC). However, deploying these modular-lattice-based algorithms on resource-constrained edge devices presents significant challenges, demanding a strict balance between low…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-09T08:52:37Z",
+   "first_seen": "2026-12-13T00:36:26Z"
   },
   {
    "id": "745c46256d647cff",
@@ -2265,6 +2345,51 @@
    "first_seen": "2026-12-09T05:30:40Z"
   },
   {
+   "id": "843cc6cb6e9a4697",
+   "title": "EVKEM: Post-Quantum Mutual Authentication for Electric Vehicle Charging",
+   "url": "https://eprint.iacr.org/2026/3269",
+   "summary": "Electric vehicles (EVs) have experienced widespread adoption. Though EVs come with many benefits such as reduced emissions and cheaper transport costs, they also pose many cybersecurity risks. EVs collect sensitive consumer data, and the public-key cryptography protecting their communication with chargers is threatened by quantum computers.…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-09T01:49:00Z",
+   "first_seen": "2026-12-13T00:36:26Z"
+  },
+  {
+   "id": "74f3450af4d28dea",
+   "title": "Quantum Cryptography without Entanglement",
+   "url": "https://eprint.iacr.org/2026/3268",
+   "summary": "One-way functions (OWFs) constitute the minimal assumption in classical cryptography, whereas this is not necessarily the case in quantum cryptography. Pseudorandom unitaries (PRUs) and pseudorandom function-like state generators (PRFSGs) could exist even if OWFs do not, yet enable many applications including IND-CPA SKE, EUF-CMA MACs, private-key…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-09T00:54:54Z",
+   "first_seen": "2026-12-13T00:36:26Z"
+  },
+  {
+   "id": "fb365fe1f2414cef",
+   "title": "IBM and AWS launch group to scale AI and quantum defences",
+   "url": "https://quantumzeitgeist.com/aws-ibm-scale-quantum-defences/",
+   "summary": "IBM and AWS launched the IBM AWS Transformation Group, a collaboration bringing together IBM Consulting’s expertise with AWS to redesign business processes with agentic AI and build a secured foundation for the post-quantum era. IBM-certified AI agents, built with AWS and IBM technologies, will be available in AWS Marketplace, and IBM Quantum Safe…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-13T00:36:26Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ibm-and-aws-launch-group-to-scale-ai.jpg"
+  },
+  {
    "id": "b974b4aa24ebfd56",
    "title": "Hidden quantum state identified in 2D materials could offer another way to store information",
    "url": "https://phys.org/news/2026-12-hidden-quantum-state-2d-materials.html",
@@ -2278,6 +2403,20 @@
    "date": "2026-12-08T23:00:05Z",
    "first_seen": "2026-12-09T05:30:40Z",
    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hidden-quantum-state-i.jpg"
+  },
+  {
+   "id": "2b229e563ca17829",
+   "title": "Where the Cycles Go: SLH-DSA Verification on the ESP32-C3 and the Cost of the Hash Driver",
+   "url": "https://eprint.iacr.org/2026/3265",
+   "summary": "Hardware SHA-256 engines are common on microcontrollers, and the SHA2 instantiation of SLH-DSA (FIPS 205) is built from SHA-256, so one would expect them to make signature verification fast. A recent study on the ESP32-C6 found a speed-up of only 1.16x for SLH-DSA-SHA2-128s. We measure SLH-DSA verification on the ESP32-C3 (RV32IMC, 160 MHz) and…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-08T22:44:29Z",
+   "first_seen": "2026-12-13T00:36:26Z"
   },
   {
    "id": "eb54c790ea621351",
@@ -2637,6 +2776,20 @@
    "date": "2026-12-08T14:09:13Z",
    "first_seen": "2026-12-08T20:55:25Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-9.08.48-AM.png"
+  },
+  {
+   "id": "ed8a6ff8dc1d125e",
+   "title": "Survival of the Compressible: Breaking the Compression Barrier in Hertzbleed Analysis of Standardized ML-KEM",
+   "url": "https://eprint.iacr.org/2026/3259",
+   "summary": "As the most time-consuming operation in lattice-based KEMs, the Number Theoretic Transform (NTT) presents a natural attack surface for frequency side-channel analysis. At CHES 2024, Yu et al. showed that specific NTT inputs induce distinct Hamming weights during multiplication; thus, an attacker measuring CPU frequency during decryption can search…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-08T13:47:14Z",
+   "first_seen": "2026-12-13T00:36:26Z"
   },
   {
    "id": "9de9fbe682b53152",
@@ -9303,6 +9456,23 @@
    "date": "2026-11-26T00:15:29Z",
    "first_seen": "2026-11-26T04:28:08Z",
    "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/25/figure1-alt-client-server-ml-kem-768-ml-dsa-87-graviton4.png"
+  },
+  {
+   "id": "7bd5d2b1c5d92941",
+   "title": "Korea finds a path to post-quantum cryptography",
+   "url": "https://quantumzeitgeist.com/quantum-cipher-work-ministry-science/",
+   "summary": "The Ministry of Science and ICT hosted the 1st Quantum-Resistant Cipher Conversion Competition & Hackathon Award Ceremony.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-11-26T00:00:00Z",
+   "first_seen": "2026-12-13T00:36:26Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/reports-koreas-first-quantum-resistant-crypto-hackathon-awards.jpg"
   },
   {
    "id": "08affcb4bf817536",
@@ -24406,6 +24576,20 @@
    "first_seen": "2026-10-26T08:46:11Z"
   },
   {
+   "id": "027407e39ddfb63d",
+   "title": "A RAM-Efficient Implementation of Falcon",
+   "url": "https://eprint.iacr.org/2026/1915",
+   "summary": "We present a RAM-efficient implementation of Falcon: RAM usage has shrunk to about 11 kB, down from about 31 kB in the previous implementation of Falcon-512. This code is furthermore faster on Arm Cortex M4, with average signature generation cost down to 13.45 million cycles. Optimization techniques include a novel variant of the FFT, replacement…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-09-07T18:57:43Z",
+   "first_seen": "2026-12-13T00:36:26Z"
+  },
+  {
    "id": "a1bbcaf1574b532a",
    "title": "IonQ team to present at Dubai’s quantum innovation event",
    "url": "https://quantumzeitgeist.com/ionq-quantum-innovation-dubais-event/",
@@ -26918,6 +27102,21 @@
    ],
    "date": "2026-04-02T08:00:13Z",
    "first_seen": "2026-10-26T08:46:11Z"
+  },
+  {
+   "id": "3634d3c29a9f913d",
+   "title": "A tight security analysis of the FIPS-205 standard (SLH-DSA)",
+   "url": "https://eprint.iacr.org/2026/632",
+   "summary": "The SPHINCS+ framework, recently standardized by NIST as SLH-DSA (FIPS 205), is a leading stateless hash-based signature scheme for the post-quantum era. Concrete-security evaluation of SPHINCS+ faces a trade-off: tight bounds require a conjectural multi-target decisional second-preimage resistance (SM-DSPR), while fully proven bounds incur…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-04-01T02:02:09Z",
+   "first_seen": "2026-12-13T00:36:26Z"
   },
   {
    "id": "475f83e8bccdf265",
