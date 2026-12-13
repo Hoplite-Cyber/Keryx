@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T00:36:26Z",
- "count": 1934,
+ "generated_at": "2026-12-13T13:48:51Z",
+ "count": 1978,
  "sources": [
   {
    "name": "ANSSI",
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 26
+   "kept": 21
   },
   {
    "name": "arXiv quant-ph",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 80
+   "kept": 81
   },
   {
    "name": "The Quantum Insider",
@@ -364,9 +364,574 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-13T00:36:26Z",
+   "date": "2026-12-13T13:48:51Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "4de8c78c6500a1c5",
+   "title": "Embedding small codes cuts error rates in qLDPC quantum computing",
+   "url": "https://quantumzeitgeist.com/harvard-small-codes-embedding-cuts-error/",
+   "summary": "High-rate quantum low-density parity-check (qLDPC) codes have the potential to significantly reduce the overhead required to protect quantum information, storing many logical qubits within a single block of physical qubits. A new framework is introduced for efficient addressable non-Clifford magic operations on high-rate codes, based on embedding…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-13T10:21:28Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/embedding-small-codes-cuts-error-rates.png"
+  },
+  {
+   "id": "3901e58db1121fc9",
+   "title": "Gordias: A Verifiable Delay Function from Richelot Isogeny Chains",
+   "url": "https://eprint.iacr.org/2026/3346",
+   "summary": "A verifiable delay function (VDF) [Boneh et al., CRYPTO 2018] takes a given number of sequential steps to evaluate, and the outcome can be efficiently verified without any secret information. A natural way to achieve this is via some succinct proof of the evaluation. [De Feo et al., ASIACRYPT 2019] remove the proof by choosing a function whose…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-13T09:11:16Z",
+   "first_seen": "2026-12-13T13:48:51Z"
+  },
+  {
+   "id": "b8ddd2139f0e3044",
+   "title": "After the NSA’s Warning, Most Regulators Told Organizations to Go Faster and Kept Their Deadlines",
+   "url": "https://postquantum.com/pqc-migration-timelines/pqc-response-nsa-warning/",
+   "summary": "Across more than twenty countries, regulators urged organizations to accelerate migration, often keeping existing target dates. Browser makers set a much shorter timetable for replacing affected certificate chains. The post After the NSA’s Warning, Most Regulators Told Organizations to Go Faster and Kept Their Deadlines appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-13T05:00:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/pqc-response-nsa-warning-1170x744.png"
+  },
+  {
+   "id": "d57d4a42b4e6b227",
+   "title": "FastPOKÉ-4D: Efficient and Secure Public-Key Encryption via Four-Dimensional Isogenies",
+   "url": "https://eprint.iacr.org/2026/3344",
+   "summary": "POKÉ, introduced by Basso and Maino at Eurocrypt 2025, is one of the fastest isogeny-based public-key encryption protocols based on a SIDH-like structure and higher-dimensional representations. Basso and Maino also suggested a four-dimensional variant, POKÉ-4D, which has recently attracted attention because of its distinctive security properties.…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-13T04:21:14Z",
+   "first_seen": "2026-12-13T13:48:51Z"
+  },
+  {
+   "id": "2ab2c846e439b7d9",
+   "title": "A Simple Fallback for Public-Key Cryptography",
+   "url": "https://eprint.iacr.org/2026/3336",
+   "summary": "Public-key cryptography enables two strangers to have a private conversation in full public view, without having agreed on a secret beforehand. It secures nearly every data connection made today. But its security rests on the computational intractability of a small set of structured mathematical problems. However, recent advances in AI-assisted…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-12T18:07:49Z",
+   "first_seen": "2026-12-13T13:48:51Z"
+  },
+  {
+   "id": "877a3ad9df4bb0f4",
+   "title": "Nigeria’s Telecom Operators Must Comply With a Cyber Framework That Includes Post-Quantum Controls by February 23, 2027",
+   "url": "https://postquantum.com/quantum-policy/nigeria-telecom-pqc-risk-compliance-2027/",
+   "summary": "Nigeria’s telecom regulator wrote post-quantum measures into its binding cyber resilience framework. The accompanying guidance tells assessors what to look for but appears to give Tier 1 providers two different assessment cycles. The post Nigeria’s Telecom Operators Must Comply With a Cyber Framework That Includes Post-Quantum Controls by February…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T11:00:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/nigeria-telecom-pqc-risk-compliance-2027-1170x744.webp"
+  },
+  {
+   "id": "5423927c4d13a47f",
+   "title": "The UAE Central Bank Wants Financial Firms to Inventory Their Cryptography and Assess Quantum Exposure Now",
+   "url": "https://postquantum.com/quantum-policy/cbuae-pqc-financial-sector/",
+   "summary": "The UAE’s central bank wants banks, insurers, exchange houses and payment providers to put cryptographic migration into the plans they already use to run their businesses. One of the hardest dependencies to map is a payment made across two institutions. The post The UAE Central Bank Wants Financial Firms to Inventory Their Cryptography and Assess…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:59:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/cbuae-pqc-financial-sector-1170x744.webp"
+  },
+  {
+   "id": "79639f04e2869e02",
+   "title": "Canada’s OSFI Wants Faster Post-Quantum Migration and Will Check Progress Through Supervision",
+   "url": "https://postquantum.com/quantum-policy/osfi-pqc-migration-supervision/",
+   "summary": "Canada’s federal financial regulator wants institutions to show what they have done to accelerate migration. Its letter points to the Cyber Centre’s 2031 and 2035 milestones and asks firms to watch for revisions. The post Canada’s OSFI Wants Faster Post-Quantum Migration and Will Check Progress Through Supervision appeared first on PostQuantum -…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:58:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/osfi-pqc-migration-supervision-1170x744.webp"
+  },
+  {
+   "id": "01024e3bc06dbd1d",
+   "title": "Austria’s FMA Makes Post-Quantum Preparation a 2027 Priority as Latvia’s Central Bank Brings Suppliers Into Scope",
+   "url": "https://postquantum.com/quantum-policy/austria-fma-latvia-pqc-banks/",
+   "summary": "Austria’s financial supervisor will follow firms’ preparations next year. Latvia’s central bank has spelled out where it expects financial institutions to begin, including the contracts they sign today. The post Austria’s FMA Makes Post-Quantum Preparation a 2027 Priority as Latvia’s Central Bank Brings Suppliers Into Scope appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:57:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/austria-fma-latvia-pqc-banks-1170x744.webp"
+  },
+  {
+   "id": "a397ed3afb901769",
+   "title": "India’s Government Think Tank, NITI Aayog, Releases a Quantum Risk Assessment Framework",
+   "url": "https://postquantum.com/quantum-policy/niti-aayog-quantum-risk-assessment/",
+   "summary": "India’s policy think tank has released a framework for assessing quantum risk. Its launch comes two days after the RBI opened a consultation on how financial institutions should prepare. The post India’s Government Think Tank, NITI Aayog, Releases a Quantum Risk Assessment Framework appeared first on PostQuantum - Quantum Computing, Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:56:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/niti-aayog-quantum-risk-assessment-1170x744.webp"
+  },
+  {
+   "id": "83af73588c765a76",
+   "title": "Cloudflare Will Reissue Managed Certificates by January 15, 2027, Ahead of the Windows Change to P-256 Roots on February 23",
+   "url": "https://postquantum.com/security-pqc/cloudflare-p256-windows-certificate-deadlines/",
+   "summary": "A Windows trust change arrives three weeks before the March browser deadline. Cloudflare says the work it handles for a site depends on who supplied the certificate visitors see. The post Cloudflare Will Reissue Managed Certificates by January 15, 2027, Ahead of the Windows Change to P-256 Roots on February 23 appeared first on PostQuantum -…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:55:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/cloudflare-p256-windows-certificate-deadlines-1170x744.webp"
+  },
+  {
+   "id": "47f997c8aeedac09",
+   "title": "South Korea’s National Security Office Reviews Which Key Systems Can Move to PQC Before the New 2031 Target",
+   "url": "https://postquantum.com/quantum-policy/south-korea-pqc-2031-critical-systems/",
+   "summary": "The presidential office reviewed which systems could move first. Separately, South Korea published draft guidance for companies and reported post-quantum pilots in five industries, including telecommunications, finance and defense. The post South Korea’s National Security Office Reviews Which Key Systems Can Move to PQC Before the New 2031 Target…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:54:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/south-korea-pqc-2031-critical-systems-1170x744.webp"
+  },
+  {
+   "id": "bfc982c4d009afe1",
+   "title": "US Financial Regulators Urge PQC Investment as the FDIC Asks Whether Its Examiners Can Assess Migration Risk",
+   "url": "https://postquantum.com/quantum-policy/fdic-pqc-bank-examinations/",
+   "summary": "One question in a US review of bank examinations asks whether the procedures themselves are adequate. A separate Financial Stability Oversight Council report says migration could take five to 15 years or longer. The post US Financial Regulators Urge PQC Investment as the FDIC Asks Whether Its Examiners Can Assess Migration Risk appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:53:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/fdic-pqc-bank-examinations-1170x744.webp"
+  },
+  {
+   "id": "bbe2beb6363e9a34",
+   "title": "Israel’s Cyber Directorate Adds Trust Now, Forge Later to Harvest Now, Decrypt Later in Its Draft PQC Guidance",
+   "url": "https://postquantum.com/security-pqc/israel-trust-now-forge-later-pqc-guidance/",
+   "summary": "Israel’s draft asks organizations to record how long a signature must remain trustworthy and whether every device that checks it can be updated. Equipment buyers get a pointed instruction about who will pay for replacement. The post Israel’s Cyber Directorate Adds Trust Now, Forge Later to Harvest Now, Decrypt Later in Its Draft PQC Guidance…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:52:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/israel-trust-now-forge-later-pqc-guidance-1170x744.webp"
+  },
+  {
+   "id": "303f1d9de0edc556",
+   "title": "Apple Starts Phasing Out P-256 CA Keys Across Every Trust Purpose, With Two More Deadlines in 2027",
+   "url": "https://postquantum.com/security-pqc/apple-root-program-p256-ca-deadlines/",
+   "summary": "Apple’s first restriction is already in force. A second follows on January 15 and the March 15 block will apply regardless of the key a subscriber chose for its own certificate. The post Apple Starts Phasing Out P-256 CA Keys Across Every Trust Purpose, With Two More Deadlines in 2027 appeared first on PostQuantum - Quantum Computing, Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:51:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/apple-root-program-p256-ca-deadlines-1170x744.webp"
+  },
+  {
+   "id": "aaad391730cf148b",
+   "title": "Chrome Publishes Its Quantum-Resistant Root Policy as Let’s Encrypt Aims for February 2027 Issuance",
+   "url": "https://postquantum.com/security-pqc/chrome-quantum-root-program-merkle-tree-certificates/",
+   "summary": "Google has set out the rules for issuers and independent mirrors. Let’s Encrypt is aiming for early February, but websites also need browsers that can verify the new certificates. The post Chrome Publishes Its Quantum-Resistant Root Policy as Let’s Encrypt Aims for February 2027 Issuance appeared first on PostQuantum - Quantum Computing, Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:50:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/chrome-quantum-root-program-merkle-tree-certificates-1170x744.webp"
+  },
+  {
+   "id": "4563a2c311ed4e0d",
+   "title": "The Ethereum Foundation Backs a First-Quarter 2027 Target for Hegotá, With the Validator Switch Still Undecided",
+   "url": "https://postquantum.com/security-pqc/ethereum-hegota-post-quantum-q1-2027/",
+   "summary": "The Foundation is backing early 2027 for opt-in protection of user accounts. Two competing approaches to consensus remain on the table, with different implications for how many validators participate at a time. The post The Ethereum Foundation Backs a First-Quarter 2027 Target for Hegotá, With the Validator Switch Still Undecided appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:49:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/ethereum-hegota-post-quantum-q1-2027-1170x744.webp"
+  },
+  {
+   "id": "a8dcfe11c883fff8",
+   "title": "The UK Government Sets January 1, 2031 for Priority PQC Migration, While a Bank of England Report Says the End of 2031",
+   "url": "https://postquantum.com/quantum-policy/uk-pqc-deadline-january-2031/",
+   "summary": "Two official UK publications give dates nearly a year apart for the same high-priority work. The government’s December action plan repeats the date the NCSC gave a week earlier. The post The UK Government Sets January 1, 2031 for Priority PQC Migration, While a Bank of England Report Says the End of 2031 appeared first on PostQuantum - Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:48:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/uk-pqc-deadline-january-2031-1170x744.webp"
+  },
+  {
+   "id": "b37eb8294e430554",
+   "title": "The ECB Has Started Asking Banks How Ready They Are to Change Their Cryptography",
+   "url": "https://postquantum.com/quantum-policy/ecb-pqc-bank-readiness-survey/",
+   "summary": "ECB Banking Supervision has begun discussions with banks ahead of supervisory follow-up. The EBA says banks themselves must decide which uses of cryptography fall into Europe’s earlier migration window. The post The ECB Has Started Asking Banks How Ready They Are to Change Their Cryptography appeared first on PostQuantum - Quantum Computing…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:47:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/ecb-pqc-bank-readiness-survey-1170x744.webp"
+  },
+  {
+   "id": "a03646efcd8f5124",
+   "title": "India’s RBI Panel Proposes Quantum-Safe Migration for High-Priority Systems by 2028 and Broader Adoption by 2029",
+   "url": "https://postquantum.com/quantum-policy/rbi-q-safe-banks-2029/",
+   "summary": "An expert committee wants board approval, a named executive and a cryptographic bill of materials. The Reserve Bank of India is accepting comments until December 22. The post India’s RBI Panel Proposes Quantum-Safe Migration for High-Priority Systems by 2028 and Broader Adoption by 2029 appeared first on PostQuantum - Quantum Computing, Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:46:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/rbi-q-safe-banks-2029-1170x744.webp"
+  },
+  {
+   "id": "36af55ff5c7898b2",
+   "title": "Australia’s Reserve Bank Separates the Card Industry’s AES Upgrade From Post-Quantum Migration",
+   "url": "https://postquantum.com/quantum-policy/rba-payments-aes-pqc/",
+   "summary": "The RBA is holding off on new payment rules while industry upgrades cryptography. APRA has already begun asking a group of banks, insurers and superannuation funds how they are preparing. The post Australia’s Reserve Bank Separates the Card Industry’s AES Upgrade From Post-Quantum Migration appeared first on PostQuantum - Quantum Computing…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:45:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/rba-payments-aes-pqc-1170x744.webp"
+  },
+  {
+   "id": "baac1088956f7dbe",
+   "title": "Taiwan Tells Government Agencies to Start Cryptographic Inventories Before Its Migration Handbook Arrives",
+   "url": "https://postquantum.com/quantum-policy/taiwan-agencies-pqc-inventory-december/",
+   "summary": "Taiwan’s vice premier asked agencies to begin inventory, risk assessment and migration planning immediately. The digital ministry expects to issue the government strategy and a practical handbook by the end of December. The post Taiwan Tells Government Agencies to Start Cryptographic Inventories Before Its Migration Handbook Arrives appeared first…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:44:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/taiwan-agencies-pqc-inventory-december-1170x744.webp"
+  },
+  {
+   "id": "3d5911431fff7c51",
+   "title": "Solana Targets March 31, 2027 for Post-Quantum Asset Security and the End of 2027 for Consensus",
+   "url": "https://postquantum.com/security-pqc/solana-post-quantum-recovery-keys-march-2027/",
+   "summary": "Solana’s proposed recovery system would allow users to register backup keys under several signature schemes. Its new working group includes the firms that will have to make that work for customers who never hold their own keys. The post Solana Targets March 31, 2027 for Post-Quantum Asset Security and the End of 2027 for Consensus appeared first…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:43:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/solana-post-quantum-recovery-keys-march-2027-1170x744.webp"
+  },
+  {
+   "id": "33e5444e8aab26a5",
+   "title": "India Gives Certifying Authorities Ten Days to File Revised Signing Requests and Caps New User Signature Certificates at One Year",
+   "url": "https://postquantum.com/security-pqc/india-cca-signature-certificates/",
+   "summary": "India is changing the keys used to sign documents and shortening the lifetime of new certificates ahead of a move to post-quantum signatures. The first requirement took effect on the day of the order. The post India Gives Certifying Authorities Ten Days to File Revised Signing Requests and Caps New User Signature Certificates at One Year appeared…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:42:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/india-cca-signature-certificates-1170x744.webp"
+  },
+  {
+   "id": "b5ebc66f879e07ec",
+   "title": "The HKMA Says Hong Kong Banks Could Move From 2.3 to 5 or 6 Out of 10 on Quantum Readiness by 2028",
+   "url": "https://postquantum.com/quantum-policy/hkma-quantum-preparedness-2028/",
+   "summary": "Hong Kong has put a second measurement between its first survey and its 2030 objective. A new toolkit gives banks a common way to ask suppliers and counterparties about dependencies. The post The HKMA Says Hong Kong Banks Could Move From 2.3 to 5 or 6 Out of 10 on Quantum Readiness by 2028 appeared first on PostQuantum - Quantum Computing, Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:41:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/hkma-quantum-preparedness-2028-1170x744.webp"
+  },
+  {
+   "id": "d6c68aa9709d7d26",
+   "title": "PCI SSC Leaves Its Cryptographic Minimums Alone and Points Merchants to a Requirement They Already Have",
+   "url": "https://postquantum.com/security-pqc/pci-ssc-cryptography-pqc-urgency/",
+   "summary": "The Payment Card Industry Security Standards Council has given assessors and merchants a common reference point for the December warnings. The relevant requirement has been in force since March 2025. The post PCI SSC Leaves Its Cryptographic Minimums Alone and Points Merchants to a Requirement They Already Have appeared first on PostQuantum -…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:40:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/pci-ssc-cryptography-pqc-urgency-1170x744.webp"
+  },
+  {
+   "id": "c5dbc4be6f7a9985",
+   "title": "Sweden’s Riksbank Finds Weak Management Support for PQC as Norwegian Banks Face a 2030 Target",
+   "url": "https://postquantum.com/quantum-policy/riksbank-swedish-norwegian-finance-pqc/",
+   "summary": "Sweden’s central bank has found a risk that migration at Swedish financial firms will run late. Across the border, Finance Norway is reminding its members how little time remains under the industry’s own timetable. The post Sweden’s Riksbank Finds Weak Management Support for PQC as Norwegian Banks Face a 2030 Target appeared first on PostQuantum -…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:39:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/riksbank-swedish-norwegian-finance-pqc-1170x744.webp"
+  },
+  {
+   "id": "a89cffd5758bbf40",
+   "title": "Denmark, Finland and the Netherlands Urge Organizations to Start Moving on PQC Under Existing Guidance",
+   "url": "https://postquantum.com/security-pqc/denmark-finland-netherlands-accelerate-pqc/",
+   "summary": "Three European agencies want organizations to move faster. Denmark put critical systems first, Finland reaffirmed its algorithm advice and the Dutch pointed organizations to the information they most need to protect. The post Denmark, Finland and the Netherlands Urge Organizations to Start Moving on PQC Under Existing Guidance appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:38:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/denmark-finland-netherlands-accelerate-pqc-1170x744.webp"
+  },
+  {
+   "id": "ce1ee199386b2eaa",
+   "title": "More Than 15% of UAE Critical Infrastructure Entities Have Begun Moving to PQC, the Government’s Cyber Chief Says",
+   "url": "https://postquantum.com/security-pqc/uae-critical-infrastructure-pqc-migration/",
+   "summary": "The UAE describes two routes to quantum-resistant cryptography and reports how many critical infrastructure operators have begun. Abu Dhabi’s government is starting with a verified inventory. The post More Than 15% of UAE Critical Infrastructure Entities Have Begun Moving to PQC, the Government’s Cyber Chief Says appeared first on PostQuantum -…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:37:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/uae-critical-infrastructure-pqc-migration-1170x744.webp"
+  },
+  {
+   "id": "2233e0ecb0198930",
+   "title": "BaFin Wants a First Post-Quantum Roadmap Approved by June 30, 2027, Even If the Inventory Is Unfinished",
+   "url": "https://postquantum.com/quantum-policy/bafin-pqc-roadmap-june-2027/",
+   "summary": "Germany’s financial supervisor has taken away two familiar reasons for postponing a management decision on PQC. Firms can bring their first roadmap to management before they have final costs or a complete inventory. The post BaFin Wants a First Post-Quantum Roadmap Approved by June 30, 2027, Even If the Inventory Is Unfinished appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:36:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/bafin-pqc-roadmap-june-2027-1170x744.webp"
+  },
+  {
+   "id": "638c0b7d5c49b4ab",
+   "title": "Europe’s Certification Group Says ML-KEM Must Be Combined With Classical Cryptography in Its Evaluation Guidance",
+   "url": "https://postquantum.com/security-pqc/eucc-ml-kem-hybrid-rules/",
+   "summary": "A December update to Europe’s agreed cryptographic mechanisms uses stronger language for lattice-based key encapsulation than its general advice on hybrid deployment. Vendors need to know exactly where it applies. The post Europe’s Certification Group Says ML-KEM Must Be Combined With Classical Cryptography in Its Evaluation Guidance appeared…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:35:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/eucc-ml-kem-hybrid-rules-1170x744.webp"
+  },
+  {
+   "id": "d707e8b5de163984",
+   "title": "Estonia Wants to Be Ready to Issue Quantum-Resistant ID Cards by 2030, ERR Reports",
+   "url": "https://postquantum.com/security-pqc/estonia-quantum-resistant-id-cards-2030/",
+   "summary": "Estonia’s identity authority has begun talks with its contractors about a change of chip. The date concerns the ability to switch. Existing cards will remain valid through their expiry dates, the agency told ERR. The post Estonia Wants to Be Ready to Issue Quantum-Resistant ID Cards by 2030, ERR Reports appeared first on PostQuantum - Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:34:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/estonia-quantum-resistant-id-cards-2030-1170x744.webp"
+  },
+  {
+   "id": "3b5077a29e860186",
+   "title": "Italy Calls for Four Immediate Steps on Cryptography as Switzerland Urges Companies to Prepare to Change Algorithms Again",
+   "url": "https://postquantum.com/security-pqc/italy-switzerland-cryptographic-agility-ai/",
+   "summary": "Italy’s cybersecurity agency wants public bodies and companies to start migration with the algorithms it already recommends. Switzerland’s federal cyber office is asking how readily organizations could replace or combine them. The post Italy Calls for Four Immediate Steps on Cryptography as Switzerland Urges Companies to Prepare to Change…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:33:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/italy-switzerland-cryptographic-agility-ai-1170x744.webp"
+  },
+  {
+   "id": "2a7545007958fe4f",
+   "title": "France Sets Two Dates for Quantum Risk in Product Qualification as the AMF Asks Financial Firms to Budget for Migration",
+   "url": "https://postquantum.com/quantum-policy/france-amf-anssi-pqc-qualification/",
+   "summary": "ANSSI will bring quantum risk into product qualification in 2027 and 2028. France’s markets regulator wants financial firms to account for the cryptography their suppliers operate and fund the work to replace it. The post France Sets Two Dates for Quantum Risk in Product Qualification as the AMF Asks Financial Firms to Budget for Migration…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "Normes & politiques",
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-12T10:32:00Z",
+   "first_seen": "2026-12-13T13:48:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/france-amf-anssi-pqc-qualification-1170x744.webp"
+  },
+  {
+   "id": "9e77ecc458fb0624",
+   "title": "DECaMeL: Divisible E-Cash from Module Lattices",
+   "url": "https://eprint.iacr.org/2026/3329",
+   "summary": "E-cash reproduces physical cash in the digital world, allowing users to withdraw digital money and pay with it anonymously. Practical e-cash schemes extend it with offline merchant support, divisible wallets from which one payment spends several units, and compact wallet representations. We present DECaMeL (Divisible E-Cash from Module Lattices)…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-12T09:50:38Z",
+   "first_seen": "2026-12-13T13:48:51Z"
   },
   {
    "id": "22133def015079ec",
@@ -400,6 +965,36 @@
    "date": "2026-12-12T09:16:47Z",
    "first_seen": "2026-12-13T00:36:26Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/classical-computer-check-quantum-graph-states.png"
+  },
+  {
+   "id": "5c79abe2b54e53db",
+   "title": "Flipping CRYSTALS: Generic Key Recovery via Rowhammer in Kyber and Dilithium",
+   "url": "https://eprint.iacr.org/2026/3328",
+   "summary": "The CRYSTALS suite, standardized by NIST as FIPS 203 and FIPS 204, comprises the Kyber key encapsulation mechanism and the Dilithium digital signature algorithm. Both schemes share closely related polynomial sampling procedures. In this paper, we present the first unified Rowhammer fault injection attack targeting this shared sampling logic in…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-12T09:10:02Z",
+   "first_seen": "2026-12-13T13:48:51Z"
+  },
+  {
+   "id": "1b9facc198705b45",
+   "title": "From Floating-Point to Full-Integer Arithmetic in SOLMAE-512: Implementation and Experimental Evaluation",
+   "url": "https://eprint.iacr.org/2026/3323",
+   "summary": "SOLMAE is an NTRU lattice-based post-quantum digital signature scheme that relies on floating-point arithmetic for FFT operations and Gaussian sampling. This paper investigates three Python implementations of SOLMAE-512: the original floating-point (FP) implementation, a strict Type-2 fixed-point implementation (v4), and its optimized full-integer…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-12T00:35:18Z",
+   "first_seen": "2026-12-13T13:48:51Z"
   },
   {
    "id": "2ee537092e64897b",
@@ -561,6 +1156,22 @@
    "date": "2026-12-11T18:41:15Z",
    "first_seen": "2026-12-12T08:46:40Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/financial-regulator-pushes-banks-speed-up-scaled.jpg"
+  },
+  {
+   "id": "b4ff6d62117c207a",
+   "title": "Hybrid Post-Quantum Key Establishment: From Robust Combiners to End-to-End Security",
+   "url": "https://eprint.iacr.org/2026/3320",
+   "summary": "The transition to post-quantum cryptography has shifted from the selection of isolated primitives to their composition in interoperable communication protocols. Hybrid key establishment, in which traditional and post-quantum contributions protect a shared session secret, offers an attractive hedge against both future quantum cryptanalysis and…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-11T18:08:23Z",
+   "first_seen": "2026-12-13T13:48:51Z"
   },
   {
    "id": "965607b760f5598d",
@@ -1129,6 +1740,22 @@
    "first_seen": "2026-12-11T17:11:06Z"
   },
   {
+   "id": "ed086e274abe378a",
+   "title": "Localizing Post-Quantum TLS Authentication Overhead in TLS 1.3: An Empirical Study for Migration Readiness",
+   "url": "https://eprint.iacr.org/2026/3300",
+   "summary": "Over the past few years, post-quantum cryptography has moved from a research agenda into a standardization reality, and the discussion has shifted from whether migration is necessary to how deployed systems will absorb it. Because the replacement signatures are larger by orders of magnitude, migrating TLS authentication is widely assumed to be…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-10T23:36:37Z",
+   "first_seen": "2026-12-13T13:48:51Z"
+  },
+  {
    "id": "2ea46eae2535100e",
    "title": "A 1/5 error rate is the limit for BB84 quantum key distribution",
    "url": "https://quantumzeitgeist.com/tsinghua-bb84-quantum-key-distribution-error/",
@@ -1633,6 +2260,34 @@
    "first_seen": "2026-12-10T08:21:23Z"
   },
   {
+   "id": "4f88ba4466063fef",
+   "title": "SQIsignTriangle: Isogeny-based Signatures via Modular Degree Challenges",
+   "url": "https://eprint.iacr.org/2026/3293",
+   "summary": "SQIsign is a prominent signature scheme in isogeny-based cryptography. We propose a variant, SQIsignTriangle, in which the verifier's challenge specifies a prime divisor of the degree of the response isogeny from the public-key curve to the commitment curve. Our response algorithm takes a connecting quaternion ideal and the challenge prime $c$ as…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-10T01:53:52Z",
+   "first_seen": "2026-12-13T13:48:51Z"
+  },
+  {
+   "id": "f2adaf1d39a53b21",
+   "title": "T-LeOPaRd: Efficient Threshold Oblivious PRFs from Lattices",
+   "url": "https://eprint.iacr.org/2026/3292",
+   "summary": "In this work, we introduce a threshold oblivious PRF (OPRF) scheme, called T-LeOPaRd, based on (post-quantum) lattice assumptions. Our design achieves a number of attractive features: (i) round-optimal (i.e., 2 moves), (ii) support for partial obliviousness and verifiability, and (iii) follows the versatile 2HashDH OPRF paradigm. T-LeOPaRd builds…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-10T01:09:39Z",
+   "first_seen": "2026-12-13T13:48:51Z"
+  },
+  {
    "id": "e5ff91f4b4b5adef",
    "title": "A Note from our Executive Director",
    "url": "https://letsencrypt.org/2026/12/10/eoy-letter-2026.html",
@@ -1678,6 +2333,20 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/single-ions-encode-qubits-protected-against.jpg"
   },
   {
+   "id": "4ddb00c2759e9da5",
+   "title": "Olive: A Hash-Based Successor Chain for Bitcoin Holders",
+   "url": "https://eprint.iacr.org/2026/3287",
+   "summary": "Bitcoin’s signatures rest on the discrete logarithm problem on secp256k1, which Shor’s algorithm solves; resource estimates published in 2026 put the attack at fewer than half a million physical qubits and minutes of run time. The post-quantum signature most systems are adopting, ML-DSA, rests on structured lattices, and in 2026 AI systems…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-09T18:37:24Z",
+   "first_seen": "2026-12-13T13:48:51Z"
+  },
+  {
    "id": "c81e679b6d7e8fd7",
    "title": "Rhonexum Launches Cryo-CMOS Switch Matrix for Quantum Computers",
    "url": "https://thequantuminsider.com/2026/12/09/rhonexum-launches-first-commercial-product-bernina-sm-bb/",
@@ -1691,6 +2360,20 @@
    "date": "2026-12-09T16:35:41Z",
    "first_seen": "2026-12-09T19:19:21Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-09_21-34.png"
+  },
+  {
+   "id": "313810da46f69536",
+   "title": "QuHash: A Hash-Based Incremental Set Commitment",
+   "url": "https://eprint.iacr.org/2026/3285",
+   "summary": "We present QuHash, an incremental set commitment based on a post-quantum collision-resistant hash function. QuHash records insertions and deletions in an authenticated queue. Each deletion discards obsolete entries at the head and rotates surviving entries to the tail, inspecting at most six entries. We prove that the queue holds at most \\(2n\\)…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-09T16:28:02Z",
+   "first_seen": "2026-12-13T13:48:51Z"
   },
   {
    "id": "241e887ce19ade15",
@@ -25406,6 +26089,20 @@
    "date": "2026-08-10T14:00:15Z",
    "first_seen": "2026-10-26T08:46:11Z",
    "image": "https://physicsworld.com/wp-content/uploads/2026/08/anomalous-heat-flow-using-quantum-switch-small.png"
+  },
+  {
+   "id": "298328ae86988475",
+   "title": "Code Generation of Faster Formally Verified NTT with Plantard Reduction",
+   "url": "https://eprint.iacr.org/2026/1624",
+   "summary": "We present a formally verified implementation of the ML-KEM Number-Theoretic Transform (NTT) based on Plantard arithmetic, produced via a code generator that targets ML-KEM, ML-DSA, and FN-DSA from a single parameter triple. The generator embeds a static bound analyzer that places modular reductions at code-generation time without runtime…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-08-06T05:37:52Z",
+   "first_seen": "2026-12-13T13:48:51Z"
   },
   {
    "id": "02ee42dfcaf5e138",
