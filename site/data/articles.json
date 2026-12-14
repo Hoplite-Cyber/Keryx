@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:48:51Z",
+ "generated_at": "2026-12-14T04:39:22Z",
  "count": 1978,
  "sources": [
   {
@@ -55,8 +55,8 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 100,
-   "kept": 21
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv quant-ph",
@@ -314,7 +314,7 @@
    "category": "Industrie",
    "ok": true,
    "fetched": 798,
-   "kept": 44
+   "kept": 47
   },
   {
    "name": "OpenSSL",
@@ -364,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-13T13:48:51Z",
+   "date": "2026-12-14T04:39:22Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
