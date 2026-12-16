@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T15:11:23Z",
+ "generated_at": "2026-12-16T15:35:54Z",
  "count": 2000,
  "sources": [
   {
    "name": "ANSSI",
    "category": "Officiel",
    "ok": true,
-   "fetched": 203,
+   "fetched": 204,
    "kept": 14
   },
   {
@@ -327,7 +327,7 @@
    "name": "IETF – blog",
    "category": "Officiel",
    "ok": true,
-   "fetched": 610,
+   "fetched": 611,
    "kept": 5
   },
   {
@@ -364,9 +364,26 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-16T15:11:23Z",
+   "date": "2026-12-16T15:35:54Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "bf165ebd4716a52a",
+   "title": "Bitcoin accounts unaffected by quantum threat, Rhino says",
+   "url": "https://quantumzeitgeist.com/accounts-unaffected-bitcoin-quantum-threat-rhino/",
+   "summary": "Rhino Bitcoin confirmed customer accounts and Bitcoin holdings on its platform remain secure following recent post-quantum cryptography announcements.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-16T15:12:58Z",
+   "first_seen": "2026-12-16T15:35:54Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/bitcoin-accounts-unaffected-quantum-threat-rhino.png"
   },
   {
    "id": "9f38e43bb275ace4",
@@ -30930,20 +30947,6 @@
    "date": "2025-12-28T14:00:13Z",
    "first_seen": "2026-10-26T08:46:11Z",
    "image": "https://physicsworld.com/wp-content/uploads/2025/02/Low-Res_Left-to-right-Benjamin-Wilhelm_Xi-Yu_Prof-Andrea-Morello_Dr-Danielle-Holmes.jpg"
-  },
-  {
-   "id": "b8b1b4b9e95cfc96",
-   "title": "IonQ | IonQ CEO on Timeline to Quantum Value",
-   "url": "https://ionq.com/news/ionq-ceo-on-timeline-to-quantum-value",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2025-12-24T01:01:21Z",
-   "first_seen": "2026-10-26T08:46:11Z"
   }
  ]
 }
