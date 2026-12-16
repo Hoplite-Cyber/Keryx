@@ -70,6 +70,12 @@ main { padding-bottom: 64px; flex: 1 0 auto; width: 100%; }
 
 /* Pouls de la semaine : courbes avec étiquettes directes, sans boîte */
 .pv-t { font-size: 1.3rem; font-weight: 600; padding-bottom: 10px; border-bottom: 2px solid var(--txt); margin-bottom: 4px; }
+.pn { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: .84rem; }
+.pn-r { color: var(--gris); font-weight: 600; min-width: 9.5em; white-space: nowrap; text-align: center; }
+.pn-b { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--filet); background: var(--surf); color: var(--txt); font-size: 1.15rem; line-height: 1; padding: 0 0 2px; }
+.pn-b:hover:not(:disabled) { background: var(--hover); border-color: var(--txt); }
+.pn-b:disabled { opacity: .35; cursor: default; }
+.pn-now { margin-left: auto; background: none; border: 0; color: var(--accent-text); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; padding: 4px 0; }
 .pd-wrap { position: relative; margin-top: 10px; }
 .pd { width: 100%; height: auto; display: block; touch-action: pan-y; }
 .pd-tip { position: absolute; top: -2px; z-index: 5; white-space: nowrap; background: var(--tip-bg); color: var(--tip-fg); border-radius: 6px; padding: 3px 8px; font-size: .74rem; pointer-events: none; }

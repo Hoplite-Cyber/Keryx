@@ -35,17 +35,18 @@
   const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : "#"); // seuls les liens http(s) sont cliquables
   const link = (a, inner) => `<a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${inner}</a>`;
 
-  const state = { articles: [], sources: [], generatedAt: null, view: "une", theme: "all", shown: 15, query: "", day: "" };
+  const state = { articles: [], sources: [], generatedAt: null, view: "une", theme: "all", shown: 15, query: "", day: "", pOff: 0 };
   const primary = (a) => a.themes.map((id) => THEMES.find((t) => t.id === id)).find(Boolean) || OTHER;
   const imageOf = (a) => (SHOW_IMAGES && a.image && /^https?:\/\//i.test(a.image) ? a.image : null);
 
   // Nombre d'articles par jour pour un sujet : tableau de `days` valeurs, du plus ancien à aujourd'hui.
-  function buckets(themeId, days) {
+  // `end` décale la fenêtre vers le passé (0 = jusqu'à aujourd'hui).
+  function buckets(themeId, days, end = 0) {
     const out = new Array(days).fill(0);
     for (const a of state.articles) {
       if (themeId && !a.themes.includes(themeId)) continue;
-      const d = dayDiff(a.date);
-      if (d < days) out[days - 1 - d]++;
+      const d = dayDiff(a.date) - end;
+      if (d >= 0 && d < days) out[days - 1 - d]++;
     }
     return out;
   }
@@ -97,18 +98,26 @@
   function renderPouls() {
     const dark = isDark(), cv = (t) => (dark ? CURVE_DARK[t.id] : t.curve), lbl = (t) => (dark ? CURVE_DARK[t.id] : t.text);
     const gridC = dark ? "#26394b" : "#dde3e9", numC = dark ? "#7f93a6" : "#8a96a3", axisC = dark ? "#9fb0c0" : "#5c6f80";
-    const data = THEMES.map((t) => ({ t, d: buckets(t.id, 14), n: count7(t.id) })).sort((a, b) => b.n - a.n);
+    const end = state.pOff * 14, maxAge = Math.max(0, ...state.articles.map((a) => dayDiff(a.date)));
+    const data = THEMES.map((t) => { const d = buckets(t.id, 14, end); return { t, d, n: d.reduce((s, v) => s + v, 0) }; }).sort((a, b) => b.n - a.n);
     const W = 380, H = 190, L = 6, R = 104, T = 10, B = 24, max = Math.max(1, ...data.flatMap((r) => r.d));
     const x = (i) => L + (W - L - R) * i / 13, y = (n) => T + (H - T - B) * (1 - n / max);
     const grid = [0, 1, 2, 3].map((k) => { const v = max * k / 3; return `<line x1="${L}" x2="${W - R}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="${gridC}"/><text x="${W - R + 6}" y="${(y(v) + 4).toFixed(1)}" fill="${numC}" font-size="10">${Math.round(v)}</text>`; }).join("");
     const lines = data.map((r) => `<polyline fill="none" stroke="${cv(r.t)}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="${r.d.map((n, i) => `${x(i).toFixed(1)},${y(n).toFixed(1)}`).join(" ")}"/>`).join("");
     const labels = data.map((r) => ({ r, y: y(r.d[13]) })).sort((a, b) => a.y - b.y);
     for (let i = 1; i < labels.length; i++) if (labels[i].y - labels[i - 1].y < 15) labels[i].y = labels[i - 1].y + 15; // évite le chevauchement des noms
+    const maxY = H - 10; // les noms restent dans le cadre : on remonte ceux qui dépassent
+    if (labels[labels.length - 1].y > maxY) { labels[labels.length - 1].y = maxY; for (let i = labels.length - 2; i >= 0; i--) labels[i].y = Math.min(labels[i].y, labels[i + 1].y - 15); }
     const names = labels.map(({ r, y: yy }) => `<circle cx="${x(13).toFixed(1)}" cy="${y(r.d[13]).toFixed(1)}" r="3.2" fill="${cv(r.t)}"/><text x="${W - R + 26}" y="${(yy + 4).toFixed(1)}" fill="${lbl(r.t)}" font-size="12" font-weight="600">${esc(SHORT[r.t.id] || r.t.id)}</text>`).join("");
-    const summary = data.map((r) => `${r.t.id} : ${r.n} articles sur 7 jours`).join(" ; ");
-    const dayOf = (i) => new Date(Date.now() - (13 - i) * DAY_MS);
+    const dayOf = (i) => new Date(Date.now() - (13 - i + end) * DAY_MS);
+    const thisYear = new Date().getFullYear(), withYear = dayOf(0).getFullYear() !== thisYear || dayOf(13).getFullYear() !== thisYear;
+    const rangeFmt = withYear ? new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short", year: "numeric" }) : dayFormat; // l'année n'apparaît que hors de l'année en cours
+    const range = `${rangeFmt.format(dayOf(0))} – ${rangeFmt.format(dayOf(13))}`;
+    const summary = `Du ${range}. ` + data.map((r) => `${r.t.id} : ${r.n} articles`).join(" ; ");
     const ticks = [0, 3, 6, 9].map((i) => `<text x="${x(i).toFixed(1)}" y="${H - 6}" fill="${axisC}" font-size="10.5"${i === 0 ? "" : ' text-anchor="middle"'}>${dayFormat.format(dayOf(i))}</text>`).join("");
-    $("pouls").innerHTML = `<h2 class="pv-t">L'activité sur quatorze jours</h2><div class="pd-wrap"><svg class="pd" viewBox="0 0 ${W} ${H}" role="img" aria-label="Courbes d'activité par sujet. ${esc(summary)}">${grid}${lines}${names}${ticks}<text x="${x(13)}" y="${H - 6}" fill="${axisC}" font-size="10.5" text-anchor="end">aujourd'hui</text><line class="pd-guide" y1="${T}" y2="${H - B}" stroke="${numC}" stroke-dasharray="3 3" visibility="hidden"/><rect class="pd-hit" x="0" y="0" width="${W - R + 6}" height="${H}" fill="transparent"/></svg><div class="pd-tip" hidden></div></div>`;
+    const hasOlder = (state.pOff + 1) * 14 <= maxAge;
+    const nav = `<div class="pn"><button type="button" class="pn-b" data-pn="1" aria-label="14 jours précédents"${hasOlder ? "" : " disabled"}>‹</button><span class="pn-r">${range}</span><button type="button" class="pn-b" data-pn="-1" aria-label="14 jours suivants"${state.pOff === 0 ? " disabled" : ""}>›</button>${state.pOff ? `<button type="button" class="pn-now" data-pn="0">Aujourd'hui</button>` : ""}</div>`;
+    $("pouls").innerHTML = `<h2 class="pv-t">L'activité sur quatorze jours</h2>${nav}<div class="pd-wrap"><svg class="pd" viewBox="0 0 ${W} ${H}" role="img" aria-label="Courbes d'activité par sujet. ${esc(summary)}">${grid}${lines}${names}${ticks}<text x="${x(13)}" y="${H - 6}" fill="${axisC}" font-size="10.5" text-anchor="end">${end === 0 ? "aujourd'hui" : dayFormat.format(dayOf(13))}</text><line class="pd-guide" y1="${T}" y2="${H - B}" stroke="${numC}" stroke-dasharray="3 3" visibility="hidden"/><rect class="pd-hit" x="0" y="0" width="${W - R + 6}" height="${H}" fill="transparent"/></svg><div class="pd-tip" hidden></div></div>`;
 
     const wrap = $("pouls").querySelector(".pd-wrap"), svg = wrap.querySelector("svg"), guide = svg.querySelector(".pd-guide"), tip = wrap.querySelector(".pd-tip");
     let cur = 13;
@@ -116,7 +125,7 @@
     const show = (ev) => {
       const box = svg.getBoundingClientRect();
       cur = Math.max(0, Math.min(13, Math.round(((ev.clientX - box.left) / box.width * W - L) / ((W - L - R) / 13))));
-      const gx = x(cur).toFixed(1), n = state.articles.filter((a) => dayDiff(a.date) === 13 - cur).length;
+      const gx = x(cur).toFixed(1), n = state.articles.filter((a) => dayDiff(a.date) === 13 - cur + end).length;
       guide.setAttribute("x1", gx); guide.setAttribute("x2", gx); guide.setAttribute("visibility", "visible");
       tip.textContent = `${dayWord.format(dayOf(cur))} · ${n}`;
       tip.hidden = false;
@@ -293,6 +302,13 @@
 
   function bindEvents() {
     bindTheme();
+    $("pouls").addEventListener("click", (e) => { // flèches de la courbe : fenêtre de 14 jours précédente / suivante
+      const b = e.target.closest("[data-pn]");
+      if (!b || b.disabled) return;
+      const v = Number(b.dataset.pn);
+      state.pOff = v === 0 ? 0 : Math.max(0, state.pOff + v);
+      renderPouls();
+    });
     $("topics").addEventListener("click", (e) => { // bloc de sujet : « Toute l'actu » filtrée sur ce sujet
       const b = e.target.closest(".tb");
       if (!b) return;
