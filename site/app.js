@@ -35,7 +35,7 @@
   const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : "#"); // seuls les liens http(s) sont cliquables
   const link = (a, inner) => `<a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${inner}</a>`;
 
-  const state = { articles: [], sources: [], generatedAt: null, view: "une", theme: "all", shown: 15, query: "", day: "", pEnd: 0, pPin: false };
+  const state = { articles: [], sources: [], generatedAt: null, view: "une", theme: "all", shown: 15, query: "", day: "", pEnd: 0, pPin: false, since: 0, newOnly: false, miniOff: false };
   const primary = (a) => a.themes.map((id) => THEMES.find((t) => t.id === id)).find(Boolean) || OTHER;
   const imageOf = (a) => (SHOW_IMAGES && a.image && /^https?:\/\//i.test(a.image) ? a.image : null);
 
@@ -209,6 +209,29 @@
       `<a class="tb" href="#actu" data-theme="${esc(t.id)}" style="--bg:${t.bg};--fg:${t.fg}"><span class="n">${esc(t.id)}</span><b>${count7(t.id)}</b></a>`).join("")}</div>`;
   }
 
+  // Nouveautés : ce qui a été collecté depuis la dernière visite (mémorisée dans le navigateur, jamais envoyée).
+  const SEEN_KEY = "pqc-last-seen";
+  const readSeen = () => { try { return Number(localStorage.getItem(SEEN_KEY)) || 0; } catch (e) { return 0; } };
+  const writeSeen = () => { try { localStorage.setItem(SEEN_KEY, String(Date.now())); } catch (e) { /* stockage indisponible */ } };
+  const isNew = (a) => state.since > 0 && Date.parse(a.first_seen || a.date) > state.since;
+  const ago = (iso) => {
+    const m = Math.max(0, Math.round((Date.now() - Date.parse(iso)) / 60000));
+    if (m < 60) return `il y a ${Math.max(1, m)} min`;
+    if (m < 48 * 60) return `il y a ${Math.round(m / 60)} h`;
+    return fmt(iso);
+  };
+
+  // Mini-briefing : les nouveautés depuis la dernière visite, en trois titres, avec accès au détail.
+  function renderMini() {
+    const box = $("mini"), fresh = state.articles.filter(isNew);
+    if (state.miniOff || !fresh.length) { box.hidden = true; return; }
+    const score = (a) => (a.summary ? 1 : 0) + a.themes.length * 0.5 + Math.max(0, 1 - dayDiff(a.date) / 7);
+    const sources = new Set(), picks = []; // les plus utiles d'abord, une seule fois par source
+    for (const a of fresh.slice().sort((x, y) => score(y) - score(x))) { if (sources.has(a.source)) continue; sources.add(a.source); picks.push(a); if (picks.length === 3) break; }
+    box.hidden = false;
+    box.innerHTML = `<div class="mh"><p class="mk">Depuis votre dernière visite</p><span class="mn">${plural(fresh.length, "nouveauté", "nouveautés")}</span><button type="button" class="mx" aria-label="Masquer le mini-briefing">×</button></div><ul>${picks.map((a) => `<li>${link(a, `<span class="t">${esc(a.title)}</span>`)}<small>${esc(a.source)} · ${ago(a.first_seen || a.date)}</small></li>`).join("")}</ul><div class="ma"><button type="button" class="m-all">Tout voir (${fresh.length})</button><button type="button" class="m-brief">Briefing du jour</button></div>`;
+  }
+
   /* ---------- À la une ---------- */
   function renderUne() {
     const arts = state.articles;
@@ -229,6 +252,7 @@
     $("minis").innerHTML = rest.slice(0, 6).map((a) => card(a)).join("");
     renderPouls();
     renderTopics();
+    renderMini();
     $("brief").innerHTML = `<h2>En bref</h2>` + rest.slice(6, 11).map((a) => `<a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer"><span class="t">${esc(a.title)}</span><small>${esc(a.source)} · ${fmt(a.date)}</small></a>`).join("");
 
     const byCat = arts.reduce((m, a) => ((m[a.category] = (m[a.category] || 0) + 1), m), {});
@@ -250,9 +274,10 @@
     }
     $("tabs").innerHTML = [["all", "Tout"], ...THEMES.map((t) => [t.id, t.id])].map(([id, label]) => `<button class="tab" data-id="${esc(id)}" aria-pressed="${state.theme === id}">${esc(label)}</button>`).join("");
     $("fday").value = state.day; $("fday-x").hidden = !state.day; $("fper").disabled = !!state.day;
+    $("newf").hidden = !state.newOnly;
     const src = fsrc.value, per = $("fper").value, lang = $("flang").value, now = new Date(), q = state.query;
     const list = state.articles.filter((a) =>
-      (state.theme === "all" || a.themes.includes(state.theme)) && (src === "all" || a.source === src) &&
+      (!state.newOnly || isNew(a)) && (state.theme === "all" || a.themes.includes(state.theme)) && (src === "all" || a.source === src) &&
       (state.day ? ymd(new Date(a.date)) === state.day : (per === "all" || dayDiff(a.date, now) < Number(per))) && (lang === "all" || (a.lang || "en") === lang) &&
       (!q || `${a.title} ${a.summary} ${a.source}`.toLowerCase().includes(q)));
     $("count").textContent = plural(list.length, "article", "articles");
@@ -383,6 +408,14 @@
     $("flang").addEventListener("change", () => { state.shown = 15; renderActu(); });
     $("fday").addEventListener("change", () => { state.day = $("fday").value; state.shown = 15; renderActu(); });
     $("fday-x").addEventListener("click", () => { state.day = ""; state.shown = 15; renderActu(); });
+    $("newf").addEventListener("click", () => { state.newOnly = false; state.shown = 15; renderActu(); });
+    $("mini").addEventListener("click", (e) => { // mini-briefing
+      if (e.target.closest(".mx")) { state.miniOff = true; renderMini(); }
+      else if (e.target.closest(".m-all")) { state.newOnly = true; state.theme = "all"; state.day = ""; state.shown = 15; show("actu"); window.scrollTo(0, 0); }
+      else if (e.target.closest(".m-brief")) { brief.i = 0; show("briefing"); }
+    });
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") writeSeen(); }); // on retient le moment où l'on quitte l'appli
+    addEventListener("pagehide", writeSeen);
     $("more").addEventListener("click", () => { state.shown += 12; renderActu(); });
 
     $("tiles").addEventListener("click", (e) => { const t = e.target.closest(".tile"); if (t) openPanel(shownSources[t.dataset.i]); });
@@ -406,6 +439,7 @@
   }
 
   async function init() {
+    state.since = readSeen();
     bindEvents();
     try {
       const res = await fetch("data/articles.json", { cache: "no-store" });

@@ -52,6 +52,7 @@
 
   <main class="wrap" id="contenu">
     <section class="view" id="v-une">
+      <aside class="mini" id="mini" hidden aria-label="Mini-briefing"></aside>
       <div class="dateline"><span id="date"></span><span class="upd" id="upd"></span><button class="go" id="gob" type="button">▶ Briefing du jour</button></div>
       <div class="front">
         <div class="maincol"><a id="lead" class="lead"></a><div class="minis" id="minis"></div></div>
@@ -67,6 +68,7 @@
         <select id="fper" aria-label="Période"><option value="all">Toute la période</option><option value="1">24 h</option><option value="7">7 jours</option><option value="30">30 jours</option></select>
         <select id="flang" aria-label="Langue"><option value="all">Toutes les langues</option><option value="fr">Français uniquement</option><option value="en">Anglais uniquement</option></select>
         <span class="dayf"><input type="date" id="fday" aria-label="Jour précis"><button type="button" id="fday-x" hidden aria-label="Effacer le jour">×</button></span>
+        <button type="button" class="newf" id="newf" hidden>Nouveautés depuis votre dernière visite ×</button>
         <span class="count" id="count" aria-live="polite"></span>
       </div>
       <div class="mosaic" id="grid"></div>
