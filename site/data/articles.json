@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:35:54Z",
+ "generated_at": "2026-12-16T15:49:01Z",
  "count": 2000,
  "sources": [
   {
@@ -217,7 +217,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Usine Digitale",
@@ -364,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-16T15:35:54Z",
+   "date": "2026-12-16T15:49:01Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
