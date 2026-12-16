@@ -424,5 +424,8 @@
     }
   }
 
+  // Installation comme appli et consultation hors connexion (voir sw.js)
+  if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => { /* le site marche sans */ }));
+
   init();
 })();
