@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T07:29:38Z",
+ "generated_at": "2026-12-16T15:11:23Z",
  "count": 2000,
  "sources": [
   {
    "name": "ANSSI",
    "category": "Officiel",
    "ok": true,
-   "fetched": 202,
+   "fetched": 203,
    "kept": 14
   },
   {
@@ -112,14 +112,14 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 83
+   "kept": 84
   },
   {
    "name": "The Quantum Insider",
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 3
+   "kept": 5
   },
   {
    "name": "ETSI – actualités",
@@ -168,7 +168,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "LeMagIT",
@@ -217,7 +217,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Usine Digitale",
@@ -272,7 +272,7 @@
    "category": "Industrie",
    "ok": true,
    "fetched": 100,
-   "kept": 47
+   "kept": 46
   },
   {
    "name": "Pasqal",
@@ -293,7 +293,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Futura Sciences",
@@ -364,9 +364,294 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-16T07:29:38Z",
+   "date": "2026-12-16T15:11:23Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "9f38e43bb275ace4",
+   "title": "Atsign launches fast-track program for post-quantum encryption in days",
+   "url": "https://quantumzeitgeist.com/atsign-fast-track-program-post-encryption/",
+   "summary": "Atsign announced its PQC Fast Track program, which will protect connections to an organization's most critical systems with post-quantum encryption within days. The program is free for 30 days, with pilots starting in January, following the NSA’s urging to accelerate the move to post-quantum cryptography (PQC) two weeks prior.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques",
+    "QKD"
+   ],
+   "date": "2026-12-16T15:04:26Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/atsign-fast-track-program-post-quantum.png"
+  },
+  {
+   "id": "ca4adf74921aa89e",
+   "title": "Smallstep launches post-quantum certificates with ACME support",
+   "url": "https://quantumzeitgeist.com/smallstep-post-quantum-certificates-acme-support/",
+   "summary": "Smallstep launched early access to post-quantum ML-DSA certificates issued through ACME, following the NSA’s December 2 call to accelerate the move to post-quantum cryptography. The company also began early access to signd, its free hosted device identity service, and launched Operation Silent Night, its annual holiday challenge.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-16T15:04:20Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/smallstep-launches-post-quantum-certificates-with-acme-support.jpg"
+  },
+  {
+   "id": "46cf81661792e7be",
+   "title": "Ellaworx AI shields AI agents with post-quantum encryption",
+   "url": "https://quantumzeitgeist.com/ellanet-post-quantum-encryption-ellaworx-shields/",
+   "summary": "Ellaworx AI launched Ellanet, a private network securing AI agent communication with Post Quantum Cryptography (PQC).",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-16T15:04:16Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ellaworx-ai-shields-agents-post-quantum.png"
+  },
+  {
+   "id": "9e8cfa47f37eeb46",
+   "title": "Building Trusted Quantum, DAOU DATA Plan Seoul Joint Venture for Quantum Support",
+   "url": "https://quantumzeitgeist.com/daou-data-btq-plan-seoul-quantum/",
+   "summary": "BTQ Technologies signed a binding term sheet with DAOU DATA for exclusive distribution of MIMIQ and a proposed Seoul joint venture. The agreement provides US$8.5 million in aggregate minimum financial commitments to BTQ in years two and three, and DDxBTQ will offer local support in South Korea.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-16T14:36:50Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/trusted-quantum-daou-data-plan-seoul.png"
+  },
+  {
+   "id": "71b42d2c9b6d44e2",
+   "title": "Mozilla accelerates Firefox’s shift to post-quantum encryption now",
+   "url": "https://quantumzeitgeist.com/post-quantum-encryption-mozilla-firefox-shift/",
+   "summary": "Mozilla is accelerating its decade-long preparation for the post-quantum transition, driven by recent advances and guidance from the US National Security Agency.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-16T13:51:59Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/mozilla-accelerates-firefoxs-shift-to-post-quantum-encryption-scaled.webp"
+  },
+  {
+   "id": "faf9fb113eacbd72",
+   "title": "JumpCloud PQC Readiness scans keys for quantum exposure",
+   "url": "https://quantumzeitgeist.com/jumpcloud-pqc-readiness-scans-keys-quantum/",
+   "summary": "JumpCloud announced a preview of JumpCloud PQC Readiness, an assessment that identifies potential quantum exposure in the keys and certificates behind everyday access and device trust. The assessment uses existing JumpCloud directory and device data, helping IT teams see which users and devices could be affected and decide what to review first.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-16T13:51:53Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/jumpcloud-pqc-readiness-scans-keys-quantum.png"
+  },
+  {
+   "id": "9cc2cd65068ca321",
+   "title": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
+   "url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+   "summary": "Insider Brief Xanadu has released PennyLane 2.0 in open beta, adding updated tools for quantum resource estimation, compilation and the development of fault-tolerant quantum programs. The company says PennyLane 2.0 can compile substantially larger quantum programs in approximately three minutes on a standard laptop, compared with several hours for…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-16T13:19:28Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-16_18-18.png"
+  },
+  {
+   "id": "7ab876972e560f77",
+   "title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+   "url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+   "summary": "Insider Brief QuantumCT has purchased a D-Wave gate-model quantum computer for $15 million, becoming the company’s first customer for its gate-model systems. D-Wave has completed its first 17-qubit gate-model system, which is now operational and undergoing benchmarking of error-detected and error-corrected operations. The system will be deployed…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-16T13:14:07Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-16_18-13.png"
+  },
+  {
+   "id": "255066bda15805c4",
+   "title": "Xiphera sees rising demand for post-quantum cryptography",
+   "url": "https://quantumzeitgeist.com/post-quantum-cryptography-xiphera-sees-demand/",
+   "summary": "Xiphera grew its business and expanded its product portfolio in 2026, with significant IP licensing revenue from ASIC and FPGA customers. The adoption of Post-Quantum Cryptography is accelerating, and Xiphera is seeing an increasing number of customer inquiries and requirements.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-16T13:05:59Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/xiphera-sees-rising-demand-post-quantum.png"
+  },
+  {
+   "id": "f8404922074404a4",
+   "title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+   "url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+   "summary": "Insider Brief QphoX raised €25 million ($29 million) in a Series A funding round co-led by Wind Capital and Santander Climate Fund to advance optical interconnects for distributed quantum computing. The company’s quantum transducer converts microwave photons into optical photons, enabling quantum processors to communicate over optical fiber, and…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-16T13:05:00Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/QphoX-Delft-Netherlands_team-1.jpeg"
+  },
+  {
+   "id": "f7eb04afa9d2cfca",
+   "title": "Xanadu’s PennyLane 2.0 scales quantum application development",
+   "url": "https://quantumzeitgeist.com/pennylane-2-0-xanadu-scales-quantum-application/",
+   "summary": "Xanadu announced PennyLane 2.0, a major upgrade to its open-source quantum software development platform, PennyLane. The upgrade seeks to drive the industry toward fault-tolerant, error-corrected quantum computing, providing tools to design and build fault-tolerant quantum programs.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-16T12:53:59Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/xanadus-pennylane-20-scales-quantum-application-development.jpg"
+  },
+  {
+   "id": "84500bb9c9ec15cf",
+   "title": "Zapata Quantum shares quantum encryption ‘break point’ estimate",
+   "url": "https://quantumzeitgeist.com/zapata-quantum-encryption-shares-point/",
+   "summary": "At Q2B, Zapata Quantum unveiled its Q-Day Clock, estimating when quantum computers could challenge RSA and elliptic-curve encryption.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-16T11:38:17Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/zapata-quantum-shares-encryption-point-estimate.jpg"
+  },
+  {
+   "id": "614b3cc1ab503481",
+   "title": "BaFin sets27 for German banks’ quantum-safe roadmaps",
+   "url": "https://quantumzeitgeist.com/bafin-sets27-german-banks-quantum-safe/",
+   "summary": "Germany’s BaFin issued Supervisory Notice 11/2026, demanding financial firms begin transitioning to post-quantum cryptography now, with a roadmap due June 30, 2027.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-16T11:34:21Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/bafin-sets27-german-banks-quantum-safe.png"
+  },
+  {
+   "id": "655ffc9090bd8fa8",
+   "title": "Air Force seeks qubit science for fault-tolerant computing",
+   "url": "https://quantumzeitgeist.com/fault-tolerant-computing-air-force-qubit/",
+   "summary": "The Air Force seeks novel qubit designs to advance robust, scalable quantum computing—specifically, technologies enabling quantum error correction.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-16T11:15:56Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/air-force-seeks-qubit-science-for-fault-tolerant.jpg"
+  },
+  {
+   "id": "75bce9596c182207",
+   "title": "Circle targets27 for post-quantum crypto across USDC and Arc",
+   "url": "https://quantumzeitgeist.com/post-quantum-crypto-circle-targets27-usdc/",
+   "summary": "Circle is hardening USDC, EURC, Arc, CCTP, Gateway, Circle Mint, cirBTC, and USYC for the post-quantum era, targeting March 31, 2027 for the most sensitive keys. The company is working with cryptographers and partners to migrate all USDC to pq-safe keys, encouraging the ecosystem to target the same date.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-16T11:15:16Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/circle-targets27-post-quantum-crypto-across.png"
+  },
+  {
+   "id": "1eb1c475c01df328",
+   "title": "Universal source compression tightens security for quantum key distribution",
+   "url": "https://quantumzeitgeist.com/riken-quantum-key-distribution-universal-source/",
+   "summary": "Practical quantum key distribution (QKD) protocols require a finite-size security proof, and the conventional phase error correction (PEC) approach cannot achieve the asymptotically optimal key rate. This work proposes a new PEC-type strategy, achieving an asymptotically optimal key rate through a virtual protocol based on universal source…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-16T09:41:08Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/universal-source-compression-tightens-security-quantum.png"
+  },
+  {
+   "id": "5e8f1d3952a906bf",
+   "title": "Sonicium Publishes Technical Paper on Its Cloud Quantum Randomness Service",
+   "url": "https://thequantuminsider.com/2026/12/16/sonicium-quantum-lab-technical-paper-quantum-randomness-service/",
+   "summary": "Insider Brief Sonicium Quantum Lab has published an open arXiv preprint documenting the technical methods behind its cloud quantum randomness service, Sonicium Entropy. The paper reports entropy assessments on IBM Heron processors, including 0.853 bits per sample on ibm_marrakesh and a median of 0.839 bits per sample across 135 channels on…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-16T09:39:22Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-16_14-37.png"
+  },
+  {
+   "id": "085b5db58286ff29",
+   "title": "US Air Force Opens Search for Fundamentally New Qubit Designs",
+   "url": "https://thequantuminsider.com/2026/12/16/us-air-force-opens-search-for-fundamentally-new-qubit-designs/",
+   "summary": "Insider Brief The U.S. Air Force plans to fund up to eight research projects exploring new types of qubits that could help enable fault-tolerant quantum computing. The program will offer researchers up to $500,000 annually for three years to experimentally investigate new qubit technologies, with separate funding available for theoretical…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-16T09:35:57Z",
+   "first_seen": "2026-12-16T15:11:23Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Rethinking-the-qubit-1.png"
   },
   {
    "id": "351faa2a8bb6caff",
@@ -30658,275 +30943,6 @@
     "Ordinateurs quantiques"
    ],
    "date": "2025-12-24T01:01:21Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "6d9d74b8a6e883e7",
-   "title": "IonQ | Einride and IonQ Use Quantum Computing to Optimize Electric Freight Logistics",
-   "url": "https://ionq.com/news/einride-and-ionq-partnership-uses-quantum-computing-to-optimize-the-logistics-of-electric-and-autonomous-freight",
-   "summary": "Einride and IonQ announce initial results from a quantum computing partnership to optimize electric and autonomous freight logistics using real-world commercial transport data.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2025-12-23T17:02:56Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/693ad1cc5bb2d028b5616a6b_OG%20Image%20(5).jpg"
-  },
-  {
-   "id": "7903dd26518c83c4",
-   "title": "IonQ | IonQ Demonstrates World-First Quantum Cognition Models",
-   "url": "https://ionq.com/news/ionq-demonstrates-world-first-quantum-cognition-models",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2025-12-18T18:05:00Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/691733fdcc86e9ebbd563603_ionq-og-2021-10-11.jpg"
-  },
-  {
-   "id": "6d02e54212d4fa98",
-   "title": "Quantum cluster targets business growth",
-   "url": "https://physicsworld.com/a/quantum-cluster-targets-business-growth/",
-   "summary": "The Harwell Quantum Cluster is building on the success of the National Quantum Computing Centre to catalyse innovation and enable UK-based companies to thrive in a global marketplace The post Quantum cluster targets business growth appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2025-12-18T12:52:22Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://physicsworld.com/wp-content/uploads/2025/12/2025-12-nqcc-na-image01.jpg"
-  },
-  {
-   "id": "ba1ef4173f4a0d00",
-   "title": "NIST Physicists Bring Unruly Molecules to the Quantum Party",
-   "url": "https://www.nist.gov/news-events/news/2025/12/nist-physicists-bring-unruly-molecules-quantum-party",
-   "summary": "Molecules can serve as versatile building blocks for quantum technologies, but they are much harder to control than atoms.",
-   "source": "NIST",
-   "category": "Officiel",
-   "themes": [
-    "Normes & politiques"
-   ],
-   "date": "2025-12-18T12:00:00Z",
-   "first_seen": "2026-10-19T14:47:11Z",
-   "image": "https://www.nist.gov/sites/default/files/styles/social/public/images/2025/12/17/DSC04321_copy.jpg?itok=T-nrEzQA",
-   "lang": "en"
-  },
-  {
-   "id": "95784049d8e9fdfe",
-   "title": "Qubit ‘recycling’ gives neutral-atom quantum computing a boost",
-   "url": "https://physicsworld.com/a/qubit-recycling-gives-neutral-atom-quantum-computing-a-boost/",
-   "summary": "Reducing atom loss and re-using already-measured atoms enables more complex quantum computations The post Qubit ‘recycling’ gives neutral-atom quantum computing a boost appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2025-12-18T09:00:25Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "7460141bd357e91c",
-   "title": "Position paper on quantum key distribution",
-   "url": "https://cyber.gouv.fr/nous-connaitre/publications/publications-internationales/position-paper-on-quantum-key-distribution/",
-   "summary": "",
-   "source": "ANSSI",
-   "category": "Officiel",
-   "lang": "en",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2025-12-11T00:00:00Z",
-   "first_seen": "2026-10-20T12:52:48Z"
-  },
-  {
-   "id": "94d1cbaa3492e281",
-   "title": "Oak Ridge Quantum Science Center prioritizes joined-up thinking, multidisciplinary impacts",
-   "url": "https://physicsworld.com/a/oak-ridge-quantum-science-center-prioritizes-joined-up-thinking-multidisciplinary-impacts/",
-   "summary": "QSC to accelerate convergence of quantum computing and exascale high-performance computing The post Oak Ridge Quantum Science Center prioritizes joined-up thinking, multidisciplinary impacts appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2025-12-08T14:00:07Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://physicsworld.com/wp-content/uploads/2025/12/ornl-qsc-travis-frontier-web.jpg"
-  },
-  {
-   "id": "523df760456b8944",
-   "title": "Quantum-scale thermodynamics offers a tighter definition of entropy",
-   "url": "https://physicsworld.com/a/quantum-scale-thermodynamics-offers-a-tighter-definition-of-entropy/",
-   "summary": "New formulation sheds light on the three-level maser The post Quantum-scale thermodynamics offers a tighter definition of entropy appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2025-12-03T16:18:34Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "0b7be31addb34467",
-   "title": "L'algorithme haetae lauréat de la compétition coréenne de cryptographie post-quantique",
-   "url": "https://cyber.gouv.fr/actualites/lalgorithme-haetae-laur%C3%A9at-de-la-comp%C3%A9tition-cor%C3%A9enne-de-cryptographie-post-quantique/",
-   "summary": "",
-   "source": "ANSSI",
-   "category": "Officiel",
-   "lang": "fr",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2025-12-03T00:00:00Z",
-   "first_seen": "2026-10-20T12:52:48Z"
-  },
-  {
-   "id": "456467d9778a0df7",
-   "title": "La distribution quantique de clé son utilisation et ses limites",
-   "url": "https://cyber.gouv.fr/actualites/la-distribution-quantique-de-cl%C3%A9-son-utilisation-et-ses-limites/",
-   "summary": "",
-   "source": "ANSSI",
-   "category": "Officiel",
-   "lang": "fr",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2025-12-02T00:00:00Z",
-   "first_seen": "2026-10-20T12:52:48Z"
-  },
-  {
-   "id": "71857dddb275dfc0",
-   "title": "Cryptographie post-quantique les travaux de L'ANSSI",
-   "url": "https://cyber.gouv.fr/actualites/cryptographie-post-quantique-les-travaux-de-lanssi/",
-   "summary": "",
-   "source": "ANSSI",
-   "category": "Officiel",
-   "lang": "fr",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "Normes & politiques"
-   ],
-   "date": "2025-12-02T00:00:00Z",
-   "first_seen": "2026-10-20T12:52:48Z"
-  },
-  {
-   "id": "56a4339739c5de81",
-   "title": "Pour L'ANSSI la cryptographie post-quantique post-quantum cryptography ou PQC représente la voie la plus prometteuse pour se prémunir contre la menace quantique la transition…",
-   "url": "https://cyber.gouv.fr/actualites/pour-lanssi-la-cryptographie-post-quantique-post-quantum-cryptography-ou-pqc-repr%C3%A9sente-la-voie-la-plus-prometteuse-pour-se-pr%C3%A9munir-contre-la-menace-quantique-la-transition-post-quantique-repose-notamment-sur-la-mise-%C3%A0-disposition-pour-les-uti/",
-   "summary": "",
-   "source": "ANSSI",
-   "category": "Officiel",
-   "lang": "fr",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "Normes & politiques",
-    "QKD"
-   ],
-   "date": "2025-12-02T00:00:00Z",
-   "first_seen": "2026-10-20T12:52:48Z"
-  },
-  {
-   "id": "74a92464a6c43d4a",
-   "title": "One Fell Swoop: A Single-Trace Key-Recovery Attack on the Falcon Signing Algorithm",
-   "url": "https://eprint.iacr.org/2025/2159",
-   "summary": "Falcon, a lattice-based signature scheme selected for NIST post-quantum standardization, is notable for its compact signature size alongside a complex signing procedure involving extensive floating-point arithmetic. Prior side-channel attacks on Falcon signing, while demonstrating vulnerabilities, have consistently required a large number of power…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2025-11-27T15:23:49Z",
-   "first_seen": "2026-11-17T02:25:08Z"
-  },
-  {
-   "id": "9a731ddec4f67dee",
-   "title": "Quantum gravity: we explore spin foams and other potential solutions to this enduring challenge",
-   "url": "https://physicsworld.com/a/quantum-gravity-we-explore-spin-foams-and-other-potential-solutions/",
-   "summary": "Bianca Dittrich of the Perimeter Institute is our podcast guest The post Quantum gravity: we explore spin foams and other potential solutions to this enduring challenge appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2025-11-27T15:00:43Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "2eb245b00629da8d",
-   "title": "Ramy Shelbaya: the physicist and CEO capitalizing on quantum randomness",
-   "url": "https://physicsworld.com/a/ramy-shelbaya-the-physicist-and-ceo-capitalizing-on-quantum-randomness/",
-   "summary": "Ramy Shelbaya from Quantum Dice talks about using quantum mechanics to generate random numbers The post Ramy Shelbaya: the physicist and CEO capitalizing on quantum randomness appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2025-11-25T13:59:34Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://physicsworld.com/wp-content/uploads/2025/11/2025-11-careers-demming-shelbaya-635x635.jpg"
-  },
-  {
-   "id": "f9ee5f927d9b76f2",
-   "title": "New \"Generation Y\" Hierarchy of Root and Intermediate Certificates",
-   "url": "https://letsencrypt.org/2025/11/24/gen-y-hierarchy.html",
-   "summary": "In a ceremony held in September, Let’s Encrypt generated two new Root Certification Authorities (CAs) and six new Intermediate CAs, which we’re collectively calling the “Generation Y” hierarchy. Now we’re moving to begin issuing certificates from this new hierarchy, and to submit it to various root programs for inclusion in their trust stores. The…",
-   "source": "Let's Encrypt",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2025-11-24T00:00:00Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://letsencrypt.org/images/blog/2025-11-24-gen-y-hierarchy.png"
-  },
-  {
-   "id": "018fe2a621ad7d7e",
-   "title": "New Post-Quantum IBE leveraging maturity, efficiency and security of standard schemes",
-   "url": "https://eprint.iacr.org/2025/2143",
-   "summary": "Many Identity-Based Encryption (IBE) schemes rely on the hardness of the Discrete Logarithm Problem, making them vulnerable to quantum attacks. In recent years, lattice-based cryptography has emerged as a source of Post-Quantum cryptosystems, for example with Kyber, Dilithium and Falcon chosen by NIST to be standardized as ML-KEM, ML-DSA and…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "Normes & politiques"
-   ],
-   "date": "2025-11-23T18:12:03Z",
-   "first_seen": "2026-11-04T02:08:57Z"
-  },
-  {
-   "id": "907112ee94ded958",
-   "title": "Quantum 2.0: Paul Davies on the next revolution in physics",
-   "url": "https://physicsworld.com/a/quantum-2-0-paul-davies-on-the-next-revolution-in-physics/",
-   "summary": "Peering into a near future where quantum science blends with AI. What are the implications for science, society and the arts? The post Quantum 2.0: Paul Davies on the next revolution in physics appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2025-11-19T13:00:07Z",
    "first_seen": "2026-10-26T08:46:11Z"
   }
  ]
