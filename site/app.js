@@ -35,7 +35,7 @@
   const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : "#"); // seuls les liens http(s) sont cliquables
   const link = (a, inner) => `<a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${inner}</a>`;
 
-  const state = { articles: [], sources: [], generatedAt: null, view: "une", theme: "all", shown: 15, query: "", day: "", pOff: 0 };
+  const state = { articles: [], sources: [], generatedAt: null, view: "une", theme: "all", shown: 15, query: "", day: "", pEnd: 0, pPin: false };
   const primary = (a) => a.themes.map((id) => THEMES.find((t) => t.id === id)).find(Boolean) || OTHER;
   const imageOf = (a) => (SHOW_IMAGES && a.image && /^https?:\/\//i.test(a.image) ? a.image : null);
 
@@ -92,51 +92,115 @@
     fxStops.set(root, stops);
   }
 
-  /* ---------- Pouls de la semaine : courbes sur quatorze jours, étiquettes au bout des lignes ---------- */
+  /* ---------- Courbe d'activité : on la fait glisser pour remonter dans le temps ; la mini-carte du bas s'épaissit pendant le geste ---------- */
   const isDark = () => document.documentElement.dataset.theme === "dark";
   const CURVE_DARK = { "PQC": "#7fb4de", "QKD": "#ca814d", "Menace quantique": "#e8eef3", "Normes & politiques": "#e6b794", "Ordinateurs quantiques": "#6fd0c6" };
+  let seriesCache = null;
+  function series() { // articles par jour et par sujet, sur tout l'historique conservé
+    if (seriesCache && seriesCache.src === state.articles) return seriesCache;
+    const N = Math.max(30, Math.max(0, ...state.articles.map((a) => dayDiff(a.date))) + 1);
+    const counts = THEMES.map(() => new Array(N).fill(0)), total = new Array(N).fill(0);
+    for (const a of state.articles) { const g = dayDiff(a.date); total[g]++; THEMES.forEach((t, i) => { if (a.themes.includes(t.id)) counts[i][g]++; }); }
+    seriesCache = { src: state.articles, N, counts, total, maxAll: Math.max(1, ...counts.flat()), maxTotal: Math.max(1, ...total) };
+    return seriesCache;
+  }
+  let poulsStop = null;
   function renderPouls() {
-    const dark = isDark(), cv = (t) => (dark ? CURVE_DARK[t.id] : t.curve), lbl = (t) => (dark ? CURVE_DARK[t.id] : t.text);
-    const gridC = dark ? "#26394b" : "#dde3e9", numC = dark ? "#7f93a6" : "#8a96a3", axisC = dark ? "#9fb0c0" : "#5c6f80";
-    const end = state.pOff * 14, maxAge = Math.max(0, ...state.articles.map((a) => dayDiff(a.date)));
-    const data = THEMES.map((t) => { const d = buckets(t.id, 14, end); return { t, d, n: d.reduce((s, v) => s + v, 0) }; }).sort((a, b) => b.n - a.n);
-    const W = 380, H = 190, L = 6, R = 104, T = 10, B = 24, max = Math.max(1, ...data.flatMap((r) => r.d));
-    const x = (i) => L + (W - L - R) * i / 13, y = (n) => T + (H - T - B) * (1 - n / max);
-    const grid = [0, 1, 2, 3].map((k) => { const v = max * k / 3; return `<line x1="${L}" x2="${W - R}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="${gridC}"/><text x="${W - R + 6}" y="${(y(v) + 4).toFixed(1)}" fill="${numC}" font-size="10">${Math.round(v)}</text>`; }).join("");
-    const lines = data.map((r) => `<polyline fill="none" stroke="${cv(r.t)}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="${r.d.map((n, i) => `${x(i).toFixed(1)},${y(n).toFixed(1)}`).join(" ")}"/>`).join("");
-    const labels = data.map((r) => ({ r, y: y(r.d[13]) })).sort((a, b) => a.y - b.y);
-    for (let i = 1; i < labels.length; i++) if (labels[i].y - labels[i - 1].y < 15) labels[i].y = labels[i - 1].y + 15; // évite le chevauchement des noms
-    const maxY = H - 10; // les noms restent dans le cadre : on remonte ceux qui dépassent
-    if (labels[labels.length - 1].y > maxY) { labels[labels.length - 1].y = maxY; for (let i = labels.length - 2; i >= 0; i--) labels[i].y = Math.min(labels[i].y, labels[i + 1].y - 15); }
-    const names = labels.map(({ r, y: yy }) => `<circle cx="${x(13).toFixed(1)}" cy="${y(r.d[13]).toFixed(1)}" r="3.2" fill="${cv(r.t)}"/><text x="${W - R + 26}" y="${(yy + 4).toFixed(1)}" fill="${lbl(r.t)}" font-size="12" font-weight="600">${esc(SHORT[r.t.id] || r.t.id)}</text>`).join("");
-    const dayOf = (i) => new Date(Date.now() - (13 - i + end) * DAY_MS);
-    const thisYear = new Date().getFullYear(), withYear = dayOf(0).getFullYear() !== thisYear || dayOf(13).getFullYear() !== thisYear;
-    const rangeFmt = withYear ? new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short", year: "numeric" }) : dayFormat; // l'année n'apparaît que hors de l'année en cours
-    const range = `${rangeFmt.format(dayOf(0))} – ${rangeFmt.format(dayOf(13))}`;
-    const summary = `Du ${range}. ` + data.map((r) => `${r.t.id} : ${r.n} articles`).join(" ; ");
-    const ticks = [0, 3, 6, 9].map((i) => `<text x="${x(i).toFixed(1)}" y="${H - 6}" fill="${axisC}" font-size="10.5"${i === 0 ? "" : ' text-anchor="middle"'}>${dayFormat.format(dayOf(i))}</text>`).join("");
-    const hasOlder = (state.pOff + 1) * 14 <= maxAge;
-    const nav = `<div class="pn"><button type="button" class="pn-b" data-pn="1" aria-label="14 jours précédents"${hasOlder ? "" : " disabled"}>‹</button><span class="pn-r">${range}</span><button type="button" class="pn-b" data-pn="-1" aria-label="14 jours suivants"${state.pOff === 0 ? " disabled" : ""}>›</button>${state.pOff ? `<button type="button" class="pn-now" data-pn="0">Aujourd'hui</button>` : ""}</div>`;
-    $("pouls").innerHTML = `<h2 class="pv-t">L'activité sur quatorze jours</h2>${nav}<div class="pd-wrap"><svg class="pd" viewBox="0 0 ${W} ${H}" role="img" aria-label="Courbes d'activité par sujet. ${esc(summary)}">${grid}${lines}${names}${ticks}<text x="${x(13)}" y="${H - 6}" fill="${axisC}" font-size="10.5" text-anchor="end">${end === 0 ? "aujourd'hui" : dayFormat.format(dayOf(13))}</text><line class="pd-guide" y1="${T}" y2="${H - B}" stroke="${numC}" stroke-dasharray="3 3" visibility="hidden"/><rect class="pd-hit" x="0" y="0" width="${W - R + 6}" height="${H}" fill="transparent"/></svg><div class="pd-tip" hidden></div></div>`;
+    if (poulsStop) poulsStop();
+    const S = series(), N = S.N, dark = isDark(), cv = (t) => (dark ? CURVE_DARK[t.id] : t.curve), lbl = (t) => (dark ? CURVE_DARK[t.id] : t.text);
+    const W = 380, HT = 225, L = 6, R = 104, T = 10, pw = W - L - R, WIN = 14, uid = "p" + Math.random().toString(36).slice(2, 6);
+    const gridC = dark ? "#26394b" : "#dde3e9", numC = dark ? "#7f93a6" : "#8a96a3", gray = dark ? "#9fb0c0" : "#5c6f80";
+    const dayOf = (g) => new Date(Date.now() - g * DAY_MS), dayWord = new Intl.DateTimeFormat("fr-FR", { weekday: "short", day: "numeric", month: "short" });
+    const summary = THEMES.map((t) => `${t.id} : ${count7(t.id)} articles sur 7 jours`).join(" ; ");
+    $("pouls").innerHTML = `<h2 class="pv-t">L'activité sur quatorze jours</h2><div class="pd-wrap"><svg class="pd" viewBox="0 0 ${W} ${HT}" role="img" aria-label="Courbes d'activité par sujet. ${esc(summary)}"></svg><div class="pd-tip" hidden></div></div><div class="pd-bar"></div><p class="pd-hint">Glissez la courbe pour remonter dans le temps.</p>`;
+    const svg = $("pouls").querySelector("svg.pd"), tip = $("pouls").querySelector(".pd-tip"), bar = $("pouls").querySelector(".pd-bar");
+    const st = { end: Math.min(state.pEnd, N - WIN), win: WIN }; let k = state.pPin ? 1 : 0, target = k, hoverG = null, timer = 0, anim = 0, ovRect = null, down = null, vel = 0, raf = 0;
+    const clamp = () => { st.end = Math.max(0, Math.min(N - st.win, st.end)); state.pEnd = st.end; };
+    const step = () => pw / (st.win - 1), X = (g) => L + pw - (g - st.end) * step();
 
-    const wrap = $("pouls").querySelector(".pd-wrap"), svg = wrap.querySelector("svg"), guide = svg.querySelector(".pd-guide"), tip = wrap.querySelector(".pd-tip");
-    let cur = 13;
-    const dayWord = new Intl.DateTimeFormat("fr-FR", { weekday: "short", day: "numeric", month: "short" });
-    const show = (ev) => {
-      const box = svg.getBoundingClientRect();
-      cur = Math.max(0, Math.min(13, Math.round(((ev.clientX - box.left) / box.width * W - L) / ((W - L - R) / 13))));
-      const gx = x(cur).toFixed(1), n = state.articles.filter((a) => dayDiff(a.date) === 13 - cur + end).length;
-      guide.setAttribute("x1", gx); guide.setAttribute("x2", gx); guide.setAttribute("visibility", "visible");
-      tip.textContent = `${dayWord.format(dayOf(cur))} · ${n}`;
-      tip.hidden = false;
-      const left = (gx / W) * box.width, tw = tip.offsetWidth;
-      tip.style.left = Math.max(0, Math.min(box.width - tw, left + 8 + tw > box.width ? left - tw - 8 : left + 8)) + "px";
+    // silhouette de toute la période + cadre de la fenêtre affichée, dans le rectangle (x, y, w, h)
+    function overview(x, y, w, h, o) {
+      const xo = (g) => x + w - 4 - (g / (N - 1)) * (w - 8), lab = o.labels ? 11 : 0, hh = h - lab, pts = [];
+      for (let g = N - 1; g >= 0; g--) pts.push(`${xo(g).toFixed(1)},${(y + hh - 3 - (S.total[g] / S.maxTotal) * (hh - 6)).toFixed(1)}`);
+      const x1 = xo(st.end), x0 = xo(st.end + st.win - 1);
+      let m = `<polyline fill="none" stroke="${gray}" stroke-width="${o.thin ? 1.2 : 1.6}" stroke-opacity="${o.alpha}" points="${pts.join(" ")}"/>`;
+      m += `<rect x="${x0.toFixed(1)}" y="${(y + 1).toFixed(1)}" width="${Math.max(2, x1 - x0).toFixed(1)}" height="${(hh - 2).toFixed(1)}" rx="3" fill="#ca814d" fill-opacity="${(0.22 * o.alpha).toFixed(2)}" stroke="#ca814d" stroke-width="${o.thin ? 1.4 : 2}" stroke-opacity="${Math.max(0.55, o.alpha).toFixed(2)}"/>`;
+      if (o.labels) m += `<text x="${x + 4}" y="${y + h - 1}" fill="${gray}" font-size="9.5" fill-opacity="${o.labelAlpha.toFixed(2)}">${dayFormat.format(dayOf(N - 1))}</text><text x="${x + w - 4}" y="${y + h - 1}" text-anchor="end" fill="${gray}" font-size="9.5" fill-opacity="${o.labelAlpha.toFixed(2)}">aujourd'hui</text>`;
+      return m;
+    }
+
+    function draw() {
+      clamp();
+      const ovH = 18 + 44 * k, pb = HT - ovH - 4 - 24, Y = (n) => T + (pb - T) * (1 - n / S.maxAll);
+      const g0 = Math.max(0, Math.floor(st.end) - 1), g1 = Math.min(N - 1, Math.ceil(st.end + st.win) + 1);
+      const grid = [0, 1, 2, 3].map((q) => { const v = S.maxAll * q / 3; return `<line x1="${L}" x2="${W - R}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" stroke="${gridC}"/><text x="${W - R + 6}" y="${(Y(v) + 4).toFixed(1)}" fill="${numC}" font-size="10">${Math.round(v)}</text>`; }).join("");
+      const lines = THEMES.map((t, i) => { const p = []; for (let g = g1; g >= g0; g--) p.push(`${X(g).toFixed(1)},${Y(S.counts[i][g]).toFixed(1)}`); return `<polyline fill="none" stroke="${cv(t)}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="${p.join(" ")}"/>`; }).join("");
+      const gr = Math.min(N - 1, Math.max(0, Math.round(st.end)));
+      const labs = THEMES.map((t, i) => ({ t, y: Y(S.counts[i][gr]) })).sort((a, b) => a.y - b.y);
+      for (let i = 1; i < labs.length; i++) if (labs[i].y - labs[i - 1].y < 15) labs[i].y = labs[i - 1].y + 15; // évite le chevauchement des noms
+      const maxY = pb + 4; // et les garde dans le cadre
+      if (labs[labs.length - 1].y > maxY) { labs[labs.length - 1].y = maxY; for (let i = labs.length - 2; i >= 0; i--) labs[i].y = Math.min(labs[i].y, labs[i + 1].y - 15); }
+      const names = labs.map(({ t, y }) => `<text x="${W - R + 26}" y="${(y + 4).toFixed(1)}" fill="${lbl(t)}" font-size="12" font-weight="600">${esc(SHORT[t.id] || t.id)}</text>`).join("");
+      let ticks = "";
+      for (let g = Math.ceil(st.end / 3) * 3; g <= st.end + st.win - 1; g += 3) { const x = X(g); if (x < L + 14 || x > W - R - 14) continue; ticks += `<text x="${x.toFixed(1)}" y="${pb + 18}" fill="${gray}" font-size="10.5" text-anchor="middle">${g === 0 ? "aujourd'hui" : dayFormat.format(dayOf(g))}</text>`; }
+      const oy = HT - ovH; ovRect = { x: L, y: oy, w: W - 2 * L, h: ovH };
+      const ov = overview(ovRect.x, oy, ovRect.w, ovH, { thin: k < 0.4, alpha: 0.55 + 0.45 * k, labels: k > 0.55, labelAlpha: Math.min(1, Math.max(0, (k - 0.55) * 4)) });
+      const guide = hoverG === null ? "" : `<line x1="${X(hoverG).toFixed(1)}" x2="${X(hoverG).toFixed(1)}" y1="${T}" y2="${pb}" stroke="${numC}" stroke-dasharray="3 3"/>`;
+      svg.innerHTML = `<defs><clipPath id="${uid}"><rect x="${L - 2}" y="0" width="${pw + 4}" height="${pb + 4}"/></clipPath></defs>${grid}<g clip-path="url(#${uid})">${lines}</g>${names}${ticks}${guide}${ov}`;
+      const range = `${dayFormat.format(dayOf(Math.min(N - 1, Math.round(st.end + st.win - 1))))} – ${st.end < 0.5 ? "aujourd'hui" : dayFormat.format(dayOf(Math.round(st.end)))}`;
+      const sig = range + (st.end > 0.5) + state.pPin;
+      if (bar.dataset.sig !== sig) { bar.dataset.sig = sig; bar.innerHTML = `<span class="rg">${range}</span><span class="sp"></span>${st.end > 0.5 ? '<button type="button" class="now" data-a="now">Aujourd\'hui</button>' : ""}<button type="button" class="pin" data-a="pin" aria-pressed="${state.pPin}">Vue d'ensemble</button>`; }
+    }
+
+    // déploiement animé de la mini-carte
+    const loop = () => { const d = target - k; if (Math.abs(d) < 0.01) { k = target; anim = 0; draw(); return; } k += d * 0.2; draw(); anim = requestAnimationFrame(loop); };
+    const go = () => { if (!anim) anim = requestAnimationFrame(loop); };
+    const press = () => { clearTimeout(timer); target = 1; go(); };
+    const release = (d = 1000) => { clearTimeout(timer); timer = setTimeout(() => { if (!state.pPin) { target = 0; go(); } }, d); };
+
+    bar.addEventListener("click", (e) => {
+      const a = e.target.dataset.a;
+      if (a === "now") { st.end = 0; draw(); }
+      if (a === "pin") { state.pPin = !state.pPin; if (state.pPin) press(); else release(200); draw(); }
+    });
+
+    const geo = (e) => { const r = svg.getBoundingClientRect(), sc = W / r.width; return { vx: (e.clientX - r.left) * sc, vy: (e.clientY - r.top) * sc, r }; };
+    const inOv = (g) => ovRect && g.vx >= ovRect.x && g.vx <= ovRect.x + ovRect.w && g.vy >= ovRect.y && g.vy <= ovRect.y + ovRect.h;
+    const toAgeOv = (vx) => ((ovRect.x + ovRect.w - 4 - vx) / (ovRect.w - 8)) * (N - 1);
+    const dayAt = (vx) => Math.round(st.end + (L + pw - vx) / step());
+    const showTip = (g) => { // survol : jour et nombre d'articles
+      if (g.vx < L || g.vx > L + pw + 6 || g.vy > ovRect.y - 8) { hideTip(); return; }
+      const d = Math.max(0, Math.min(N - 1, dayAt(g.vx))); hoverG = d; draw();
+      tip.textContent = `${dayWord.format(dayOf(d))} · ${S.total[d]}`; tip.hidden = false;
+      const left = (X(d) / W) * g.r.width, tw = tip.offsetWidth;
+      tip.style.left = Math.max(0, Math.min(g.r.width - tw, left + 8 + tw > g.r.width ? left - tw - 8 : left + 8)) + "px";
     };
-    const hide = () => { tip.hidden = true; guide.setAttribute("visibility", "hidden"); };
-    svg.addEventListener("pointermove", show);
-    svg.addEventListener("pointerdown", show);
-    svg.addEventListener("pointerleave", hide);
-    svg.addEventListener("click", () => openDay(dayOf(cur)));
+    const hideTip = () => { tip.hidden = true; if (hoverG !== null) { hoverG = null; draw(); } };
+
+    svg.addEventListener("pointerdown", (e) => {
+      cancelAnimationFrame(raf); raf = 0; press(); hideTip(); const g = geo(e); try { svg.setPointerCapture(e.pointerId); } catch (_) { /* pointeur déjà relâché */ } svg.classList.add("drag");
+      if (inOv(g)) { const a = toAgeOv(g.vx), inside = a >= st.end - 0.5 && a <= st.end + st.win; down = { ov: true, off: inside ? a - st.end : st.win / 2 }; st.end = a - down.off; draw(); return; }
+      down = { x: e.clientX, end: st.end, last: e.clientX, t: performance.now(), moved: false, g }; vel = 0;
+    });
+    svg.addEventListener("pointermove", (e) => {
+      if (!down) { if (e.pointerType === "mouse") showTip(geo(e)); return; }
+      if (down.ov) { st.end = toAgeOv(geo(e).vx) - down.off; draw(); return; }
+      if (Math.abs(e.clientX - down.x) > 4) down.moved = true;
+      const kk = W / svg.getBoundingClientRect().width / step(); st.end = down.end + (e.clientX - down.x) * kk;
+      const now = performance.now(), dt = Math.max(1, now - down.t); vel = ((e.clientX - down.last) * kk) / dt; down.last = e.clientX; down.t = now; draw();
+    });
+    const up = (e) => {
+      if (!down) return; const d = down; down = null; svg.classList.remove("drag");
+      if (!d.ov && !d.moved && e.type === "pointerup" && d.g.vx >= L && d.g.vx <= L + pw + 6 && d.g.vy < ovRect.y - 8) { // simple clic : les articles de ce jour
+        openDay(dayOf(Math.max(0, Math.min(N - 1, dayAt(d.g.vx))))); release(); return;
+      }
+      let last = performance.now();
+      const tick = (now) => { const dt = now - last; last = now; st.end += vel * dt; vel *= Math.pow(0.0035, dt / 1000); const before = st.end; draw(); if (Math.abs(vel) > 0.0004 && before === st.end) raf = requestAnimationFrame(tick); else { raf = 0; release(); } };
+      if (!d.ov && Math.abs(vel) > 0.0004) raf = requestAnimationFrame(tick); else release();
+    };
+    svg.addEventListener("pointerup", up); svg.addEventListener("pointercancel", up); svg.addEventListener("pointerleave", () => { if (!down) hideTip(); });
+    poulsStop = () => { clearTimeout(timer); cancelAnimationFrame(anim); cancelAnimationFrame(raf); };
+    draw();
   }
 
   // Blocs « Explorer par sujet » : un bloc plein par thème, avec le nombre d'articles de la semaine ; un clic ouvre « Toute l'actu » filtrée.
@@ -302,13 +366,6 @@
 
   function bindEvents() {
     bindTheme();
-    $("pouls").addEventListener("click", (e) => { // flèches de la courbe : fenêtre de 14 jours précédente / suivante
-      const b = e.target.closest("[data-pn]");
-      if (!b || b.disabled) return;
-      const v = Number(b.dataset.pn);
-      state.pOff = v === 0 ? 0 : Math.max(0, state.pOff + v);
-      renderPouls();
-    });
     $("topics").addEventListener("click", (e) => { // bloc de sujet : « Toute l'actu » filtrée sur ce sujet
       const b = e.target.closest(".tb");
       if (!b) return;
