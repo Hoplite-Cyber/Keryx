@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:12:51Z",
+ "generated_at": "2026-12-17T05:59:09Z",
  "count": 2000,
  "sources": [
   {
@@ -55,22 +55,22 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 0,
-   "kept": 0
+   "fetched": 100,
+   "kept": 30
   },
   {
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 202,
-   "kept": 14
+   "fetched": 207,
+   "kept": 12
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 74,
-   "kept": 2
+   "fetched": 85,
+   "kept": 7
   },
   {
    "name": "Cloudflare Blog",
@@ -98,7 +98,7 @@
    "category": "Industrie",
    "ok": true,
    "fetched": 20,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Quantum Zeitgeist – cryptographie",
@@ -222,9 +222,8 @@
   {
    "name": "Usine Digitale",
    "category": "Presse spécialisée",
-   "ok": true,
-   "fetched": 15,
-   "kept": 0
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Wavestone RiskInsight",
@@ -314,7 +313,7 @@
    "name": "DigiCert",
    "category": "Industrie",
    "ok": true,
-   "fetched": 798,
+   "fetched": 799,
    "kept": 44
   },
   {
@@ -365,9 +364,278 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-17T00:12:51Z",
+   "date": "2026-12-17T05:59:09Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "c2fd7ce1846992e5",
+   "title": "Local Cost Observable Circuits for Loss Signal Supervision in Quantum Siamese Networks",
+   "url": "https://arxiv.org/abs/2612.25171",
+   "summary": "Quantum siamese networks provide a parameter-efficient way to learn pairwise similarity, but switch-multiplexed designs trained only with final global measurements can lose useful VQC-dependent signal or rely on post-quantum classical heads. We propose a local-cost-supervised quantum siamese architecture. The method introduces switch-controlled…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "147ab77115a1a30c",
+   "title": "Auditing Backdoors in Quantum Learning Models with Queries and State Copies",
+   "url": "https://arxiv.org/abs/2612.25424",
+   "summary": "Quantum learning models will for some time be trained by the few providers that own quantum hardware, and a buyer cannot see how a model was trained. We ask when a buyer can detect a planted backdoor, either by querying the model or by measuring copies of the quantum state that the model uses. We find that the answer depends on the phases of the…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "fc05409357c93181",
+   "title": "Quantum Position-Verification in the Plane",
+   "url": "https://arxiv.org/abs/2612.25565",
+   "summary": "Most positive results on position-based quantum cryptography (which require some restriction on the adversaries) are rigorously proven only in the 1-dimensional setting. For instance, in their original paper on the topic, Buhrman et al. gave a rigorous security analysis for a particular scheme that works in the 1-dimensional case, while offering…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "218095791b224788",
+   "title": "Monogamy Relations of Entanglement Measure Vectors",
+   "url": "https://arxiv.org/abs/2612.26187",
+   "summary": "Monogamy of entanglement fundamentally restricts how quantum correlations can be distributed among multiple parties. However, standard scalar entanglement measures collapse the spectral information of high-dimensional entanglement into a single number, rendering many essential features invisible. We develop a vectorized framework based on…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "a991160189bb3ed8",
+   "title": "Traceable Calibration and Phase-Space Characterization of IQ-Modulated Coherent States",
+   "url": "https://arxiv.org/abs/2612.26589",
+   "summary": "We present an SI-traceable metrological framework for quantitative characterization of IQ-modulated coherent states using independently calibrated balanced heterodyne detection and optical radiometry. Four-state quadrature phase-shift keying (QPSK) coherent states are characterized over detected mean photon numbers from $0.41$ to $4.62$ photons.…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "33f4521a8dc584d1",
+   "title": "An outdoor entanglement-based quantum link to a moving ground receiver",
+   "url": "https://arxiv.org/abs/2612.26734",
+   "summary": "Extending entanglement-based quantum key distribution to moving platforms requires maintaining an optical link along a continuously changing line of sight while preserving the polarization correlations between spatially separated photons. Although active pointing can compensate for the motion of the receiver, an important question is whether a…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "a493989d73bb65f6",
+   "title": "On the Power of Unentanglement with LOCC Measurements",
+   "url": "https://arxiv.org/abs/2612.27178",
+   "summary": "We investigate the power of multiple unentangled quantum provers when the verifier is restricted to local operations and classical communication (LOCC). We show that any polynomial number of such provers has the same computational power as a single quantum prover. That is, for every polynomially bounded $m$, \\[…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "7b47d35cc7ac9dde",
+   "title": "The Anticommuting Candidate for Unclonable Encryption Is Insecure",
+   "url": "https://arxiv.org/abs/2612.27196",
+   "summary": "In an unclonable bit scheme, Alice encrypts a bit and sends the quantum ciphertext to a Pirate. The Pirate splits it between Bob and Charlie, who can no longer communicate. Once they learn the key, what is the probability that they both recover the bit? In the candidate of Botteron, Broadbent, Culf, Nechita, Pellegrini, and Rochette, the $K$ keys…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "8c72637517e2a087",
+   "title": "Classifying Logical Gates in Quantum Codes via Cohomology Operations and Symmetry",
+   "url": "https://arxiv.org/abs/2411.15848",
+   "summary": "We systematically construct and classify fault-tolerant logical gates implemented by constant-depth circuits for quantum codes using cohomology operations and symmetry. These logical gates are obtained from unitary operators given by symmetry-protected topological responses, which correspond to generators of group cohomology and can be expressed…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "35122cd693ec8461",
+   "title": "Analytic properties of cross-click operators in passive multi-basis photodetection: monotonicity, exact convergence rates, and dimension reduction for quantum key distribution",
+   "url": "https://arxiv.org/abs/2607.04186",
+   "summary": "Cross clicks in a passive optical receiver constrain the photon number of an unknown input. We determine the smallest probability of a click in two or more detector groups on successive bosonic sectors. A tensor identity proves monotonicity for arbitrary finite mode number, loss, efficiency mismatch, and signal-independent background clicks…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "e95cf5ce7c32f233",
+   "title": "Learning quantum symmetries",
+   "url": "https://arxiv.org/abs/2609.38085",
+   "summary": "Quantum algorithms are powerful tools for finding symmetries of classical objects, most famously through Shor's algorithm and the Hidden Subgroup Problem (HSP). In this work, we study quantum algorithms for learning symmetries of \\emph{quantum} objects. Existing work in this area centres on the recently introduced State Hidden Subgroup Problem…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "839259c171503931",
+   "title": "Need for Coherent Access in Constructing Quantum Cryptography",
+   "url": "https://arxiv.org/abs/2609.40301",
+   "summary": "We construct quantum oracles relative to which quantum-secure one-way functions (OWFs) exist but pseudorandom states (PRSs) with superlogarithmic output length do not. At first glance, this appears to contradict the known black-box constructions of PRS generators from quantum-secure OWFs. The distinction lies in the access model to the oracles…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "6066eca19e6b351a",
+   "title": "HPPK KEM and the Lattice Reconstitution Attack",
+   "url": "https://arxiv.org/abs/2612.25659",
+   "summary": "The HPPK KEM is a cryptographic primitive intended for the post-quantum era, with benchmarked parameter sets appearing to satisfy common NIST security requirements. However, in this paper we show that its related knapsack struc- ture, while resisting a number of well-known attacks, remains vulnerable to a strong key-recovery algorithm. Our…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "fca0aa35ff690a39",
+   "title": "Pre-Q-Day Watch: A Daily Web Tracker for the Post-Quantum Transition After Early AI-Driven Cryptographic Warnings",
+   "url": "https://arxiv.org/abs/2612.25886",
+   "summary": "Websites protect their visitors with two uses of classical public-key cryptography (e.g., RSA or discrete-logarithm-based schemes). For confidentiality, a key exchange feeds into the symmetric-key encryption that hides the traffic, and for authentication, certificate authority (CA) signatures establish the server's identity. An attacker can record…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "2f48685d4d74f39e",
+   "title": "An Absorbing Problem: Second-Order Key Recovery from the Masked Keccak Absorption of a Unified ML-KEM/ML-DSA FPGA Implementation",
+   "url": "https://arxiv.org/abs/2612.26575",
+   "summary": "The transition to post-quantum cryptography has moved from standardization to deployment, and hardware accelerators for the NIST standards FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) are now becoming available. To resist side-channel analysis, these designs usually adopt the masking countermeasure, which splits every sensitive value into shares so…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "3f134f7a8d96a155",
+   "title": "Rethinking $\\mathsf{r}\\text{-}\\mathsf{PKP}$: a New Formulation for the Relaxed Permuted Kernel Problem",
+   "url": "https://arxiv.org/abs/2612.26769",
+   "summary": "The Permuted Kernel Problem (PKP) asks, on input three matrices $\\boldsymbol{H}, \\boldsymbol{X}, \\boldsymbol{Y}$, to find a permutation matrix $\\boldsymbol{P}$ such that $\\boldsymbol{H} \\boldsymbol{P} \\boldsymbol{X} = \\boldsymbol{Y}$. It underlies several post-quantum signature schemes, most notably PERK, a former candidate in the second round of…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "b830d95206f975a7",
+   "title": "Accelerating PQC migration on AWS",
+   "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
+   "summary": "In early December, Amazon, along with other technology providers including Anthropic and OpenAI, joined in support of the U.S. government’s guidance to accelerate the adoption of post-quantum cryptography (PQC). Advances in AI-assisted cryptographic research suggest that organizations should transition to higher security levels of standardized…",
+   "source": "AWS Security Blog",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T01:58:49Z",
+   "first_seen": "2026-12-17T05:59:09Z",
+   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/17/Ken-Beer.png"
+  },
+  {
+   "id": "54661805cc76da73",
+   "title": "PhiWorks Raises $2 Million USD in Pre-Seed Round",
+   "url": "https://thequantuminsider.com/2026/12/17/phiworks-raises-2-million-usd-in-pre-seed-round/",
+   "summary": "Insider Brief Australian quantum software startup PhiWorks raised $2 million in a pre-seed funding round led by Ground State Ventures to develop software for large-scale, fault-tolerant quantum computers. The company’s Rottnest Quantum Kernel is designed to manage compilation, orchestration, scheduling and runtime operations across different…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T01:08:00Z",
+   "first_seen": "2026-12-17T05:59:09Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/L-R-Gregg-Rowley-and-Simon-Devitt.jpg"
   },
   {
    "id": "20fe84d528fec147",
@@ -2386,6 +2654,22 @@
    "date": "2026-12-14T03:12:40Z",
    "first_seen": "2026-12-14T21:42:59Z",
    "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/02/quantique-1.jpg"
+  },
+  {
+   "id": "538b5763c1aa3d1f",
+   "title": "Assumption Cut Sets for Hybrid Cryptography: Common Causes Inside the Post-Quantum Standards",
+   "url": "https://eprint.iacr.org/2026/3352",
+   "summary": "Hybrid constructions are usually described as secure \"if any component is\". That reading assumes the components fail independently. Inside the standards they do not. SHA-2 sits inside Ed25519 and SLH-DSA-SHA2. Keccak sits inside ML-DSA, SLH-DSA-SHAKE, ML-KEM, HQC and the SHA3-256 combiners of X-Wing and the composite KEMs. A deployment adds more…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-13T15:20:46Z",
+   "first_seen": "2026-12-17T05:59:09Z"
   },
   {
    "id": "4de8c78c6500a1c5",
@@ -30672,284 +30956,6 @@
    "date": "2026-01-14T02:16:44Z",
    "first_seen": "2026-10-26T08:46:11Z",
    "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/69173f7ee0b83312e5a0bf8d_2022-03-21-aria.jpeg"
-  },
-  {
-   "id": "bc5805e430fcf07e",
-   "title": "IonQ | IonQ Announces Intention to Acquire Lightsynq, Expediting Quantum Computing, Quantum Internet, and Offering Clear Path to Millions of Qubits",
-   "url": "https://ionq.com/news/ionq-announces-intention-to-acquire-lightsynq-expediting-quantum-computing",
-   "summary": "Lightsynq technologies to accelerate company’s quantum computing and quantum networking roadmaps with photonic interconnect scaling and long-distance repeaters",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques",
-    "QKD"
-   ],
-   "date": "2026-01-14T02:04:57Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "8ab63f79502f10f6",
-   "title": "IonQ | IonQ Completes Acquisition of Oxford Ionics, Rapidly Accelerating Its Quantum Computing Roadmap",
-   "url": "https://ionq.com/news/ionq-completes-acquisition-of-oxford-ionics-rapidly-accelerating-its-quantum",
-   "summary": "Oxford Ionics acquisition strengthens IonQ’s leadership in quantum computing with expanded UK presence and proprietary technology stack",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T01:55:15Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "0a57f0fd0ef758e3",
-   "title": "IonQ | IonQ Appoints Marco Pistoia as Senior Vice President of Industry Relations to Drive Strategic Partnerships, Collaborations, and Quantum Advocacy",
-   "url": "https://ionq.com/news/ionq-appoints-marco-pistoia-as-senior-vice-president-of-industry-relations",
-   "summary": "Renowned IBM inventor and leader behind JPMorgan’s industry-leading quantum applications brings deep expertise in finance, cryptography, and AI to IonQ",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-01-14T01:55:15Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "687c7efdd5b2663e",
-   "title": "IonQ | IonQ Announces Third Quarter 2024 Financial Results",
-   "url": "https://ionq.com/news/ionq-announces-third-quarter-2024-financial-results",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T01:55:15Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/691733fdcc86e9ebbd563603_ionq-og-2021-10-11.jpg"
-  },
-  {
-   "id": "c8c40bcd9a16037f",
-   "title": "IonQ | IonQ Unveils Accelerated Roadmap and New Technical Milestones to Propel Commercial Quantum Advantage Forward",
-   "url": "https://ionq.com/news/ionq-unveils-accelerated-roadmap-and-new-technical-milestones-to-propel",
-   "summary": "Performance, scale, and enterprise-grade pillars further define IonQ’s unmatched and integrated approach to achieving commercial quantum advantage",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T01:55:15Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/6925d4ab73914d2bf9f9685a_VENN_STATIC_WHITE_BACKGROUND.png"
-  },
-  {
-   "id": "1e2d148485cbc182",
-   "title": "IonQ | IonQ Announces Fourth Quarter and Full Year 2022 Financial Results and Provides Business Update",
-   "url": "https://ionq.com/news/ionq-announces-fourth-quarter-and-full-year-2022-financial-results-and",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T01:55:15Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/691733fdcc86e9ebbd563603_ionq-og-2021-10-11.jpg"
-  },
-  {
-   "id": "a027af5f46b297ae",
-   "title": "IonQ | Networked Quantum Computers: IonQ Acquires Assets of Entangled Networks",
-   "url": "https://ionq.com/news/networked-quantum-computers-ionq-acquires-assets-of-entangled-networks",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T01:55:15Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "2bc54f1a3597a9ec",
-   "title": "IonQ | IonQ to Keynote IEEE Quantum Week",
-   "url": "https://ionq.com/news/october-14-2021-ionq-to-keynote-ieee-quantum-week",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T01:55:15Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/68cde982862a870abbe695e2_68cad7b6c76256ecc7340729_IONQ%2520OG%2520Image.jpeg"
-  },
-  {
-   "id": "de32a69842b0e311",
-   "title": "IonQ | IonQ and University of Maryland Researchers Demonstrate Fault-Tolerant Error Correction, Critical for Unlocking the Full Potential of Quantum Computers",
-   "url": "https://ionq.com/news/october-11-2021-ionq-and-umd-demonstrate-error-correction",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T00:53:51Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/68cde982862a870abbe695e2_68cad7b6c76256ecc7340729_IONQ%2520OG%2520Image.jpeg"
-  },
-  {
-   "id": "343b50bac220e130",
-   "title": "IonQ | IonQ Announces Full Year 2021 Financial Results and Provides Business Update",
-   "url": "https://ionq.com/news/march-28-2022-ionq-announces-full-year-2021-financial-results",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T00:52:29Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/691733fdcc86e9ebbd563603_ionq-og-2021-10-11.jpg"
-  },
-  {
-   "id": "c1da06097efd5b5b",
-   "title": "IonQ | IonQ Named As One Of TIME’s 100 Most Influential Companies",
-   "url": "https://ionq.com/news/march-30-2022-ionq-named-as-time-100-influential-companies",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T00:51:27Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/6917410ab93398c2773aa5f6_2021-03-30-ionq-time-100.jpeg"
-  },
-  {
-   "id": "aba1c2f4a549f257",
-   "title": "IonQ | IonQ Announces Key Involvement at Seattle’s Northwest Quantum Nexus Summit 2023, Shares Vision for New Seattle-Area Campus",
-   "url": "https://ionq.com/news/ionq-announces-key-involvement-at-seattles-northwest-quantum-nexus-summit",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T00:50:37Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/691af65c1a90aadb9bd9ccf4_Seattle_Office_with_watermark-min.jpg"
-  },
-  {
-   "id": "288602a5454e574d",
-   "title": "IonQ | IonQ Announces New Barium Qubit Technology, Laying Foundation for Advanced Quantum Computing Architectures",
-   "url": "https://ionq.com/news/december-08-2021-ionq-announces-new-barium-qubit-technology",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T00:43:40Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/68cde982862a870abbe695e2_68cad7b6c76256ecc7340729_IONQ%2520OG%2520Image.jpeg"
-  },
-  {
-   "id": "ccb3eeef9e92235c",
-   "title": "Masked Solving of Linear Equations System and Application to UOV Signatures",
-   "url": "https://eprint.iacr.org/2026/048",
-   "summary": "In response to the looming quantum threat, NIST has selected four algorithms for standardization (i.e., ML-KEM, ML-DSA, SLH-DSA, and FN-DSA), yet three of the four schemes are based on Euclidean lattices, which raises concerns about the mathematical diversity of post-quantum algorithms. NIST has therefore announced an additional call for…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-01-12T13:34:15Z",
-   "first_seen": "2026-11-10T00:06:18Z"
-  },
-  {
-   "id": "caa637250bc1d5b3",
-   "title": "SoK of Private Deep Neural Network Inference with Approximate Fully Homomorphic Encryption",
-   "url": "https://eprint.iacr.org/2026/047",
-   "summary": "Deep neural networks (DNNs), a hot topic in this decade, are already solving many practical problems previously unsolved. There are clear use cases with strong privacy requirements for the input data in DNN inference. Fully Homomorphic Encryption (FHE) schemes provide privacy by enabling operations upon encrypted data with post-quantum security…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-01-12T10:30:38Z",
-   "first_seen": "2026-11-23T12:57:31Z"
-  },
-  {
-   "id": "068dd7ba44194958",
-   "title": "Quantum information theory sheds light on quantum gravity",
-   "url": "https://physicsworld.com/a/quantum-information-theory-sheds-light-on-quantum-gravity/",
-   "summary": "Our podcast guest is Alex May of the Perimeter Institute for Theoretical Physics The post Quantum information theory sheds light on quantum gravity appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-01-08T14:34:50Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "9f3389e3b2a92808",
-   "title": "IonQ | Scott Millard Named IonQ’s New Chief Business Officer",
-   "url": "https://ionq.com/news/scott-millard-named-ionqs-new-chief-business-officer",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-06T17:22:40Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "91eb3aff39dda5ae",
-   "title": "IonQ | IonQ and Oak Ridge National Laboratory Unveil Novel Approach to Scalable Quantum Computing",
-   "url": "https://ionq.com/news/ionq-and-oak-ridge-national-laboratory-unveil-novel-approach-to-scalable",
-   "summary": "Innovative, noise-tolerant quantum algorithm reduces the number of two-qubit gates needed by over 85 percent, speeding up solutions for complex optimization problems.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-06T17:22:27Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "1857cfe469b4a68b",
-   "title": "Quantum photonics network passes a scaling-up milestone",
-   "url": "https://physicsworld.com/a/quantum-photonics-network-passes-a-scaling-up-milestone/",
-   "summary": "Fibre-based circuit functions as a programmable router for entangled light The post Quantum photonics network passes a scaling-up milestone appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-01-06T09:00:15Z",
-   "first_seen": "2026-10-26T08:46:11Z"
   }
  ]
 }
