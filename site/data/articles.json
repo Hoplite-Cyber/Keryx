@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:16:39Z",
+ "generated_at": "2026-12-17T00:12:51Z",
  "count": 2000,
  "sources": [
   {
@@ -55,8 +55,8 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 100,
-   "kept": 27
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv quant-ph",
@@ -222,8 +222,9 @@
   {
    "name": "Usine Digitale",
    "category": "Presse spécialisée",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "fetched": 15,
+   "kept": 0
   },
   {
    "name": "Wavestone RiskInsight",
@@ -364,9 +365,41 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-16T18:16:39Z",
+   "date": "2026-12-17T00:12:51Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "20fe84d528fec147",
+   "title": "Phase noise limits quantum key distribution in deployed fiber links",
+   "url": "https://quantumzeitgeist.com/kth-royal-phase-noise-limits-quantum/",
+   "summary": "Twin-field quantum key distribution performance is hindered by optical phase noise, a key challenge for deployed fiber links. The work comes from researchers at KTH Royal Institute of Technology.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-16T16:43:04Z",
+   "first_seen": "2026-12-17T00:12:51Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/phase-noise-limits-quantum-key-distribution-in-deployed.jpg"
+  },
+  {
+   "id": "626a971bfedb2cc9",
+   "title": "Codegic says firms lack a plan for quantum-safe key migration",
+   "url": "https://quantumzeitgeist.com/quantum-safe-key-migration-codegic-plan/",
+   "summary": "Codegic’s PKI Insights 7.5 now offers post-quantum cryptography (PQC) discovery across cloud & on-premise systems, addressing the need to prepare for RSA deprecation after 2030.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-16T16:41:15Z",
+   "first_seen": "2026-12-17T00:12:51Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/codegic-says-firms-lack-a-plan-for-quantum.jpg"
   },
   {
    "id": "bf165ebd4716a52a",
@@ -30917,36 +30950,6 @@
    ],
    "date": "2026-01-06T09:00:15Z",
    "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "4e70cfe3d1aa51b5",
-   "title": "IonQ | IonQ and KISTI Finalize 100-Qubit Quantum System Deal in South Korea",
-   "url": "https://ionq.com/news/ionq-and-kisti-finalize-agreement-to-deliver-100-qubit-quantum-system-in-south-korea",
-   "summary": "IonQ and Korea Institute of Science and Technology Information finalize an agreement to deploy a 100-qubit Tempo quantum system, anchoring South Korea’s National Quantum Computing Center of Excellence.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2025-12-29T17:21:08Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/693ad1cc5bb2d028b5616a6b_OG%20Image%20(5).jpg"
-  },
-  {
-   "id": "c4b8aeb36866ad27",
-   "title": "Quantum science and technology: highlights of 2025",
-   "url": "https://physicsworld.com/a/quantum-science-and-technology-highlights-of-2025/",
-   "summary": "As the International Year of Quantum Science and Technology draws to a close, Margaret Harris revisits some of the year’s best work in this ever-popular field The post Quantum science and technology: highlights of 2025 appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2025-12-28T14:00:13Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://physicsworld.com/wp-content/uploads/2025/02/Low-Res_Left-to-right-Benjamin-Wilhelm_Xi-Yu_Prof-Andrea-Morello_Dr-Danielle-Holmes.jpg"
   }
  ]
 }
