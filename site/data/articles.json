@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:49:24Z",
+ "generated_at": "2026-12-17T18:05:41Z",
  "count": 2000,
  "sources": [
   {
@@ -55,8 +55,8 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 100,
-   "kept": 29
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv quant-ph",
@@ -154,7 +154,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "BleepingComputer",
@@ -182,7 +182,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "InCyber",
@@ -237,7 +237,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 160,
-   "kept": 60
+   "kept": 61
   },
   {
    "name": "ScienceDaily – informatique quantique",
@@ -258,14 +258,14 @@
    "category": "Industrie",
    "ok": true,
    "fetched": 20,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Quantinuum",
    "category": "Industrie",
    "ok": true,
    "fetched": 100,
-   "kept": 50
+   "kept": 51
   },
   {
    "name": "IonQ",
@@ -364,9 +364,120 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-17T12:49:24Z",
+   "date": "2026-12-17T18:05:41Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "c16281002a90e288",
+   "title": "Three New Studies Cap a Breakthrough Year for Quantinuum‍",
+   "url": "https://www.quantinuum.com/blog/three-new-studies-cap-a-breakthrough-year-for-quantinuum",
+   "summary": "Three studies on Quantinuum’s Helios quantum computer explore magnetism and particle physics in three dimensions and show how spare qubits can reduce errors.",
+   "source": "Quantinuum",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T17:48:09Z",
+   "first_seen": "2026-12-17T18:05:41Z",
+   "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/6b24204d6dd679779b368a71_YearEnd26_LI.png"
+  },
+  {
+   "id": "b7e1dc1ac16c1fbb",
+   "title": "Sealsq’s Texas move supports post-quantum chip development",
+   "url": "https://quantumzeitgeist.com/post-quantum-chip-sealsq-texas-development/",
+   "summary": "SEALSQ is moving its U.S. headquarters to Dallas, Texas, bolstering North America’s developing ecosystem for secure semiconductors and post-quantum cryptography.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T15:49:18Z",
+   "first_seen": "2026-12-17T18:05:41Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/sealsqs-texas-move-supports-post-quantum.jpg"
+  },
+  {
+   "id": "e6ecf5880edd69c0",
+   "title": "IBM Falcon chip gets third-party control from Quantum Machines",
+   "url": "https://quantumzeitgeist.com/quantum-machines-ibm-falcon-chip-gets/",
+   "summary": "Quantum Machines will be the first control provider for an IBM Quantum Falcon chip in a planned Elevate Quantum Open Testbed, launching commercial services in January of 2027. The new testbed, hosted by Elevate Quantum in Albuquerque, New Mexico, integrates a 27-qubit IBM Quantum Falcon chip with Quantum Machines’ control technology.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T15:49:12Z",
+   "first_seen": "2026-12-17T18:05:41Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ibm-falcon-chip-gets-third-party-control-from.png"
+  },
+  {
+   "id": "4c187f11e1840e05",
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are…",
+   "source": "The Hacker News",
+   "category": "Actualité cyber",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T14:24:20Z",
+   "first_seen": "2026-12-17T18:05:41Z",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg"
+  },
+  {
+   "id": "6abe61f79aaf8fed",
+   "title": "Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates",
+   "url": "https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board/",
+   "summary": "Insider Brief QuSecure has appointed MIT mathematician Peter Shor, known for Shor’s algorithm, to its newly formed Scientific Advisory Board. Shor will advise the company on developments in quantum computing and cryptanalysis, including quantum error correction, fault tolerance and advances that could affect the resources needed to break current…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T14:21:47Z",
+   "first_seen": "2026-12-17T18:05:41Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-17_19-20.png"
+  },
+  {
+   "id": "cd1ae0fe6110f8ad",
+   "title": "QuSecure gains Peter Shor to advise on quantum security",
+   "url": "https://quantumzeitgeist.com/peter-shor-qusecure-gains-advise-quantum/",
+   "summary": "MIT mathematician Peter Shor, creator of Shor's algorithm, joins the QuSecure Scientific Advisory Board as the NSA calls for immediate PQC migration. On December 2, the National Security Agency told owners, operators and vendors of National Security Systems to immediately accelerate their move to PQC, citing new cryptographic discoveries.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-17T14:19:36Z",
+   "first_seen": "2026-12-17T18:05:41Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/qusecure-gains-peter-shor-to-advise-on-quantum.jpg"
+  },
+  {
+   "id": "51a773b5a81665ed",
+   "title": "Quantum firms urge rapid adoption of quantum communication protocols amid AI advances",
+   "url": "https://physicsworld.com/a/quantum-firms-urge-rapid-adoption-of-quantum-communication-protocols-amid-ai-advances/",
+   "summary": "The European firms call for the implementation of Quantum Key Distribution The post Quantum firms urge rapid adoption of quantum communication protocols amid AI advances appeared first on Physics World .",
+   "source": "Physics World – quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "PQC"
+   ],
+   "date": "2026-12-17T13:00:24Z",
+   "first_seen": "2026-12-17T18:05:41Z"
   },
   {
    "id": "5ea1f57ed8089896",
@@ -793,6 +904,20 @@
    ],
    "date": "2026-12-17T05:00:00Z",
    "first_seen": "2026-12-17T05:59:09Z"
+  },
+  {
+   "id": "2260d10363ba37de",
+   "title": "Expanding access for quantum hardware research",
+   "url": "https://research.ibm.com/blog/falcon-2026?utm_medium=rss&utm_source=rss",
+   "summary": "We’re making the IBM Quantum Falcon chip available to select organizations to support research, education, and ecosystem growth.",
+   "source": "IBM Research",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T05:00:00Z",
+   "first_seen": "2026-12-17T18:05:41Z"
   },
   {
    "id": "b830d95206f975a7",
@@ -9659,15 +9784,14 @@
    "id": "5e85d368ec260cf4",
    "title": "Accelerating the adoption of post-quantum cryptography",
    "url": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
-   "summary": "Amazon joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) urging companies to adopt post-quantum cryptography (PQC). AWS has been preparing for this transition for more than a decade, and we were among the first companies to develop post-quantum cryptography that was validated…",
+   "summary": "December 17, 2026: Just published Accelerating PQC migration on AWS includes specific updates regarding AWS progress moving to PQC so far and what customers can do today, and shares timelines about migrating some use-cases in 2027. Amazon joined with other leading technology companies to voice support for new guidance from the National Security…",
    "source": "AWS Security Blog",
    "category": "Industrie",
    "lang": "en",
    "themes": [
     "PQC",
     "QKD",
-    "Menace quantique",
-    "Normes & politiques"
+    "Menace quantique"
    ],
    "date": "2026-12-03T03:45:45Z",
    "first_seen": "2026-12-03T12:56:06Z"
@@ -30855,124 +30979,6 @@
    ],
    "date": "2026-02-10T09:21:44Z",
    "first_seen": "2026-10-27T14:37:28Z"
-  },
-  {
-   "id": "0ae54c25c25961ba",
-   "title": "Metasurfaces create super-sized neutral atom arrays for quantum computing",
-   "url": "https://physicsworld.com/a/metasurfaces-create-super-sized-neutral-atom-arrays-for-quantum-computing/",
-   "summary": "Technique lays the groundwork for neutral-atom quantum computers with more than 100,000 qubits, say physicists The post Metasurfaces create super-sized neutral atom arrays for quantum computing appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-02-06T09:00:04Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "18a6108188f3ca25",
-   "title": "No Time to Wait: PQC Pressure from the Dept. of War | DigiCert",
-   "url": "https://www.digicert.com/blog/no-time-to-wait-pqc-pressure-from-the-dept-of-war",
-   "summary": "DoW Mandate: Why Post-Quantum Cryptography Migration is Urgent. Stay ahead of quantum threats with DigiCert’s breakdown of the latest government memorandum.",
-   "source": "DigiCert",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "QKD"
-   ],
-   "date": "2026-02-02T16:27:38Z",
-   "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "080ce781cac710c9",
-   "title": "What the Dept. Of War’s PQC Push Reveals about Cryptographic Debt | DigiCert",
-   "url": "https://www.digicert.com/blog/what-dow-pqc-push-reveals-about-cryptographic-debt",
-   "summary": "Dept. of War PQC guidance highlights cryptographic debt. Learn why PQC timelines are compressing—and why crypto inventories and ownership matter.",
-   "source": "DigiCert",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-02-02T13:59:51Z",
-   "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "164f52fde1210f4b",
-   "title": "Designated-Verifier Dynamic zk-SNARKs with Applications to Dynamic Proofs of Index",
-   "url": "https://eprint.iacr.org/2026/144",
-   "summary": "Recently, the notion of dynamic zk-SNARKs was introduced. A dynamic zk-SNARK augments a standard zk-SNARK with an efficient update algorithm. Given a valid source statement-witness pair $(x,w)$ together with a verifying proof $p$, and a valid target statement-witness pair $(x',w')$, the update algorithm outputs a verifying proof $p'$ for…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-01-29T17:30:19Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "e944410454d60b0c",
-   "title": "Inside Pasqal’s 2026 Vision on Quantum for Industry and Research",
-   "url": "https://www.pasqal.com/blog/inside-pasqals-2026-vision-on-quantum-for-industry-and-research/",
-   "summary": "2025 marked Pasqal’s shift from quantum research to industrial delivery, with reliable neutral atom quantum computers running enterprise and research workloads worldwide. Pasqal’s vision for 2026 centers on accelerating scientific and industrial innovation by making quantum computing accessible at scale via cloud access, and HPC deployments. We…",
-   "source": "Pasqal",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-29T15:39:20Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://www.pasqal.com/wp-content/uploads/2025/11/CEA-Julich-Inauguration-Newsroom.png?w=1024"
-  },
-  {
-   "id": "eb34767d9aa6e285",
-   "title": "Could silicon become the bedrock of quantum computers?",
-   "url": "https://physicsworld.com/a/could-silicon-become-the-bedrock-of-quantum-computers/",
-   "summary": "Australian spin-out Silicon Quantum Computing makes the case with a modality-leading 11-qubit processor The post Could silicon become the bedrock of quantum computers? appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-26T16:00:06Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "607117d3b53afa58",
-   "title": "Masking Out of Order: Side-Channel Leaks from Software-Masked Cryptography on Out-of-Order Processors",
-   "url": "https://eprint.iacr.org/2026/123",
-   "summary": "Masking is the primary countermeasure against differential power analysis, with formal guarantees derived under simplified execution models. These models, however, fail to capture the micro-architectural behavior of modern features such as out-of-order execution, which is increasingly adopted in embedded platforms. Consequently, the security of…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-01-26T15:30:46Z",
-   "first_seen": "2026-12-10T08:21:23Z"
-  },
-  {
-   "id": "d77e940e7afe8c54",
-   "title": "Encrypted qubits can be cloned and stored in multiple locations",
-   "url": "https://physicsworld.com/a/encrypted-qubits-can-be-cloned-and-stored-in-multiple-locations/",
-   "summary": "“Elegant” result has implications for a quantum internet The post Encrypted qubits can be cloned and stored in multiple locations appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Menace quantique",
-    "QKD"
-   ],
-   "date": "2026-01-24T15:09:46Z",
-   "first_seen": "2026-10-26T08:46:11Z"
   }
  ]
 }
