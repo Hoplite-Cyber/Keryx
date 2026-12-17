@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:59:09Z",
+ "generated_at": "2026-12-17T12:49:24Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 30
+   "kept": 29
   },
   {
    "name": "arXiv quant-ph",
@@ -119,7 +119,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "ETSI – actualités",
@@ -293,7 +293,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Futura Sciences",
@@ -364,9 +364,198 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-17T05:59:09Z",
+   "date": "2026-12-17T12:49:24Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "5ea1f57ed8089896",
+   "title": "Ten Years After AlphaGo, Moth Turns Go Into a Test for Quantum Computers",
+   "url": "https://thequantuminsider.com/2026/12/17/ten-years-after-alphago-moth-turns-go-into-a-test-for-quantum-computers/",
+   "summary": "Insider Brief Moth has run its quantum-assisted Go-playing system on Quantinuum’s Helios and IBM’s Nighthawk r2, using quantum processors to help a classical AI system evaluate the board. In a test involving 81 qubits and 2,464 two-qubit operations, Helios reproduced a classically calculated map of the board’s influence with an average deviation…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T11:56:50Z",
+   "first_seen": "2026-12-17T12:49:24Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/MothGo-press-image.jpg"
+  },
+  {
+   "id": "fd4e594fc386c67b",
+   "title": "Chainlink’s quantum plan relies on NIST standards, not a fix yet",
+   "url": "https://quantumzeitgeist.com/nist-standards-chainlink-quantum-plan/",
+   "summary": "Chainlink is not quantum resistant yet, with Chainlink Labs announcing on December 7, 2026 that post-quantum work is underway and slated for rollout in 2027. The planned implementations will be built on NIST standards, including FIPS 203, FIPS 204, FIPS 205, and the draft FIPS 206.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-17T11:54:14Z",
+   "first_seen": "2026-12-17T12:49:24Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/chainlinks-quantum-plan-relies-nist-standards.jpg"
+  },
+  {
+   "id": "852347a79cff340c",
+   "title": "Moth runs quantum Go on Quantinuum and IBM’s most advanced machines",
+   "url": "https://quantumzeitgeist.com/mothgo-most-advanced-moth-runs-quantum/",
+   "summary": "Ten years after AlphaGo, Moth runs quantum-powered Go on Quantinuum's Helios and IBM's Nighthawk r2, two of the world's most advanced quantum computers. MothGo is now available for public engagement with quantum computing without technical knowledge, following the era-defining moment when AlphaGo beat world Go champion Lee Sedol.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T11:25:17Z",
+   "first_seen": "2026-12-17T12:49:24Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/moth-runs-quantum-go-on-quantinuum-and-ibms.jpg"
+  },
+  {
+   "id": "9cbfc74d25058e50",
+   "title": "Coherent states show 1.6% photon number scaling with new method",
+   "url": "https://quantumzeitgeist.com/coherent-states-iq-modulation-metrological-characterization-method/",
+   "summary": "A discrepancy of just +1. 6 ±2. 8% between radiometric measurements now defines the precision with which we can characterise light states used in emerging quantum technologies. The work comes from researchers at Danish Fundamental Metrology A/S, National Physical Laboratory, National Institute of Standards and Technology and 1 other institution.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-17T10:10:10Z",
+   "first_seen": "2026-12-17T12:49:24Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/coherent-states-show-16-photon-number-scaling-with.jpg"
+  },
+  {
+   "id": "e83f52395f72eadd",
+   "title": "Kepler network hosts Axiom Space’s post-quantum encryption test",
+   "url": "https://quantumzeitgeist.com/axiom-space-post-quantum-encryption-kepler/",
+   "summary": "Axiom Space successfully moved a live, encrypted AI workload between satellites using Kepler Communications’ network, demonstrating resilience against quantum computing threats.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T10:05:45Z",
+   "first_seen": "2026-12-17T12:49:24Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/kepler-network-hosts-axiom-spaces-post-quantum-encryption-1.png"
+  },
+  {
+   "id": "f4667ceb49dc5d49",
+   "title": "Entangled photons maintain link with receiver moving up to 16mm/s",
+   "url": "https://quantumzeitgeist.com/entangled-photons-moving-receiver-polarization-correlations/",
+   "summary": "Over 3,200 seconds, an outdoor experiment successfully distributed 88. 6 million sifted bits using entangled photons to a receiver travelling between 3. 49 and 15. The work comes from researchers at Raman Research Institute and University of Calgary.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-17T09:51:01Z",
+   "first_seen": "2026-12-17T12:49:24Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/entangled-photons-maintain-link-with-receiver-moving-up-to-16mms.jpg"
+  },
+  {
+   "id": "9b3cfcd6bd633c0f",
+   "title": "European QKD companies call for QKD alongside PQC in critical networks",
+   "url": "https://quantumzeitgeist.com/qsnp-qkd-alongside-pqc-european-companies/",
+   "summary": "Europe plans to migrate to post-quantum cryptography by 2030, but leading companies are advocating for quantum key distribution (QKD) to further secure critical networks.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T09:50:51Z",
+   "first_seen": "2026-12-17T12:49:24Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/european-qkd-companies-call-for-qkd-alongside-pqc.jpg"
+  },
+  {
+   "id": "72c9ae7ed0233fdb",
+   "title": "Quantum key distribution runs for 24 hours on metro network",
+   "url": "https://quantumzeitgeist.com/id-quantique-quantum-key-distribution-runs/",
+   "summary": "Clock synchronization is critical for maintaining low error rates in quantum key distribution, and a frequency mismatch between transmitter and receiver clocks affects the quantum bit error rate. Researchers demonstrated successful key exchange over 100 km of fiber and continuous operation over 24 hours in a 16 km metropolitan network using…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-17T09:47:11Z",
+   "first_seen": "2026-12-17T12:49:24Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-key-distribution-runs-24-hours.png"
+  },
+  {
+   "id": "1bafc3bf306f67db",
+   "title": "Quantum Logic Raises €1.1 Million to Develop Cryogenic Quantum Electronics",
+   "url": "https://thequantuminsider.com/2026/12/17/quantum-logic-raises-1-1-million-pre-seed-funding/",
+   "summary": "Insider Brief Quantum Logic has raised €1.1 million in pre-seed funding to develop cryogenic radio-frequency electronics for quantum computing systems. The funding will support team expansion, a proof-of-concept technology demonstrator and initial work with customers. Its first product, a cryogenic demultiplexer, aims to route control signals for…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T09:39:20Z",
+   "first_seen": "2026-12-17T12:49:24Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-17_14-38.png"
+  },
+  {
+   "id": "a574caff6bb69be9",
+   "title": "Frontier AI shrinks post-quantum crypto window to months",
+   "url": "https://quantumzeitgeist.com/frontier-ai-palo-alto-networks-shrinks/",
+   "summary": "Frontier AI is shrinking the timeline for post-quantum cryptography, according to research from security firm, Palo Alto Networks.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T09:17:36Z",
+   "first_seen": "2026-12-17T12:49:24Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/frontier-ai-shrinks-post-quantum-crypto.png"
+  },
+  {
+   "id": "8156c4c3e2b0883d",
+   "title": "Zapata Quantum says enterprises need to plan for quantum threats by 2030",
+   "url": "https://quantumzeitgeist.com/zapata-quantum-threats-2030-enterprises-plan/",
+   "summary": "Zapata Quantum launched the Q-Day Clock, estimating a need to plan for potential impacts to secp256k1 by July 1, 2030, due to advances in quantum computing.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T09:16:55Z",
+   "first_seen": "2026-12-17T12:49:24Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/zapata-quantum-enterprises-need-plan-threats.png"
+  },
+  {
+   "id": "b1e844ac29cd7ec7",
+   "title": "Lattice Reconstitution Attack recovers keys in under a second",
+   "url": "https://quantumzeitgeist.com/lra-lattice-reconstitution-attack-recovers-keys/",
+   "summary": "The HPPK KEM is a cryptographic primitive intended for the post-quantum era, but it remains vulnerable to the Lattice Reconstitution Attack (LRA). The LRA is a classical cryptanalytic algorithm with low-degree polylogarithmic complexity and theoretical success probability above 0.86, demonstrating success against parameters well above suggested…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T08:54:31Z",
+   "first_seen": "2026-12-17T12:49:24Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/lattice-reconstitution-attack-recovers-keys-in-under-a-scaled.jpg"
   },
   {
    "id": "c2fd7ce1846992e5",
@@ -30784,178 +30973,6 @@
    ],
    "date": "2026-01-24T15:09:46Z",
    "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "39a6839248e0c514",
-   "title": "New Quantum Circuits for ECDLP: Breaking Prime Elliptic Curve Cryptography",
-   "url": "https://eprint.iacr.org/2026/106",
-   "summary": "This paper presents new quantum point addition circuits for Shor's algorithm on elliptic curves, focusing on reducing circuit depth at the cost of more qubits. While recent works minimize the qubit count or the product of the qubit and Toffoli counts, we target a low Toffoli depth, which can largely determine the runtime of Shor's algorithm. Our…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-01-23T04:43:20Z",
-   "first_seen": "2026-12-06T10:56:11Z"
-  },
-  {
-   "id": "c67f5650f9095d8e",
-   "title": "Tag-Friendly Lattice Sampler and Applications",
-   "url": "https://eprint.iacr.org/2026/083",
-   "summary": "The NIST lattice-based cryptographic standards are set to be widely adopted, offering solutions to the most common cryptographic needs, namely key establishment and authentication (signature). This shifted the attention to more advanced primitives such as threshold cryptography as well as privacy-enhanced technologies, where the transition is…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-01-19T10:23:12Z",
-   "first_seen": "2026-12-06T19:09:38Z"
-  },
-  {
-   "id": "7eabedd81ee54bc1",
-   "title": "IonQ | IonQ Achieves Critical First Step Towards Developing Future Quantum Networks",
-   "url": "https://ionq.com/news/ionq-achieves-critical-first-step-towards-developing-future-quantum-networks",
-   "summary": "IonQ’s Research & Development team achieves first known commercial demonstration of ion-photon entanglement, a key technical milestone for networking quantum computers",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-17T14:57:57Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/691733fdcc86e9ebbd563603_ionq-og-2021-10-11.jpg"
-  },
-  {
-   "id": "8bf6f6cbd6e826a9",
-   "title": "IonQ | IonQ Announces Innovations in Compact, Room-Temperature Quantum Computing through Novel Extreme High Vacuum (XHV) Technology",
-   "url": "https://ionq.com/news/ionq-announces-innovations-in-compact-room-temperature-quantum-computing",
-   "summary": "XHV technology in next-generation IonQ vacuum system miniaturizes room temperature operation, advances practical quantum computing design, and reduces energy costs.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T17:46:39Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "9d9b360037c93a98",
-   "title": "IonQ | IonQ Announces Partnership with NKT Photonics for Next-Generation Laser Systems to Power Future Quantum Computers",
-   "url": "https://ionq.com/news/ionq-announces-partnership-with-nkt-photonics-for-next-generation-laser",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T17:44:35Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/691733fdcc86e9ebbd563603_ionq-og-2021-10-11.jpg"
-  },
-  {
-   "id": "7c808d8f826bd5f4",
-   "title": "IonQ | IonQ Selected by DARPA for Quantum Benchmarking Initiative (QBI) to Advance Quantum Computing",
-   "url": "https://ionq.com/news/ionq-selected-by-darpa-for-quantum-benchmarking-initiative-qbi-to-advance",
-   "summary": "With demonstrated quantum capabilities and real-world applications, IonQ will help inform industry standards that will shape the future of quantum computing.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T17:43:34Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "6d07af2724eb4676",
-   "title": "Quantum state teleported between quantum dots at telecoms wavelengths",
-   "url": "https://physicsworld.com/a/quantum-state-teleported-between-quantum-dots-at-telecoms-wavelengths/",
-   "summary": "Frequency-converted photons are key to proof-of-principle experiment The post Quantum state teleported between quantum dots at telecoms wavelengths appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-01-14T16:00:47Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "e881fa89b3e018df",
-   "title": "IonQ | IonQ Announces Agreement to Acquire Oxford Ionics, Accelerating Path to Pioneering Breakthroughs in Quantum Computing",
-   "url": "https://ionq.com/news/ionq-announces-agreement-to-acquire-oxford-ionics-accelerating-path-to-pioneering",
-   "summary": "Deal builds on the strategic cooperation between the United States and United Kingdom to unlock next-generation technologies, and enhances Oxford Ionics’ position as a global hub for quantum computing R&D",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T15:37:39Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "de6a0578881e12e5",
-   "title": "IonQ | IonQ Aria Now Available on Amazon Braket",
-   "url": "https://ionq.com/news/ionq-aria-now-available-on-amazon-braket",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T15:37:39Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/691733fdcc86e9ebbd563603_ionq-og-2021-10-11.jpg"
-  },
-  {
-   "id": "cf771db1d3ef34b0",
-   "title": "Quantum metrology at NPL: we explore the challenges and opportunities",
-   "url": "https://physicsworld.com/a/quantum-metrology-at-npl-we-explore-the-challenges-and-opportunities/",
-   "summary": "This podcast features Tim Prior and John Devaney of the National Physical Laboratory The post Quantum metrology at NPL: we explore the challenges and opportunities appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-01-14T14:02:04Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "5d9212232ffe2847",
-   "title": "IonQ | IonQ Announces $22M Deal with EPB Establishing Chattanooga, Tennessee as the first Quantum Computing & Networking Hub in the U.S.",
-   "url": "https://ionq.com/news/ionq-announces-usd22m-deal-with-epb-establishing-chattanooga-tennessee-as",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T02:19:12Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "2bf4d329b4d8b159",
-   "title": "IonQ | IonQ Aria, Newest Quantum Computer, Coming to Microsoft’s Azure Quantum Platform",
-   "url": "https://ionq.com/news/march-21-2022-ionq-aria-coming-to-microsoft-azure-quantum",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-01-14T02:16:44Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/69173f7ee0b83312e5a0bf8d_2022-03-21-aria.jpeg"
   }
  ]
 }
