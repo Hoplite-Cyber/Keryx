@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:05:41Z",
+ "generated_at": "2026-12-17T21:58:00Z",
  "count": 2000,
  "sources": [
   {
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 84
+   "kept": 85
   },
   {
    "name": "The Quantum Insider",
@@ -335,7 +335,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Let's Encrypt",
@@ -364,9 +364,104 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-17T18:05:41Z",
+   "date": "2026-12-17T21:58:00Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "a8a49b53e2a30e49",
+   "title": "DigiCert Opens Early Access to Merkle Tree Certificates",
+   "url": "https://quantumzeitgeist.com/merkle-tree-certificates-digicert-early-access/",
+   "summary": "DigiCert launched an early access program for Merkle Tree Certificates, a technology reducing data overhead for secure web connections.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-17T21:40:05Z",
+   "first_seen": "2026-12-17T21:58:00Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/digicert-opens-early-access-to-merkle-tree-certificates.jpg"
+  },
+  {
+   "id": "ca6f86719086dc30",
+   "title": "Quote.Trade adds post-quantum API keys for trading",
+   "url": "https://quantumzeitgeist.com/post-quantum-api-keys-quotetrade-trading/",
+   "summary": "Quote.Trade is rolling out post-quantum trading API keys this week, making it the first perpetual futures trading venue to offer customer-generated, NIST-standardized post-quantum keys for a production trading API. With AI accelerating cryptographic risk, customer-controlled post-quantum API keys are now a fundamental requirement, according to…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques",
+    "QKD"
+   ],
+   "date": "2026-12-17T21:38:41Z",
+   "first_seen": "2026-12-17T21:58:00Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quotetrade-adds-post-quantum-api-keys-for-trading.jpg"
+  },
+  {
+   "id": "e0ff4f8ef5eb0f64",
+   "title": "Symmatrics ships quantum-secure keys to Cisco, Juniper, Nokia",
+   "url": "https://quantumzeitgeist.com/quantum-keys-symmatrics-ships-cisco-nokia/",
+   "summary": "Symmatrics launches SymFabric, a new product line delivering AI-resistant, quantum-secure cryptographic keys to carrier and data center networks without a hardware refresh. The product supplies ephemeral symmetric keys to existing router-to-router encryption on Cisco, Juniper and Nokia platforms for Continuously Expiring Trust.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T21:36:29Z",
+   "first_seen": "2026-12-17T21:58:00Z"
+  },
+  {
+   "id": "f4ef884ab8d6f01f",
+   "title": "Peter Shor joins QuSecure as NSA urges post-quantum shift",
+   "url": "https://quantumzeitgeist.com/peter-shor-joins-qusecure-nsa-post/",
+   "summary": "MIT mathematician Peter Shor, creator of Shor's algorithm, joins the QuSecure Scientific Advisory Board as the NSA calls for immediate PQC migration. On Dec. 2, the National Security Agency told owners, operators and vendors of National Security Systems to immediately accelerate their move to PQC, citing new cryptographic discoveries.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T21:30:55Z",
+   "first_seen": "2026-12-17T21:58:00Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/peter-shor-joins-qusecure-as-nsa-urges-post.jpg"
+  },
+  {
+   "id": "d2fb6538351fccff",
+   "title": "Dell plans post-quantum data protection in OneFS 9.17 release",
+   "url": "https://quantumzeitgeist.com/dell-technologies-data-protection-onefs-917/",
+   "summary": "Dell PowerScale OneFS 9.17 will default to hybrid post-quantum key exchange for management access, bolstering long-term data security against future quantum computing threats.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-17T21:29:48Z",
+   "first_seen": "2026-12-17T21:58:00Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/dell-plans-post-quantum-data-protection.png"
+  },
+  {
+   "id": "5b36d5beb01f796d",
+   "title": "Magnolia, a free post-quantum CA operated in Europe",
+   "url": "https://blog.magnolia-ca.eu/hello/",
+   "summary": "Announcing Magnolia, a new public post-quantum certification authority, operated in Europe by Geomys.",
+   "source": "Filippo Valsorda",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-17T20:16:17Z",
+   "first_seen": "2026-12-17T21:58:00Z"
   },
   {
    "id": "c16281002a90e288",
@@ -379,7 +474,7 @@
    "themes": [
     "Ordinateurs quantiques"
    ],
-   "date": "2026-12-17T17:48:09Z",
+   "date": "2026-12-17T20:10:16Z",
    "first_seen": "2026-12-17T18:05:41Z",
    "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/6b24204d6dd679779b368a71_YearEnd26_LI.png"
   },
@@ -7634,6 +7729,21 @@
    "date": "2026-12-07T00:00:00Z",
    "first_seen": "2026-12-11T17:11:06Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/university-chinese-academy-sciences-shrinks-csidh.jpeg"
+  },
+  {
+   "id": "7a2451b38bfff950",
+   "title": "Riverlane’s error correction spans six UK ProQure quantum projects",
+   "url": "https://quantumzeitgeist.com/riverlane-error-correction-uk-six-projects/",
+   "summary": "Riverlane, a global leader in quantum error correction (QEC), is a partner on six of the 11 projects within the UK Government’s ProQure programme, which aims to grow world-leading quantum computing capabilities. The collaborations span five types of quantum hardware, advancing fault-tolerant quantum computing with Diraq, Infleqtion, Oxford Quantum…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-17T21:58:00Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/riverlanes-error-correction-spans-six-uk-scaled.png"
   },
   {
    "id": "c951fd300f1a4587",
@@ -30873,112 +30983,6 @@
    ],
    "date": "2026-02-18T16:40:12Z",
    "first_seen": "2026-10-23T14:52:42Z"
-  },
-  {
-   "id": "cead472ba9ab181b",
-   "title": "La cryptographie post-quantique pour les produits et l’OT : de la tendance à la réalité industrielle",
-   "url": "https://www.riskinsight-wavestone.com/2026/02/la-cryptographie-post-quantique-pour-les-produits-et-lot-de-la-tendance-a-la-realite-industrielle/",
-   "summary": "La cryptographie post‐quantique (PQC) alimente les débats depuis des années, mais depuis la communication de la Commission européenne de juin 2025 sur la feuille de route pour une transition vers la PQC, l’accélération est manifeste. La question n’est plus de savoir “si”,... Cet article La cryptographie post-quantique pour les produits et l’OT…",
-   "source": "Wavestone RiskInsight",
-   "category": "Industrie",
-   "lang": "fr",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-02-18T15:27:48Z",
-   "first_seen": "2026-10-20T13:01:42Z",
-   "image": "https://www.riskinsight-wavestone.com/wp-content/uploads/2026/02/PQC_fr3.png"
-  },
-  {
-   "id": "46ca9ab0386103ee",
-   "title": "PhantomCrypt: Content Deniability, Existence Deniability, and Hidden Secrets under a Post-Quantum Envelope",
-   "url": "https://eprint.iacr.org/2026/275",
-   "summary": "Deniable encryption lets a coerced user present a decoy message. It does not hide that the user ran a deniability tool, and a recognizable tool can itself incriminate. We separate three properties. Content deniability (CD) requires that a coercer holding every disclosed key cannot tell the true message from the decoys. Existence deniability (ED)…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-02-16T16:40:14Z",
-   "first_seen": "2026-12-15T15:45:45Z"
-  },
-  {
-   "id": "c725f73da2bc4c43",
-   "title": "Quantum scientists release ‘manifesto’ opposing the militarization of quantum research",
-   "url": "https://physicsworld.com/a/quantum-scientists-release-manifesto-opposing-the-militarization-of-quantum-research/",
-   "summary": "More than 250 quantum scientists have signed the quantum scientists for disarmament manifesto The post Quantum scientists release ‘manifesto’ opposing the militarization of quantum research appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-02-16T10:00:06Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "67d4116f21aba0b8",
-   "title": "UltraFold: Distributed Code-Based PCS from Packed Interleaved Merkle Trees",
-   "url": "https://eprint.iacr.org/2026/266",
-   "summary": "Transparent, code-based polynomial commitment schemes (PCSs) are a foundation for large-scale succinct proofs: they avoid trusted setup, support post-quantum security, and achieve high performance. As proving workloads grow, the computational and memory demands of committing to and opening large polynomials motivate distribution. However…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-02-16T05:09:57Z",
-   "first_seen": "2026-11-24T20:49:36Z"
-  },
-  {
-   "id": "9fed7ffa2d7f9807",
-   "title": "Adams Bridge (V2.0) Accelerator: Bridging the Post-Quantum Transition",
-   "url": "https://eprint.iacr.org/2026/256",
-   "summary": "Quantum computing threatens widely deployed public-key cryptosystems, driving the urgent adoption of post-quantum cryptography (PQC) in cloud and hardware-accelerated security infrastructures. This paper presents \\emph{Adams Bridge}, an industry-grade hardware accelerator for lattice-based PQC that integrates ML-KEM and ML-DSA within a unified…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-02-13T19:40:28Z",
-   "first_seen": "2026-11-04T22:48:58Z"
-  },
-  {
-   "id": "dee85ba4ff5dfae1",
-   "title": "NIST Allocates Over $3 Million to Small Businesses Advancing AI, Biotechnology, Semiconductors, Quantum and More",
-   "url": "https://www.nist.gov/news-events/news/2026/02/nist-allocates-over-3-million-small-businesses-advancing-ai-biotechnology",
-   "summary": "NIST is allocating funding to eight small businesses in seven states under the Small Business Innovation Research (SBIR) program.",
-   "source": "NIST",
-   "category": "Officiel",
-   "themes": [
-    "Normes & politiques"
-   ],
-   "date": "2026-02-10T12:00:00Z",
-   "first_seen": "2026-10-19T14:47:11Z",
-   "image": "https://www.nist.gov/sites/default/files/styles/social/public/images/2025/08/18/shutterstock_2491000037.jpg?itok=RJoyvcmO",
-   "lang": "en"
-  },
-  {
-   "id": "0d12617c247507dc",
-   "title": "Isochronous Fixed-Weight Sampling in Hardware",
-   "url": "https://eprint.iacr.org/2026/218",
-   "summary": "We present hardware implementations of the recently proposed isochronous fixed-weight sampling algorithm by Décio Luiz Gazzoni Filho, Tomás S. R. Silva, Julio López (CiC vol. 1, 2024) and apply them to the post-quantum cryptographic algorithms NTRU-HPS, Streamlined NTRU Prime and Classic McEliece. We offer multiple implementations, optimized for…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-02-10T09:21:44Z",
-   "first_seen": "2026-10-27T14:37:28Z"
   }
  ]
 }
