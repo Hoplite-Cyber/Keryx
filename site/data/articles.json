@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:19:31Z",
+ "generated_at": "2026-12-18T22:10:01Z",
  "count": 2000,
  "sources": [
   {
@@ -119,7 +119,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "ETSI – actualités",
@@ -364,9 +364,24 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-18T18:19:31Z",
+   "date": "2026-12-18T22:10:01Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "8396e45fdb9b3324",
+   "title": "EigenOrbit Reruns Quantum Resource Estimates for RSA-2048 and Lattice Attacks",
+   "url": "https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resource-estimates-rsa-2048-lattice-attacks/",
+   "summary": "Insider Brief EigenOrbit has rerun published quantum resource estimates for factoring RSA-2048 and evaluated the cost formula for an Anthropic lattice algorithm, adding the results to its quantum threat register. Its analysis reproduced Craig Gidney’s 2025 RSA-2048 estimate and modelled how different hardware error rates could affect the physical…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T19:00:09Z",
+   "first_seen": "2026-12-18T22:10:01Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-18_23-58.png"
   },
   {
    "id": "703fbbb2e439f90c",
@@ -29205,6 +29220,20 @@
    "first_seen": "2026-12-08T20:55:25Z"
   },
   {
+   "id": "370a99e36d863596",
+   "title": "Prepared Episodes for Short Online Hash Based Signatures",
+   "url": "https://eprint.iacr.org/2026/1708",
+   "summary": "SPHINCS+ provides stateless signing and self-contained verification, but its signatures are large: every message carries a FORS signature and a complete WOTS+/Merkle authentication chain to the long-term root. This cost is repeated even when messages arrive in a bounded episode whose maximum size is known in advance. We introduce prepared-episode…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-08-17T03:59:01Z",
+   "first_seen": "2026-12-18T22:10:01Z"
+  },
+  {
    "id": "7efcca55faf733ab",
    "title": "Cryptanalysis of ‘Quantum public key encryption scheme with four states key’",
    "url": "https://eprint.iacr.org/2026/1706",
@@ -30974,36 +31003,6 @@
    "date": "2026-04-13T22:20:17Z",
    "first_seen": "2026-10-26T08:46:11Z",
    "image": "https://www.pasqal.com/wp-content/uploads/2026/04/4k-cryogenic-shield-Pasqal-QPU.png"
-  },
-  {
-   "id": "a189b0f9a66a4235",
-   "title": "(Mis)using the Lattice Isomorphism Problem. Cryptanalysis of the double-LIP and Construction of LIP-Based Blind Signatures",
-   "url": "https://eprint.iacr.org/2026/722",
-   "summary": "We explore the design of blind schemes based on the Lattice Isomorphism Problem (LIP), a recently proposed group-action-based assumption for post-quantum cryptography. Our work highlights both the potential and the limitations of LIP-based constructions. In particular, we analyze the Abe–Okamoto framework and demonstrate that it does not yield a…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-04-13T22:18:36Z",
-   "first_seen": "2026-12-04T23:47:41Z"
-  },
-  {
-   "id": "51521de3322610e2",
-   "title": "Gauge theory could give quantum error correction a boost",
-   "url": "https://physicsworld.com/a/gauge-theory-could-give-quantum-error-correction-a-boost/",
-   "summary": "Concept from theoretical physics could reduce qubit requirements The post Gauge theory could give quantum error correction a boost appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-04-13T14:17:00Z",
-   "first_seen": "2026-10-26T08:46:11Z"
   }
  ]
 }
