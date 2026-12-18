@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-18T06:46:14Z",
+ "generated_at": "2026-12-18T13:26:57Z",
  "count": 2000,
  "sources": [
   {
    "name": "ANSSI",
    "category": "Officiel",
    "ok": true,
-   "fetched": 204,
-   "kept": 14
+   "fetched": 205,
+   "kept": 15
   },
   {
    "name": "Cyber Campus",
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 31
+   "kept": 32
   },
   {
    "name": "arXiv quant-ph",
@@ -112,14 +112,14 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 85
+   "kept": 86
   },
   {
    "name": "The Quantum Insider",
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "ETSI – actualités",
@@ -293,7 +293,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Futura Sciences",
@@ -364,9 +364,143 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-18T06:46:14Z",
+   "date": "2026-12-18T13:26:57Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "db8df2173e294c62",
+   "title": "Financial Times finds UK utilities lack quantum-safe PQC plans",
+   "url": "https://quantumzeitgeist.com/financial-times-quantum-safe-pqc-plans/",
+   "summary": "The Financial Times reports UK critical infrastructure lags on adopting post-quantum cryptography (PQC), despite recent AI discoveries highlighting cryptographic weaknesses.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T12:48:54Z",
+   "first_seen": "2026-12-18T13:26:57Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/financial-times-finds-uk-utilities-lack-quantum-safe-scaled.png"
+  },
+  {
+   "id": "180dc770b430dd89",
+   "title": "Survey maps how wireless networks can adapt to quantum threats",
+   "url": "https://quantumzeitgeist.com/5-6gic-wireless-networks-survey-maps-adapt/",
+   "summary": "This survey explores how to adapt post-quantum cryptography for resource-constrained systems, specifically within communication channels.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T12:06:04Z",
+   "first_seen": "2026-12-18T13:26:57Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/survey-maps-wireless-networks-adapt-quantum.jpeg"
+  },
+  {
+   "id": "ce1d72c135436cd1",
+   "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+   "summary": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes elliptiques et des clés RSA de 3 072 bits minimum. Cette mesure transitoire doit accompagner l'accélération de la migration vers la cryptographie…",
+   "source": "Le Monde Informatique – quantique",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-18T12:03:45Z",
+   "first_seen": "2026-12-18T13:26:57Z"
+  },
+  {
+   "id": "759aaf2831a152ca",
+   "title": "Protiviti Says Podcasts Urge Leaders to Address Quantum Risk at Board Level",
+   "url": "https://quantumzeitgeist.com/postquant-labs-quantum-risk-podcasts-urge/",
+   "summary": "Podcasts like Forcepoint’s To The Point now urge leaders to address post-quantum cryptography as a board-level issue, given the potential for encryption to be broken.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T12:01:26Z",
+   "first_seen": "2026-12-18T13:26:57Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/protiviti-podcasts-urge-leaders-address-quantum.png"
+  },
+  {
+   "id": "6a7ea5d733a44708",
+   "title": "NEDO’s Riken boosts ‘Reimei’ quantum computer to 56 qubits for HPC",
+   "url": "https://quantumzeitgeist.com/quantinuum-qubits-available-institute-56-qubits/",
+   "summary": "The RIKEN “Reimei” quantum computer is now boasting 56 qubits, an upgrade from its initial 20.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-18T10:37:47Z",
+   "first_seen": "2026-12-18T13:26:57Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/56-qubits-now-available-on-institute-of-physical.png"
+  },
+  {
+   "id": "37c65afc1f543415",
+   "title": "University of Granada team tests McEliece key generation and decoding",
+   "url": "https://quantumzeitgeist.com/mceliece-key-generation-university-granada-decoding/",
+   "summary": "University of Granada researchers explored McEliece cryptosystem improvements, focusing on skew polynomial codes and decoding via the left extended Euclidean algorithm.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-18T10:27:47Z",
+   "first_seen": "2026-12-18T13:26:57Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/university-of-granada-team-tests-mceliece-key-generation.jpg"
+  },
+  {
+   "id": "f6e423b02d7d2825",
+   "title": "NVision works toward scalable quantum key distribution",
+   "url": "https://quantumzeitgeist.com/quantum-key-distribution-nvision-works/",
+   "summary": "NVision are working toward quantum key distribution (QKD) that can scale beyond a single short link, addressing concerns about secure communication for decades to come. Recent research indicates faster theoretical methods for quantum computers to solve the mathematics behind post-quantum encryption standards, like those finalized by NIST in 2024.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-18T09:57:01Z",
+   "first_seen": "2026-12-18T13:26:57Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nvision-works-toward-scalable-quantum-key-distribution-scaled.jpg"
+  },
+  {
+   "id": "0099326698eca0b0",
+   "title": "StudioX deploys post-quantum encryption after NSA warning",
+   "url": "https://quantumzeitgeist.com/studiox-post-quantum-encryption-nsa-warning/",
+   "summary": "StudioX deployed post-quantum encryption across its enterprise AI platform, protecting customer communications against emerging quantum computing threats using NIST-standardized cryptography. This announcement follows the December 2 advisory from the U.S. National Security Agency (NSA) urging an accelerated transition to post-quantum cryptography.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques",
+    "Menace quantique",
+    "PQC",
+    "QKD",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-18T09:27:11Z",
+   "first_seen": "2026-12-18T13:26:57Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/studiox-deploys-post-quantum-encryption-after-nsa-warning-1.jpg"
   },
   {
    "id": "129cb94f9570dd83",
@@ -522,6 +656,20 @@
    ],
    "date": "2026-12-18T00:08:21Z",
    "first_seen": "2026-12-11T17:11:06Z"
+  },
+  {
+   "id": "31a90ee0cc6dbaee",
+   "title": "Courbes elliptiques et transition post-quantique",
+   "url": "https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/",
+   "summary": "",
+   "source": "ANSSI",
+   "category": "Officiel",
+   "lang": "fr",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T13:26:57Z"
   },
   {
    "id": "035b2991b218e0b0",
@@ -28733,6 +28881,20 @@
    "lang": "en"
   },
   {
+   "id": "8767712facfba234",
+   "title": "Elementary-Vector Modeling for Shorter VOLE-Based Signatures from SD and PKP",
+   "url": "https://eprint.iacr.org/2026/1722",
+   "summary": "Zero-knowledge proofs based on VOLE have recently become a promising approach for designing post-quantum signature schemes. Such schemes are constructed by having a signer prove knowledge of a secret input for a prescribed one-way function. In this work, we optimize VOLE-based signature schemes from syndrome decoding (SD) and the permuted kernel…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-08-18T14:50:58Z",
+   "first_seen": "2026-12-18T13:26:57Z"
+  },
+  {
    "id": "dcc199176da21354",
    "title": "NTT unveils quantum-safe crypto tools for data, computation, & AI",
    "url": "https://quantumzeitgeist.com/ntt-research-quantum-safe-crypto-tools/",
@@ -30828,157 +30990,6 @@
    ],
    "date": "2026-03-25T14:38:50Z",
    "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "d762e44d2569cab1",
-   "title": "IonQ | IonQ and ARLIS Partner to Secure Mission-Critical Quantum Systems",
-   "url": "https://ionq.com/news/ionq-and-arlis-partner-to-establish-zero-trust-security-framework-for-mission-critical-quantum-architectures",
-   "summary": "IonQ and ARLIS announce a collaboration to develop a Zero Trust Security Framework for quantum architectures, leveraging NIST standards for federal and commercial use",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Normes & politiques"
-   ],
-   "date": "2026-03-25T14:38:50Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "1e333b63325d0e91",
-   "title": "Security for the Quantum Era: Implementing Post-Quantum Cryptography in Android",
-   "url": "http://security.googleblog.com/2026/03/post-quantum-cryptography-in-android.html",
-   "summary": "Posted by Eric Lynch, Product Manager, Android and Dom Elliott, Group Product Manager, Google Play Modern digital security is at a turning point. We are on the threshold of using quantum computers to solve \"impossible\" problems in drug discovery, materials science, and energy—tasks that even the most powerful classical supercomputers cannot…",
-   "source": "Google Security Blog",
-   "category": "Industrie",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "QKD",
-    "Normes & politiques",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-03-25T13:00:00Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb5lOnA0GCP-Le-JkSsDvVv50etaBwWjTGUzmKcqN92u9L1qVjVZTa5Ij9_Q-GSrHrfW55y_tQbPPgMbdT-VMh3FQecBdPbqiKLEV502tDWKZMz48PGMWtgFzFJFQGAZ8R0rFf-vCcSwHK73632o8eKa78uvvhrq9OGDwgmtnzdbkJjymnAtGbk_SXKeO2/s72-c/Blog%20Post%20-%20Post%20Quantum%20Chain%20of%20Trust%20-%20inline%20v03.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "6c3ff6c3bb0292e7",
-   "title": "RoKoko: Lattice-based Succinct Arguments, a Committed Refinement",
-   "url": "https://eprint.iacr.org/2026/575",
-   "summary": "We present RoKoko, a new lattice-based succinct argument system that achieves a linear-time prover alongside polylogarithmic communication and verifier complexity. Asymptotically, our construction improves upon RoK and Roll (ASIACRYPT 2025), the first post-quantum SNARK with $\\tilde{O}(\\lambda)$ proof size, by a multiplicative factor of…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-03-23T07:53:09Z",
-   "first_seen": "2026-11-09T15:58:16Z"
-  },
-  {
-   "id": "9c74a1ec19f50d5b",
-   "title": "Quantum physicists Charles Bennett and Gilles Brassard win $1m Turing Award",
-   "url": "https://physicsworld.com/a/quantum-physicists-charles-bennett-and-gilles-brassard-win-1m-turing-award/",
-   "summary": "Duo bag award often described as the “Nobel Prize in Computing” The post Quantum physicists Charles Bennett and Gilles Brassard win $1m Turing Award appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-03-18T14:45:56Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "0b80be397bf0faa4",
-   "title": "Single metasurface could generate record numbers of trapped neutral atoms",
-   "url": "https://physicsworld.com/a/single-metasurface-could-generate-record-numbers-of-trapped-neutral-atoms/",
-   "summary": "Technique boosts prospects for building quantum computers with more than 100,000 qubits The post Single metasurface could generate record numbers of trapped neutral atoms appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-03-16T14:30:45Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "44e5966b306a1fa4",
-   "title": "Radar 2026 des solutions de migration post-quantique",
-   "url": "https://www.riskinsight-wavestone.com/2026/03/radar-2026-des-solutions-de-migration-post-quantique/",
-   "summary": "La menace quantique se précise L’informatique quantique menace la cryptographie asymétrique actuelle et rendra obsolètes les algorithmes aujourd’hui déployés, tels que RSA et ECC. En revanche, dans le cas de la cryptographie symétrique (comme AES) et des fonctions de hachage, doubler la taille des clés ou des... Cet article Radar 2026 des…",
-   "source": "Wavestone RiskInsight",
-   "category": "Industrie",
-   "lang": "fr",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-03-11T17:17:43Z",
-   "first_seen": "2026-10-20T13:01:42Z",
-   "image": "https://www.riskinsight-wavestone.com/wp-content/uploads/2026/03/radar_1-1.png"
-  },
-  {
-   "id": "2a35f41bdd67f699",
-   "title": "APS Global Physics Summit 2026",
-   "url": "https://www.quantinuum.com/blog/aps-global-physics-summit-2026",
-   "summary": "Join Quantinuum at APS Global Physics Summit where we will showcase how our quantum hardware, software, and partnerships are helping define the next era of high-performance and quantum computing.",
-   "source": "Quantinuum",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-03-11T01:58:28Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/69aefce9864a2ff6f8cdd2e4_APS-media-preview.png"
-  },
-  {
-   "id": "d98105e5c826981d",
-   "title": "Physicists identify unexpected quantum advantage in a permutation parity task",
-   "url": "https://physicsworld.com/a/physicists-identify-unexpected-quantum-advantage-in-a-permutation-parity-task/",
-   "summary": "The list of things that quantum features enable us to do just got a little longer The post Physicists identify unexpected quantum advantage in a permutation parity task appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-03-09T16:14:27Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "f15333cff0ce69ee",
-   "title": "Descent into Broken Trust: Uncovering ML-DSA Subkeys with Scarce Leakage and Local Optimization",
-   "url": "https://eprint.iacr.org/2026/472",
-   "summary": "ML-DSA (formerly CRYSTALS-Dilithium), the primary NIST post-quantum signature standard, relies on rejection sampling to ensure that released signatures are statistically independent of the secret key. Recent work by Liu et al. and Damm et al. showed that this protection breaks down as soon as an attacker obtains even a single bit of the generated…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-03-06T22:03:15Z",
-   "first_seen": "2026-12-04T23:47:41Z"
-  },
-  {
-   "id": "c94c010bfdc57033",
-   "title": "Hybrid quantum–HPC computing with trapped ions is here",
-   "url": "https://www.quantinuum.com/blog/hybrid-quantum-hpc-computing-with-trapped-ions-is-here",
-   "summary": "Quantinuum demonstrated end-to-end hybrid workflow linking the Fugaku supercomputer and the Quantinuum Reimei trapped-ion quantum computer",
-   "source": "Quantinuum",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-03-06T21:32:41Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/69a5bcf03399500a3e914fec_Hybrid%20quantum%E2%80%93HPC%20computing%20with%20%20trapped%20ions%C2%A0is%20here.png"
   }
  ]
 }
