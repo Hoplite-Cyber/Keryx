@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:26:57Z",
+ "generated_at": "2026-12-18T18:19:31Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 32
+   "kept": 30
   },
   {
    "name": "arXiv quant-ph",
@@ -91,7 +91,7 @@
    "category": "Industrie",
    "ok": true,
    "fetched": 10,
-   "kept": 0
+   "kept": 2
   },
   {
    "name": "AWS Security Blog",
@@ -119,7 +119,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "ETSI – actualités",
@@ -147,7 +147,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 30,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "The Hacker News",
@@ -168,7 +168,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "LeMagIT",
@@ -364,9 +364,231 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-18T13:26:57Z",
+   "date": "2026-12-18T18:19:31Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "703fbbb2e439f90c",
+   "title": "Accelerating the transition to stronger cryptography",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+   "source": "Microsoft Security Blog",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-18T17:00:00Z",
+   "first_seen": "2026-12-18T18:19:31Z"
+  },
+  {
+   "id": "3b662af7d6cdae3d",
+   "title": "MDASH helps teams strengthen cryptography in source code",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+   "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+   "source": "Microsoft Security Blog",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-18T17:00:00Z",
+   "first_seen": "2026-12-18T18:19:31Z",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-1.webp"
+  },
+  {
+   "id": "ae96b6534ddb0386",
+   "title": "Ellipal’s Titan PQC upgrade uses quantum-safe keys offline in 2027",
+   "url": "https://quantumzeitgeist.com/titan-pqc-upgrade-ellipal-uses/",
+   "summary": "ELLIPAL’s roadmap details the Titan PQC plan, a firmware update for Titan 2.0 bringing post-quantum signing offline, starting January 2027 with NEAR, Algorand & Sui.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-18T16:53:59Z",
+   "first_seen": "2026-12-18T18:19:31Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ellipals-titan-pqc-upgrade-uses-quantum.png"
+  },
+  {
+   "id": "50af63cdb190d40c",
+   "title": "Red Hat offre un diagnostic de préparation post-quantique à ses clients",
+   "url": "https://www.silicon.fr/business-1367/red-hat-offre-un-diagnostic-gratuit-de-preparation-post-231270",
+   "summary": "Red Hat propose gratuitement à ses clients d'évaluer leur préparation à la cryptographie post-quantique. Le diagnostic se limite toutefois à ses propres produits. The post Red Hat offre un diagnostic de préparation post-quantique à ses clients appeared first on Silicon.fr .",
+   "source": "Silicon.fr",
+   "category": "Actualité cyber",
+   "lang": "fr",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T15:12:50Z",
+   "first_seen": "2026-12-18T18:19:31Z"
+  },
+  {
+   "id": "712a23179c83a1d0",
+   "title": "Surfshark open-sources Dausos, a fully post-quantum VPN",
+   "url": "https://quantumzeitgeist.com/post-quantum-vpn-surfshark-sources-fully/",
+   "summary": "Dausos, a fully post-quantum secure VPN protocol, is now open source, allowing anyone to access, modify, and use it in their own projects. Released initially on macOS and reaching Windows this December, Dausos provides each user a dedicated, private tunnel and is fully post-quantum secure.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-18T14:55:01Z",
+   "first_seen": "2026-12-18T18:19:31Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/surfshark-sources-dausos-fully-post-quantum.png"
+  },
+  {
+   "id": "067e377062e7edd2",
+   "title": "Re-sealing contracts guards against quantum computing risks",
+   "url": "https://quantumzeitgeist.com/ait-austrian-re-sealing-contracts-guards/",
+   "summary": "The PREPARED project, led by sproof, addresses the threat to digital contracts from AI & quantum computing.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-18T14:54:26Z",
+   "first_seen": "2026-12-18T18:19:31Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/re-sealing-contracts-guards-against-quantum.png"
+  },
+  {
+   "id": "2e37f366f8003091",
+   "title": "Splendor Labs launches post-quantum blockchain as networks upgrade security",
+   "url": "https://quantumzeitgeist.com/splendor-labs-post-quantum-blockchain-security/",
+   "summary": "Splendor Labs SA announced the expansion of its post-quantum technology ecosystem, following the activation of OpenClaim on Splendor Quantum Mainnet. As Bitcoin, Ethereum, Solana, Avalanche, Algorand and other blockchain networks pursue post-quantum security, Splendor has developed an integrated ecosystem designed for the post-quantum era.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-18T14:49:51Z",
+   "first_seen": "2026-12-18T18:19:31Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/splendor-labs-post-quantum-blockchain-networks.png"
+  },
+  {
+   "id": "9772a4b3f34c278c",
+   "title": "NIST validates QBit chip for post-quantum cryptography",
+   "url": "https://quantumzeitgeist.com/qbit-post-quantum-cryptography-nist-validates/",
+   "summary": "QBit Semiconductor’s QB77 SoC has passed the National Institute of Standards and Technology’s (NIST) Cryptographic Algorithm Validation Program (CAVP) for Post-Quantum Cryptography (PQC) standards ML-DSA and LMS, and gained adoption from multiple international customers. QBit’s consolidated revenue for the first 11 months of 2026 increased by…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques",
+    "QKD"
+   ],
+   "date": "2026-12-18T14:48:28Z",
+   "first_seen": "2026-12-18T18:19:31Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nist-validates-qbit-chip-post-quantum-scaled.png"
+  },
+  {
+   "id": "550de594b6e845be",
+   "title": "Address transformations cut control count in quantum oracle sketching",
+   "url": "https://quantumzeitgeist.com/tsinghua-quantum-oracle-sketching-address-transformations/",
+   "summary": "Quantum oracle sketching (QOS) constructs approximate quantum oracles from classical samples without full dataset storage, but its direct circuit implementation incurs substantial overhead. The total control count of QOS circuits is reduced by compiling phase updates in batches and jointly searching over reversible address transformations and…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-18T14:48:17Z",
+   "first_seen": "2026-12-18T18:19:31Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/address-transformations-cut-control-count-quantum.png"
+  },
+  {
+   "id": "5234f00d97cc7172",
+   "title": "WISeSat.Space adds post-quantum crypto to satellite network in 2027",
+   "url": "https://quantumzeitgeist.com/wisesat-space-post-quantum-crypto-wisesatspace/",
+   "summary": "WISeSat.Space plans new post-quantum hardened satellite launches in 2027 to accelerate the deployment of the Quantum Spatial Orbital Cloud (QSOC). Operating since 2022 with 22 satellites launched, the company will incorporate post-quantum cryptography technologies developed by SEALSQ.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T14:47:47Z",
+   "first_seen": "2026-12-18T18:19:31Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/wisesatspace-adds-post-quantum-crypto-satellite.png"
+  },
+  {
+   "id": "227113642932521f",
+   "title": "Algorithm predicts laser phase drift in quantum key distribution",
+   "url": "https://quantumzeitgeist.com/kalmannet-laser-phase-drift-algorithm-quantum/",
+   "summary": "Local local oscillator continuous-variable quantum key distribution (LLO-CVQKD) systems avoid security risks, but relative phase drift between independent lasers limits the secret key rate and maximum secure transmission distance. A KalmanNet-based phase compensation method is proposed to predict frame-by-frame phase drift and mitigate phase…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-18T14:47:36Z",
+   "first_seen": "2026-12-18T18:19:31Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/algorithm-laser-phase-drift-quantum-key.jpeg"
+  },
+  {
+   "id": "b049711e58b27ef7",
+   "title": "IBM Infrastructure delivers PQC capabilities in production",
+   "url": "https://quantumzeitgeist.com/ibm-infrastructure-shields-data-quantum-attacks/",
+   "summary": "The NSA’s December 2, 2026 directive accelerates post-quantum cryptography adoption, as AI advances hasten the “harvest now, decrypt later” threat—IBM solutions can help protect data.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-18T14:46:48Z",
+   "first_seen": "2026-12-18T18:19:31Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ibm-infrastructure-delivers-pqc-capabilities-in-production.jpg"
+  },
+  {
+   "id": "f28eec512bd7a302",
+   "title": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+   "url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+   "summary": "Insider Brief Quantum Machines and Elevate Quantum are developing an open quantum testbed in Albuquerque, New Mexico, combining a 27-qubit IBM Quantum Falcon chip with Quantum Machines‘ control electronics. The system will allow startups, researchers and industry partners to test and characterise components, control systems and software…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-18T14:38:59Z",
+   "first_seen": "2026-12-18T18:19:31Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-18_19-26.png"
+  },
+  {
+   "id": "5aefbacb0cc074e5",
+   "title": "Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring",
+   "url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+   "summary": "Insider Brief Alice & Bob has published new research reducing the estimated logical resources required for Shor’s algorithm to factor an RSA-2048 key. Its time-efficient design requires 1,388 logical qubits, while a space-efficient alternative reduces the requirement to approximately 1,200 at the cost of more Toffoli gates and quantum runs. The…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques",
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T14:15:00Z",
+   "first_seen": "2026-12-18T18:19:31Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-18_15-35.png"
   },
   {
    "id": "db8df2173e294c62",
@@ -30781,214 +31003,6 @@
     "Ordinateurs quantiques"
    ],
    "date": "2026-04-13T14:17:00Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "de29d06be9b8da44",
-   "title": "A landmark first: Solving Differential Equations with Logical Neutral-Atom Qubits",
-   "url": "https://www.pasqal.com/blog/a-landmark-first-solving-differential-equations-with-logical-neutral-atom-qubits/",
-   "summary": "Authors: Pascal Scholl, Adrien Signoles, Lucia Garbini End-to-end application with logical qubits For the first time, the Pasqal team solved differential equations using quantum kernels at the logical qubit level. In our latest work, we’ve implemented a complete end-to-end application using logical qubits moving beyond testing sub-routines to…",
-   "source": "Pasqal",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-04-10T10:27:14Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://www.pasqal.com/wp-content/uploads/2026/04/2026.04-Blog-Logiqa.png?w=570&h=352&quality=80&strip=all"
-  },
-  {
-   "id": "139e7ca651210cf0",
-   "title": "A Dual-Enhanced Two-Stage Algebraic Algorithm for LWE: New Polynomial Construction and Resultant-Based Solving",
-   "url": "https://eprint.iacr.org/2026/688",
-   "summary": "The Learning with Errors (LWE) problem underpins numerous post-quantum cryptographic schemes, including the NIST-selected CRYSTALS-KYBER and CRYSTALS-DILITHIUM. Traditional algebraic attacks on LWE typically construct an Arora-Ge polynomial system and solve it using Gr\\\"obner bases. However, these approaches are far from satisfactory when only a…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique",
-    "Normes & politiques"
-   ],
-   "date": "2026-04-08T07:27:14Z",
-   "first_seen": "2026-12-10T08:21:23Z"
-  },
-  {
-   "id": "bcb714dd695185d7",
-   "title": "A Cryptography Engineer’s Perspective on Quantum Computing Timelines",
-   "url": "https://words.filippo.io/crqc-timeline/",
-   "summary": "The risk that cryptographically-relevant quantum computers materialize within the next few years is now high enough to be dispositive, unfortunately.",
-   "source": "Filippo Valsorda",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-04-06T15:00:00Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://assets.buttondown.email/images/c768727d-01a9-4f44-919b-bab3c84cb81d.png?w=960&fit=max"
-  },
-  {
-   "id": "ab629f90ae7c21f4",
-   "title": "Celebrating Our First Annual Q-Net Connect!",
-   "url": "https://www.quantinuum.com/blog/celebrating-our-first-annual-q-net-connect",
-   "summary": "This month, Quantinuum welcomed its global user community to the first-ever Q-Net Connect, an annual forum designed to spark collaboration, share insights, and accelerate innovation across our full-stack quantum computing platforms.",
-   "source": "Quantinuum",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-04-03T14:36:37Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/69c458d8340fb21546bf4ec6_Q-Net%20Connect%202026%20Video%20Thumbnail.jpg"
-  },
-  {
-   "id": "48b7c9309c5b4592",
-   "title": "Technical perspective: By the end of the decade, we will deliver universal, fully fault-tolerant quantum computing",
-   "url": "https://www.quantinuum.com/blog/technical-perspective-by-the-end-of-the-decade-we-will-deliver-universal-fault-tolerant-quantum-computing",
-   "summary": "By the end of the decade, our accelerated hardware roadmap will deliver a fully fault-tolerant and universal quantum computer capable of executing millions of operations on hundreds of logical qubits.",
-   "source": "Quantinuum",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-04-03T14:36:37Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/66e8b82320177a73ae758ee1_roadmap-technical-blog-media-preview.png"
-  },
-  {
-   "id": "8c6f3f058930e65b",
-   "title": "Trapped ion quantum technology gets smaller",
-   "url": "https://physicsworld.com/a/trapped-ion-quantum-technology-gets-smaller/",
-   "summary": "Portable device could find applications in quantum computing and optical clocks The post Trapped ion quantum technology gets smaller appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-04-02T08:00:13Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "3634d3c29a9f913d",
-   "title": "A tight security analysis of the FIPS-205 standard (SLH-DSA)",
-   "url": "https://eprint.iacr.org/2026/632",
-   "summary": "The SPHINCS+ framework, recently standardized by NIST as SLH-DSA (FIPS 205), is a leading stateless hash-based signature scheme for the post-quantum era. Concrete-security evaluation of SPHINCS+ faces a trade-off: tight bounds require a conjectural multi-target decisional second-preimage resistance (SM-DSPR), while fully proven bounds incur…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-04-01T02:02:09Z",
-   "first_seen": "2026-12-13T00:36:26Z"
-  },
-  {
-   "id": "475f83e8bccdf265",
-   "title": "Rethinking r-PKP: a New Formulation for the Relaxed Permuted Kernel Problem",
-   "url": "https://eprint.iacr.org/2026/631",
-   "summary": "The Permuted Kernel Problem (PKP) asks, on input three matrices $\\mathbf H,\\mathbf X,\\mathbf Y$, to find a permutation matrix $\\mathbf P$ such that $\\mathbf H \\mathbf P \\mathbf X = \\mathbf Y$. It underlies several post-quantum signature schemes, most notably PERK, a former candidate in the second round of NIST's additional call for digital…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-03-31T14:48:22Z",
-   "first_seen": "2026-12-01T11:54:41Z"
-  },
-  {
-   "id": "7941db21405da6b0",
-   "title": "Towards Formal Security Proofs of MQOM",
-   "url": "https://eprint.iacr.org/2026/629",
-   "summary": "Recent MPC-in-the-Head (MPCitH) signatures increasingly rely on aggressive GGM-tree optimizations to reduce signature size and computational cost, culminating in __secret-key-root correlated GGM trees__ as used in SBC (Huth and Joux, CRYPTO 2024), MQOM (NIST PQC Standardization for Additional Signature Round-2, 2024), and rBN++ (Kim, Lee, and Son…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-03-31T12:45:21Z",
-   "first_seen": "2026-10-27T08:18:33Z"
-  },
-  {
-   "id": "5c188dffb33fe882",
-   "title": "Breaking the One-Way Property of a SHA-3 Implementation via Fault Injection: Key Recovery Attacks on Post-Quantum Digital Signatures",
-   "url": "https://eprint.iacr.org/2026/619",
-   "summary": "This paper presents fault‐injection attacks on six candidates of the Round‐2 NIST post‐quantum digital signatures call: code-based schemes CROSS and LESS, multivariate schemes MAYO, and MPC-in-the-Head schemes Mirath, RYDE, and PERK. These schemes rely on SHA‐3‐based hash functions to securely embed secret-dependent values in the signature…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "Normes & politiques",
-    "PQC"
-   ],
-   "date": "2026-03-30T10:37:06Z",
-   "first_seen": "2026-11-24T20:49:36Z"
-  },
-  {
-   "id": "827582e5ab6ba57a",
-   "title": "QCAP: A Quantum Canary Address Generation Protocol",
-   "url": "https://eprint.iacr.org/2026/618",
-   "summary": "The advent of quantum computing poses a fundamental threat to classical cryptographic assumptions. While algorithms such as RSA and Elliptic-Curve Cryptography are secure against classical adversaries, they would be efficiently broken by a sufficiently powerful quantum adversary. Yet, despite rapid industrial and academic progress, the timeline…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-03-30T10:30:19Z",
-   "first_seen": "2026-12-14T21:42:59Z"
-  },
-  {
-   "id": "ae509c5ffd40c689",
-   "title": "On the Security of MPC-in-the-Head Signatures with Correlated GGM Trees",
-   "url": "https://eprint.iacr.org/2026/615",
-   "summary": "Recent MPC-in-the-Head techniques enable the construction of signature schemes with compact signature sizes from various hardness assumptions. These techniques rely on commitments based on GGM trees, which have been optimized to further reduce the signature size with the so-called one-tree or correlated tree optimizations. While the one-tree…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-03-28T14:36:13Z",
-   "first_seen": "2026-11-19T17:15:24Z"
-  },
-  {
-   "id": "cb9ed709b1af2c4c",
-   "title": "Refined Approx-SVP Rank Reduction Conditions and Adaptive Lattice Reduction for MSIS Security Estimation",
-   "url": "https://eprint.iacr.org/2026/607",
-   "summary": "The security of lattice-based cryptography relies critically on the concrete hardness of the approximate shortest vector problem (Approx-SVP). For cryptographic-sized instances, existing Approx-SVP rank reduction conditions may be overly aggressive, as they implicitly assume access to a large number of extremely short lattice vectors. In this…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-03-27T10:08:57Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "14de6d8ae8eb54cf",
-   "title": "IonQ | IonQ & University of Cambridge Launch Quantum Innovation Centre",
-   "url": "https://ionq.com/news/ionq-and-the-university-of-cambridge-announce-landmark-agreement-to-establish-innovation-centre-for-quantum-technology-commercialization",
-   "summary": "IonQ partners with the University of Cambridge to deploy a 256-qubit quantum system and launch a new Innovation Centre to accelerate UK quantum research.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-03-25T14:38:50Z",
    "first_seen": "2026-10-26T08:46:11Z"
   }
  ]
