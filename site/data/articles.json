@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:58:00Z",
+ "generated_at": "2026-12-18T01:21:34Z",
  "count": 2000,
  "sources": [
   {
@@ -55,8 +55,8 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 0,
-   "kept": 0
+   "fetched": 100,
+   "kept": 31
   },
   {
    "name": "arXiv quant-ph",
@@ -147,7 +147,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 30,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "The Hacker News",
@@ -364,9 +364,24 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-17T21:58:00Z",
+   "date": "2026-12-18T01:21:34Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "035b2991b218e0b0",
+   "title": "Extreme cold advance paves the way for interconnected quantum computers",
+   "url": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+   "summary": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larger than they are today. Researchers at Chalmers University of Technology in Sweden have now taken an…",
+   "source": "Phys.org – physique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T22:00:04Z",
+   "first_seen": "2026-12-18T01:21:34Z",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/breakthrough-in-extrem.jpg"
   },
   {
    "id": "a8a49b53e2a30e49",
@@ -26967,6 +26982,20 @@
    "lang": "en"
   },
   {
+   "id": "0bb5579b6053f4a6",
+   "title": "Breaking the Spell: Cryptanalysis of VDOO",
+   "url": "https://eprint.iacr.org/2026/2178",
+   "summary": "VDOO is a Rainbow-like multivariate signature scheme with additional ``diagonal” structure intended to resist structural attacks. We show that its security is governed primarily by the first two oil layers, while the diagonal structure has negligible impact, and that all proposed parameters fail to meet their claimed NIST security levels. We…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-09-23T13:43:34Z",
+   "first_seen": "2026-12-18T01:21:34Z"
+  },
+  {
    "id": "4ab1d24a898bd5b7",
    "title": "Gartner highlights QuSecure’s platform for quantum-safe data",
    "url": "https://quantumzeitgeist.com/gartner-highlights-qusecures-platform-quantum-safe/",
@@ -30081,6 +30110,22 @@
    "lang": "en"
   },
   {
+   "id": "6985bae8223f7fb0",
+   "title": "GATOR: Group Action AdapTOR Signatures via MPC-in-the-Head",
+   "url": "https://eprint.iacr.org/2026/1067",
+   "summary": "Adaptor signatures are a foundational fairness primitive for blockchain applications. They enhance blockchain functionality by enabling applications such as atomic swaps, payment channels, and other fair-exchange protocols. At a high level, they allow a buyer to produce a pre-signature tied to a public statement, which a seller holding a…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-05-27T09:15:53Z",
+   "first_seen": "2026-12-18T01:21:34Z"
+  },
+  {
    "id": "15214ae9a3f17860",
    "title": "New findings shorten the road to cryptographically relevant quantum computers",
    "url": "https://physicsworld.com/a/new-findings-shorten-the-road-to-cryptographically-relevant-quantum-computers/",
@@ -30938,51 +30983,6 @@
    ],
    "date": "2026-02-20T19:12:48Z",
    "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "b8d7026ce77efcca",
-   "title": "Quantum Systems Accelerator focuses on technologies for computing",
-   "url": "https://physicsworld.com/a/quantum-systems-accelerator-focuses-on-technologies-for-computing/",
-   "summary": "Bert de Jong of Lawrence Berkeley National Lab is our podcast guest The post Quantum Systems Accelerator focuses on technologies for computing appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-02-19T14:59:31Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "457899711afa89c4",
-   "title": "Welinq and Pasqal Accelerate Networked Quantum Computing with Neutral-Atom Technology",
-   "url": "https://www.pasqal.com/blog/welinq-and-pasqal-accelerate-networked-quantum-computing-with-neutral-atom-technology/",
-   "summary": "Welinq and Pasqal announce the strengthening of their strategic collaboration to accelerate the development of networked quantum computing based on interconnected neutral-atom quantum processors. Building on an established collaboration and a shared neutral-atom technology stack, the two companies are now moving into a new phase of rapid…",
-   "source": "Pasqal",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-02-19T14:42:41Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://www.pasqal.com/wp-content/uploads/2026/02/2602_PasqalxWelinq-shared-Depth-noBranding.png?w=1024"
-  },
-  {
-   "id": "4f7fbdf11a76d686",
-   "title": "RISQrypt: Fast, Secure and Agile Hardware-Software Co-Design for Post-Quantum Cryptography",
-   "url": "https://eprint.iacr.org/2026/312",
-   "summary": "In this paper, we present RISQrypt, the first unified architecture in the literature that implements ML-KEM (f.k.a. CRYSTALS-Kyber) and ML-DSA (f.k.a. CRYSTALS-Dilithium), two standardized lattice-based post-quantum cryptography (PQC) algorithms, with masking. RISQrypt is a hardware–software co-design framework that integrates dedicated…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-02-18T16:40:12Z",
-   "first_seen": "2026-10-23T14:52:42Z"
   }
  ]
 }
