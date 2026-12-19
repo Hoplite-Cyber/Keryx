@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:52:11Z",
+ "generated_at": "2026-12-19T12:49:53Z",
  "count": 2000,
  "sources": [
   {
@@ -189,7 +189,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "ZATAZ",
@@ -364,9 +364,55 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-19T06:52:11Z",
+   "date": "2026-12-19T12:49:53Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "69aae19502b00960",
+   "title": "Cybersécurité des banques : alerte du régulateur danois",
+   "url": "https://incyber.org/article/cybersecurite-banques-alerte-regulateur-danois/",
+   "summary": "Finanstilsynet met en garde le secteur financier contre son manque de préparation face aux nouvelles cybermenaces, notamment liées à l’émergence de l'informatique quantique. The post Cybersécurité des banques : alerte du régulateur danois appeared first on INCYBER NEWS .",
+   "source": "InCyber",
+   "category": "Actualité cyber",
+   "lang": "fr",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-19T11:32:48Z",
+   "first_seen": "2026-12-19T12:49:53Z",
+   "image": "https://incyber.org//wp-content/uploads/2026/10/banners-kubx-1200x300-1.png"
+  },
+  {
+   "id": "684f70cd6b7bc632",
+   "title": "GitLab.com now supports 6 steps to quantum-resistant SSH connections",
+   "url": "https://quantumzeitgeist.com/gitlab-com-gitlabcom-supports-steps/",
+   "summary": "GitLab.com now supports post-quantum SSH keys, resisting attacks from future quantum computers. With OpenSSH 10.6 or later, every part of the SSH connection can now use these keys to protect against vulnerabilities in current RSA, ECDSA, or Ed25519 algorithms.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-19T10:35:48Z",
+   "first_seen": "2026-12-19T12:49:53Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/gitlabcom-supports-6-steps-quantum-resistant.png"
+  },
+  {
+   "id": "aed207ee7fa0ef1c",
+   "title": "A new metric shows entanglement reduces crypto complexity",
+   "url": "https://quantumzeitgeist.com/nist-entanglement-reduces-crypto-complexity-metric/",
+   "summary": "A new analysis demonstrates how entanglement-assisted decryption in hybrid post-quantum cryptosystems lowers decryption complexity from O(n2 log q) to O(n log q), improving scalability.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-12-19T09:35:47Z",
+   "first_seen": "2026-12-19T12:49:53Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/metric-entanglement-reduces-crypto-complexity-scaled.jpeg"
   },
   {
    "id": "da0a4db94202d571",
@@ -30965,53 +31011,6 @@
    ],
    "date": "2026-04-21T00:00:00Z",
    "first_seen": "2026-10-20T12:52:48Z"
-  },
-  {
-   "id": "7483ec28803f9d37",
-   "title": "Panther: Robust Hybrid KEM Combiners via Structural Splicing",
-   "url": "https://eprint.iacr.org/2026/781",
-   "summary": "We present Panther, a family of six robust hybrid key encapsulation mechanism (KEM) combiners that pair FrodoKEM (unstructured LWE) with ML-KEM (module-LWE, FIPS 203) so that IND-CCA2 security holds whenever either assumption is hard. The family includes five hardened variants of the textbook combiners—parallel HKDF, SHAKE256 splitkey, sequential…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-04-20T15:56:23Z",
-   "first_seen": "2026-11-26T14:16:48Z"
-  },
-  {
-   "id": "c7d2a44b32b6462f",
-   "title": "Quantum Computers Are Not a Threat to 128-bit Symmetric Keys",
-   "url": "https://words.filippo.io/128-bits/",
-   "summary": "There is no need to update symmetric key sizes as part of the post-quantum transition, due to the details of how Grover's algorithm scales. Most authorities agree.",
-   "source": "Filippo Valsorda",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-04-20T15:21:12Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://assets.buttondown.email/images/0f86b37f-5bdb-4151-928e-5e3812a29dc9.png?w=960&fit=max"
-  },
-  {
-   "id": "e96089ee3f0673e6",
-   "title": "Cobra: All-in-one for full-fledged defense — a hybrid nested KEM",
-   "url": "https://eprint.iacr.org/2026/778",
-   "summary": "The transition to post-quantum cryptography (PQC) is constrained by the limited cryptanalytic history of individual PQC algorithms. Hybrid constructions, which combine several primitives so that breaking the hybrid requires breaking each component, address this concern directly. This paper presents Cobra, a hybrid Key Encapsulation Mechanism (KEM)…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique",
-    "Normes & politiques"
-   ],
-   "date": "2026-04-20T11:47:19Z",
-   "first_seen": "2026-11-26T14:16:48Z"
   }
  ]
 }
