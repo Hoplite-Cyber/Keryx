@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:22:20Z",
+ "generated_at": "2026-12-19T06:52:11Z",
  "count": 2000,
  "sources": [
   {
@@ -62,15 +62,15 @@
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 218,
-   "kept": 8
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 90,
-   "kept": 2
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "Cloudflare Blog",
@@ -364,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-19T01:22:20Z",
+   "date": "2026-12-19T06:52:11Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
