@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:10:01Z",
+ "generated_at": "2026-12-19T01:22:20Z",
  "count": 2000,
  "sources": [
   {
@@ -364,9 +364,75 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-18T22:10:01Z",
+   "date": "2026-12-19T01:22:20Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "da0a4db94202d571",
+   "title": "Snyk Labs boosts query times with quantum Evo CBOM on 1,000 repos",
+   "url": "https://quantumzeitgeist.com/evo-cbom-snyk-labs-boosts-repos/",
+   "summary": "Snyk Labs ran Evo CBOM on over 1,000 of its own repositories to assess post-quantum cryptography, finding that Evo CBOM answered questions in minutes, found more uses of cryptography, and usually cost less. On the largest repositories, accuracy went from 71% to 93% with Evo CBOM, and answers came back in two minutes instead of 15.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T22:23:13Z",
+   "first_seen": "2026-12-19T01:22:20Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/snyk-labs-boosts-query-times-quantum.jpeg"
+  },
+  {
+   "id": "67622de8072d8e8e",
+   "title": "Elastic enables post-quantum key exchange across most products now",
+   "url": "https://quantumzeitgeist.com/key-exchange-elastic-post-quantum-products/",
+   "summary": "Hybrid post-quantum key exchange is on by default in most Elastic products, including Elasticsearch and Kibana, protecting connections that support it today, with no configuration needed. This work began early, aligning with the NSA’s recent call to accelerate the move to post-quantum cryptography.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-18T22:23:02Z",
+   "first_seen": "2026-12-19T01:22:20Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/elastic-enables-post-quantum-key-exchange-across-most.jpg"
+  },
+  {
+   "id": "83605152f9ad6d10",
+   "title": "How Alice & Bob reduced the cost of quantum factoring",
+   "url": "https://quantumzeitgeist.com/alice-bob-reduced-cost-quantum-factoring/",
+   "summary": "Alice & Bob released research, “Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots,” which reduces the logical resources needed to break the most widely deployed public-key encryption. The improvements address each of the algorithm’s three main stages, saving about 11 qubits in pre-processing, 34 qubits in quantum…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques",
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T22:21:58Z",
+   "first_seen": "2026-12-19T01:22:20Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/alice-bob-reduced-cost-quantum-factoring-scaled.jpeg"
+  },
+  {
+   "id": "de29c5cc5bfa1731",
+   "title": "Google ships Pixel 11 with post-quantum security built into chip",
+   "url": "https://quantumzeitgeist.com/google-quantum-post-security-ships-pixel/",
+   "summary": "Google Tensor G6 and Titan M3 in the Pixel 11 are among the first mobile chipsets to support NIST-standardized post-quantum secure boot, starting in ROM. Pixel 11 pairs this hardware security foundation with Android 17’s quantum-resistant chain of trust, connecting secure boot with Android Verified Boot, hardware-backed ML-DSA keys in Android…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-18T22:15:19Z",
+   "first_seen": "2026-12-19T01:22:20Z"
   },
   {
    "id": "8396e45fdb9b3324",
@@ -30946,63 +31012,6 @@
    ],
    "date": "2026-04-20T11:47:19Z",
    "first_seen": "2026-11-26T14:16:48Z"
-  },
-  {
-   "id": "0c3e858b08ae2ec9",
-   "title": "Additive FFTs for HQC on ARM Cortex-M4, Revisited",
-   "url": "https://eprint.iacr.org/2026/739",
-   "summary": "This paper presents an optimized implementation of the Hamming Quasi-Cyclic (HQC) key encapsulation mechanism, leveraging the additive fast Fourier transform (FFT) for polynomial multiplication. A primary challenge in applying FFT-based multiplication to HQC is that the polynomial degrees slightly exceed powers of two, making standard FFT…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-04-15T07:40:05Z",
-   "first_seen": "2026-11-23T12:57:31Z"
-  },
-  {
-   "id": "161f791bf6006b6d",
-   "title": "IonQ | IonQ Achieves First Photonic Interconnect Milestone for Networked Commercial Quantum Systems",
-   "url": "https://ionq.com/news/ionq-achieves-key-photonic-interconnect-milestone-demonstrating-networked-quantum-systems-using-entanglement",
-   "summary": "IonQ successfully links two remote quantum systems via photonic interconnects. Discover how this AFRL-backed milestone paves the way for scalable, networked quantum computing.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-04-14T17:07:09Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "135817c6ee6b9f32",
-   "title": "IonQ | IonQ Selected to Bid to Build Multi-Qubit Quantum Networks for DARPA HARQ",
-   "url": "https://ionq.com/news/ionq-selected-for-darpas-heterogeneous-architectures-for-quantum-harq-program",
-   "summary": "Discover how IonQ is leveraging synthetic diamond quantum memories to link trapped ions, neutral atoms, and superconducting qubits in DARPA’s new HARQ program.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-04-14T17:07:09Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "559684c6d77c4842",
-   "title": "Defect-Free 1024-Atom Registers: Scaling to 1000 Qubits",
-   "url": "https://www.pasqal.com/blog/defect-free-1024-atom-registers-scaling-to-1000-qubits/",
-   "summary": "Authors: Corentin Monmeyran, Adrien Signoles, Lucia Garbini Neutral atom quantum computers rely on large, defect-free arrays of atoms to run analog and digital computations. Each atom encodes a qubit. Last year, we demonstrated defect-free 506-atom registers (see our 506-atom blog post). We’ve now achieved 1024-atom, defect-free registers. This…",
-   "source": "Pasqal",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-04-13T22:20:17Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://www.pasqal.com/wp-content/uploads/2026/04/4k-cryogenic-shield-Pasqal-QPU.png"
   }
  ]
 }
