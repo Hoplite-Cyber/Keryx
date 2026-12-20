@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:53:00Z",
+ "generated_at": "2026-12-20T14:19:04Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 30
+   "kept": 27
   },
   {
    "name": "arXiv quant-ph",
@@ -364,9 +364,24 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-20T07:53:00Z",
+   "date": "2026-12-20T14:19:04Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "0a74f81dd93127d0",
+   "title": "Entanglement vectors could reveal hidden flaws in quantum networks",
+   "url": "https://quantumzeitgeist.com/entanglement-vectors-reveal-flaws-in-quantum-networks/",
+   "summary": "For d-dimensional GHZ-type states, any misalignment between the vector monogamy gap ∆Eα and an all-ones reference reveals spectral distortions previously hidden by standard measurements. This allows detecting subtle decoherence or malicious manipulation, without needing complete reconstruction of the quantum state itself. Establishing this link…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-20T09:12:17Z",
+   "first_seen": "2026-12-20T14:19:04Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/entanglement-vectors-could-reveal-hidden-flaws-in-quantum-networks.png"
   },
   {
    "id": "69aae19502b00960",
@@ -1019,6 +1034,39 @@
    ],
    "date": "2026-12-18T00:00:00Z",
    "first_seen": "2026-12-18T13:26:57Z"
+  },
+  {
+   "id": "0a1f603b54d65b94",
+   "title": "Microsoft cuts two years from post-quantum security timeline",
+   "url": "https://quantumzeitgeist.com/microsoft-quantum-post-security-timeline-cuts/",
+   "summary": "Microsoft accelerates its transition to cryptography with post-quantum capabilities, moving the target for critical systems from 2029 to the end of 2027.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-20T14:19:04Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/microsoft-cuts-two-years-from-post-quantum-security-scaled.jpg"
+  },
+  {
+   "id": "46f2b84456d9e6fa",
+   "title": "Microsoft accelerates quantum-safe transition to end of 2027",
+   "url": "https://quantumzeitgeist.com/microsoft-quantum-safe-transition-end/",
+   "summary": "Microsoft is accelerating its move to post-quantum cryptography (PQC) to bolster security against AI-accelerated attacks, targeting critical products by the end of 2027.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-20T14:19:04Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/microsoft-quantum-safe-transition-end-2027.webp"
   },
   {
    "id": "035b2991b218e0b0",
@@ -2692,6 +2740,34 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/splendor-labs-post-quantum-authentication-banks.png"
   },
   {
+   "id": "0783a70e405b59df",
+   "title": "Which Required Checks Can ACVP Detect? Mutation Analysis of the ML-KEM and ML-DSA Validation Vectors",
+   "url": "https://eprint.iacr.org/2026/3388",
+   "summary": "FIPS 203 and FIPS 204, the U.S. federal standards for ML-KEM and ML-DSA, require an implementation to check the keys, ciphertexts and signatures it receives: for example, that every coefficient of an encapsulation key is below the modulus, or that the hint in a signature is well formed. A module that skips such a check still answers every…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-15T10:45:47Z",
+   "first_seen": "2026-12-20T14:19:04Z"
+  },
+  {
+   "id": "b91647418e402fbe",
+   "title": "Rich Preprocessing for MPC-in-the-Head: Practical Mixed-Domain Proofs with Applications to Post-Quantum Bitcoin Custody",
+   "url": "https://eprint.iacr.org/2026/3387",
+   "summary": "MPC-in-the-head (MPCitH), introduced by Ishai, Kushilevitz, Ostrovsky and Sahai (STOC '07), is a central paradigm for efficient zero-knowledge proofs. Katz, Kolesnikov, and Wang (CCS '18) extended the paradigm to support preprocessing for Boolean circuits, significantly improving its concrete efficiency in the Boolean domain. In this work we…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-15T10:42:06Z",
+   "first_seen": "2026-12-20T14:19:04Z"
+  },
+  {
    "id": "b5a0b428cc5a9130",
    "title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
    "url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
@@ -2737,6 +2813,22 @@
    "date": "2026-12-15T08:28:26Z",
    "first_seen": "2026-12-15T15:45:45Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-15_11-01.png"
+  },
+  {
+   "id": "017f40594e7a00a8",
+   "title": "Measuring the Cost of Quantum-Resistant Key Establishment: ML-KEM-512 Compared with RSA-2048 and X25519",
+   "url": "https://eprint.iacr.org/2026/3384",
+   "summary": "Standardized as FIPS 203, ML-KEM is NIST's replacement for RSA and elliptic-curve key establishment, which a large quantum computer running Shor's algorithm would break. Engineers planning a migration need measured costs, not only asymptotics. We benchmark ML-KEM-512 (derived from CRYSTALS-Kyber) against RSA-2048 with OAEP and X25519, using liboqs…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-15T08:23:31Z",
+   "first_seen": "2026-12-20T14:19:04Z"
   },
   {
    "id": "14f65727397a857b",
@@ -2882,6 +2974,35 @@
    "date": "2026-12-15T07:04:56Z",
    "first_seen": "2026-12-15T15:45:45Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/superq-launches-production-ready-quantum-cybersecurity-suite-1.jpg"
+  },
+  {
+   "id": "945662bf525bb25d",
+   "title": "Broadcast Encryption from Plain Learning with Errors",
+   "url": "https://eprint.iacr.org/2026/3383",
+   "summary": "A long-standing open problem in lattice-based cryptography is constructing broadcast encryption from the plain learning with errors (LWE) assumption. In this work, we give the first such scheme from LWE. To encrypt to a set of users $S$, ciphertexts in our scheme have size $\\sqrt{|S|} \\cdot \\mathsf{poly}(\\lambda)$, where $\\lambda$ is the security…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-15T06:43:35Z",
+   "first_seen": "2026-12-20T14:19:04Z"
+  },
+  {
+   "id": "a70d9adc729371a8",
+   "title": "QRMVL: Bounded-State Hash-Based Signatures for Bitcoin with a Stateless Fallback",
+   "url": "https://eprint.iacr.org/2026/3380",
+   "summary": "Hash-based signatures rest on fewer assumptions than any other post-quantum signature family, which makes them a natural replacement for Bitcoin's Schnorr signatures, but the standardized stateless scheme SLH-DSA produces signatures of 7,856 bytes or more. Stateful LMS signatures with small trees are 3-10× smaller, at the price that a one-time key…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-15T05:16:50Z",
+   "first_seen": "2026-12-20T14:19:04Z"
   },
   {
    "id": "2b1ce2cedb026797",
@@ -3128,6 +3249,21 @@
    ],
    "date": "2026-12-15T05:00:00Z",
    "first_seen": "2026-12-15T15:45:45Z"
+  },
+  {
+   "id": "9610c05b3d379fde",
+   "title": "AESpresso: Shorter VOLEitH-based Signatures from AES",
+   "url": "https://eprint.iacr.org/2026/3378",
+   "summary": "FAEST, a candidate in NIST's additional post-quantum signature process, is a family of VOLE-in-the-head (VOLEitH) schemes whose security reduces to that of AES, yet its signatures remain relatively large among competing candidates. We propose AESpresso, reducing FAEST's signature sizes by 8.9%–13.9% across all six non-Even–Mansour short and fast…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-15T03:26:00Z",
+   "first_seen": "2026-12-20T14:19:04Z"
   },
   {
    "id": "83e8716851a49358",
@@ -6988,6 +7124,21 @@
    "date": "2026-12-08T09:43:14Z",
    "first_seen": "2026-12-08T20:55:25Z",
    "image": "https://cdn.overlord.media/dan_nelson_Av_SF_Pw5_Tp68_unsplash_3324403055.jpg"
+  },
+  {
+   "id": "38a1a560fbbcd59b",
+   "title": "Fivefold increase in post-quantum email support since last year",
+   "url": "https://quantumzeitgeist.com/postfix-post-quantum-email-support-fivefold/",
+   "summary": "Hybrid key exchange, like X25519MLKEM768, for securing SMTP hops saw a fivefold increase in adoption, reaching 8.93% of TLS 1.3 endpoints.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-08T07:56:28Z",
+   "first_seen": "2026-12-20T14:19:04Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/fivefold-increase-in-post-quantum-email-support-since.jpg"
   },
   {
    "id": "3d36251f8bc5e0b3",
@@ -30866,153 +31017,6 @@
    ],
    "date": "2026-05-27T09:15:53Z",
    "first_seen": "2026-12-18T01:21:34Z"
-  },
-  {
-   "id": "15214ae9a3f17860",
-   "title": "New findings shorten the road to cryptographically relevant quantum computers",
-   "url": "https://physicsworld.com/a/new-findings-shorten-the-road-to-cryptographically-relevant-quantum-computers/",
-   "summary": "Two recent papers suggest that quantum computers may crack modern cryptography sooner than expected The post New findings shorten the road to cryptographically relevant quantum computers appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Menace quantique",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-05-26T16:29:08Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://physicsworld.com/wp-content/uploads/2026/05/oratomic-team.jpg"
-  },
-  {
-   "id": "e435fe1a63cf2db9",
-   "title": "SQIsign with Fixed-Precision Integer Arithmetic and Compact Quaternion Algorithms",
-   "url": "https://eprint.iacr.org/2026/1031",
-   "summary": "SQIsign is an isogeny-based post-quantum digital signature scheme whose public keys and signatures are remarkably compact. However, because SQIsign performs quaternion arithmetic over $\\mathbb{Q}$, no explicit, uniform worst-case bound was available for the integer coefficients used to represent quaternion algebra elements, until recently. In this…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-05-22T11:48:23Z",
-   "first_seen": "2026-11-30T09:54:48Z"
-  },
-  {
-   "id": "b3f33d9d8d507e19",
-   "title": "On weak keys of POKE",
-   "url": "https://eprint.iacr.org/2026/1002",
-   "summary": "POKE is an isogeny-based public-key encryption (PKE) scheme proposed by Basso and Maino. Among existing isogeny-based PKE schemes, POKE is known to achieve relatively high performance. However, the security of POKE relies on certain ad hoc assumptions, and its security analysis may not yet be fully comprehensive. In this work, we define a…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-05-20T04:40:58Z",
-   "first_seen": "2026-12-04T08:16:02Z"
-  },
-  {
-   "id": "ca9cf12156d16ec7",
-   "title": "Explicit cost analysis of Toom-4 multiplication for incomplete NTT in lattice-based cryptography",
-   "url": "https://eprint.iacr.org/2026/971",
-   "summary": "Polynomial multiplication is fundamental in lattice-based cryptography. While the Number Theoretic Transform (NTT) enables fast multiplication, it imposes constraints on the modulus of the coefficient field. Hafiz et al. (2025) addressed this limitation by analyzing the incomplete NTT, which combines a truncated NTT with conventional…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-05-16T07:18:46Z",
-   "first_seen": "2026-12-02T10:40:59Z"
-  },
-  {
-   "id": "4f4f02573a05137f",
-   "title": "Formalizing PQC Signature Transition: Case of PoW Blockchain Against On-Spend Attack",
-   "url": "https://eprint.iacr.org/2026/952",
-   "summary": "It is getting widely recognized that quantum computers pose a fundamental threat to blockchain security. The transaction signature transition to Post-quantum cryptography (PQC) is therefore an urgent challenge. However, it remains unclear how much quantum computing power would be sufficient to compromise blockchain security and, consequently, by…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "QKD"
-   ],
-   "date": "2026-05-13T18:21:25Z",
-   "first_seen": "2026-11-05T09:56:05Z"
-  },
-  {
-   "id": "26a36e2580d74402",
-   "title": "IonQ | IonQ and CCRM Announce Strategic Quantum-Biotech Collaboration to Accelerate Development of Advanced Therapeutics",
-   "url": "https://ionq.com/news/ionq-and-ccrm-announce-strategic-quantum-biotech-collaboration-to-accelerate",
-   "summary": "Working to build the world's best quantum computers to solve the world's most complex problems",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-05-13T17:33:39Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/693ad1cc5bb2d028b5616a6b_OG%20Image%20(5).jpg"
-  },
-  {
-   "id": "e9cfad88634718b0",
-   "title": "Constant-Round Secure Distributed Decoding and HQC Threshold Decryption",
-   "url": "https://eprint.iacr.org/2026/946",
-   "summary": "Threshold public-key encryption schemes enable decryption only with the participation of enough partial secret key holders. In this article, we propose the first dedicated protocol for distributed decryption of HQC ciphertexts. This protocol is perfectly correct and does not leak any information about the shared secret key. This leads to the first…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-05-13T12:17:24Z",
-   "first_seen": "2026-11-18T18:46:27Z"
-  },
-  {
-   "id": "5fe7ff33ae9b29e1",
-   "title": "IonQ | IonQ Posts Q1 2026 Earnings with Record Revenue",
-   "url": "https://ionq.com/news/ionq-announces-first-quarter-2026-financial-results",
-   "summary": "The company reported Record GAAP Revenues of $64.7 Million, Representing 755% Year-On-Year Growth, Fueled by Quantum Computing Growth and Expansion of the Quantum Platform and raised full year guidance.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-05-11T16:28:54Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "28d9aa0079ba0420",
-   "title": "Improved Quantum Attacks on Iterated Even-Mansour Ciphers with Classical Queries",
-   "url": "https://eprint.iacr.org/2026/930",
-   "summary": "The Even-Mansour cipher is a construction of a keyed pseudorandom permutation from a random unkeyed permutation. Its generalization to multiple rounds, known as iterated Even-Mansour or key-alternating cipher, is an important abstraction in block cipher design. Yet, while the security of single-round Even-Mansour is tight in the quantum setting…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-05-11T16:11:42Z",
-   "first_seen": "2026-12-04T08:16:02Z"
-  },
-  {
-   "id": "eb901564de063cad",
-   "title": "NIST Releases Quantum-safe Cryptography Standards: What Happens Now? | DigiCert",
-   "url": "https://www.digicert.com/blog/nist-pqc-standards-are-here",
-   "summary": "Cryptography is crucial to digital trust - from online banking and cloud infrastructure to iPhone backups and digitally signed documents. The cryptography behind these interactions enables us to trust them as authentic.",
-   "source": "DigiCert",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "Normes & politiques"
-   ],
-   "date": "2026-05-01T15:25:59Z",
-   "first_seen": "2026-10-26T09:55:10Z"
   }
  ]
 }
