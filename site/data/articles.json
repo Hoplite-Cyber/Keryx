@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:19:04Z",
+ "generated_at": "2026-12-20T18:35:16Z",
  "count": 2000,
  "sources": [
   {
@@ -364,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-20T14:19:04Z",
+   "date": "2026-12-20T18:35:16Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -2994,7 +2994,7 @@
    "id": "a70d9adc729371a8",
    "title": "QRMVL: Bounded-State Hash-Based Signatures for Bitcoin with a Stateless Fallback",
    "url": "https://eprint.iacr.org/2026/3380",
-   "summary": "Hash-based signatures rest on fewer assumptions than any other post-quantum signature family, which makes them a natural replacement for Bitcoin's Schnorr signatures, but the standardized stateless scheme SLH-DSA produces signatures of 7,856 bytes or more. Stateful LMS signatures with small trees are 3-10× smaller, at the price that a one-time key…",
+   "summary": "Hash-based signatures rest on fewer assumptions than any other post-quantum signature family, which makes them a natural replacement for Bitcoin's Schnorr signatures, but the standardized stateless scheme SLH-DSA produces signatures of 7,856 bytes or more. Stateful LMS signatures with small trees are 3–10× smaller, at the price that a one-time key…",
    "source": "IACR ePrint",
    "category": "Recherche",
    "lang": "en",
