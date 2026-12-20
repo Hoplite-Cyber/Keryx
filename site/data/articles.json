@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:11:27Z",
+ "generated_at": "2026-12-20T01:57:58Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 29
+   "kept": 31
   },
   {
    "name": "arXiv quant-ph",
@@ -364,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-19T23:11:27Z",
+   "date": "2026-12-20T01:57:58Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -3442,6 +3442,20 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/erc-4337-bnb-chain-demo-shows-quantum-safe-scaled.jpg"
   },
   {
+   "id": "499b9c199495e29c",
+   "title": "COSMIX: Efficient Controlled OverSight for Blockchain Mixers",
+   "url": "https://eprint.iacr.org/2026/3358",
+   "summary": "Blockchain mixers are foundational infrastructure for private payments, yet their unlinkability also shelters illicit fund flows. To reconcile user privacy with regulatory accountability, AuditPay (CCS'26) recently introduced controlled oversight, allowing an auditor to link mixer transactions only when they involve a hidden, precommitted set of…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-14T10:36:19Z",
+   "first_seen": "2026-12-20T01:57:58Z"
+  },
+  {
    "id": "908b444e3a7c74e6",
    "title": "UAE Cyber Security Council, QuantumGate and CPX speed post-quantum migration",
    "url": "https://quantumzeitgeist.com/quantumgate-post-quantum-migration-uae-cyber/",
@@ -3732,6 +3746,20 @@
    ],
    "date": "2026-12-14T05:00:00Z",
    "first_seen": "2026-12-14T21:42:59Z"
+  },
+  {
+   "id": "9f36382eaebe8e30",
+   "title": "Quantum Public-Key Encryption and Oblivious State Preparation from One-Way Group Actions",
+   "url": "https://eprint.iacr.org/2026/3356",
+   "summary": "We construct IND-CPA-secure quantum public-key encryption (QPKE) with classical public keys and quantum ciphertexts from one-way group actions (OWGAs). Hhan, Morimae, and Yamakawa [EUROCRYPT 2023] constructed such QPKE from pseudorandom group actions, and it remained open whether it could be constructed from one-wayness alone. We resolve this open…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-14T03:26:24Z",
+   "first_seen": "2026-12-20T01:57:58Z"
   },
   {
    "id": "b8260b4f30cac9dc",
@@ -27734,6 +27762,21 @@
    "lang": "en"
   },
   {
+   "id": "79e9f5bef94f1807",
+   "title": "Multi-Reprogramming with Quantum Advice in the Quantum Random Oracle Model",
+   "url": "https://eprint.iacr.org/2026/2140",
+   "summary": "Adaptive reprogramming is a central tool for proving security in the quantum random oracle model (QROM). Recently, it has been extended by Huang et al. (TCC 2026) to the setting when an $L$-bit oracle-dependent advice is present. However, the existing result is restricted to a classical advice, suffers a non-tight cubic-root loss, and addresses…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-09-21T14:38:46Z",
+   "first_seen": "2026-12-20T01:57:58Z"
+  },
+  {
    "id": "34c4d21f586d913a",
    "title": "QNu Labs Maps National Cryptographic Sovereignty Capabilities",
    "url": "https://quantumzeitgeist.com/post-quantum-cryptography-national-sovereignty-capability-mapping/",
@@ -30968,49 +31011,6 @@
    ],
    "date": "2026-04-25T22:52:17Z",
    "first_seen": "2026-12-14T21:42:59Z"
-  },
-  {
-   "id": "86c6c20486c4ec1c",
-   "title": "IonQ | IonQ Unveils Definitive Blueprint for Fault-Tolerant Quantum Computing",
-   "url": "https://ionq.com/news/ionq-publishes-definitive-technical-report-establishing-its-fault-tolerant-quantum-computing-trajectory---setting-a-new-standard-for-technical-specificity-and-transparency",
-   "summary": "Meta Description: IonQ sets a new industry standard with a full-stack technical report detailing the path to 10,000+ qubits and scalable, error-corrected quantum systems.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-04-22T19:05:01Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "e80d082f20f0a2bd",
-   "title": "Etat de l'offre des solutions PQC 2023",
-   "url": "https://cyber.gouv.fr/nous-connaitre/publications/etude-de-marche/etat-de-loffre-des-solutions-pqc-2023/",
-   "summary": "",
-   "source": "ANSSI",
-   "category": "Officiel",
-   "lang": "fr",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-04-21T00:00:00Z",
-   "first_seen": "2026-10-20T12:52:48Z"
-  },
-  {
-   "id": "270bcdbd36ffdd8f",
-   "title": "Etat de la prise en compte de la cryptographie post-quantique",
-   "url": "https://cyber.gouv.fr/nous-connaitre/publications/etude-de-marche/etat-de-la-prise-en-compte-de-la-cryptographie-post-quantique/",
-   "summary": "",
-   "source": "ANSSI",
-   "category": "Officiel",
-   "lang": "fr",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-04-21T00:00:00Z",
-   "first_seen": "2026-10-20T12:52:48Z"
   }
  ]
 }
