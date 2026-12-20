@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:57:58Z",
+ "generated_at": "2026-12-20T07:53:00Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 31
+   "kept": 30
   },
   {
    "name": "arXiv quant-ph",
@@ -364,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-20T01:57:58Z",
+   "date": "2026-12-20T07:53:00Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -3161,6 +3161,20 @@
    "first_seen": "2026-12-14T21:42:59Z"
   },
   {
+   "id": "7cd59a74f3cd03e1",
+   "title": "There Is No Tower to Climb: Approximate Fully Homomorphic Encryption over Root Subset Fields via RS-SIMD Encoding",
+   "url": "https://eprint.iacr.org/2026/3369",
+   "summary": "Anthropic and Kim exploit field towers in quantum attacks on certain instances of Ring Learning with Errors (RLWE). Their results motivate the design of fully homomorphic encryption (FHE) schemes over fields without such towers, but reducing algebraic structure can also reduce computational efficiency. We construct a family of number fields, which…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-14T16:41:50Z",
+   "first_seen": "2026-12-20T07:53:00Z"
+  },
+  {
    "id": "375ee1afb1af6fd2",
    "title": "Artema Labs offers royalty-free quantum signature to Bitcoin network",
    "url": "https://quantumzeitgeist.com/artema-labs-offers-royalty-free-bitcoin/",
@@ -3190,6 +3204,21 @@
    "date": "2026-12-14T16:02:34Z",
    "first_seen": "2026-12-14T21:42:59Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-14_21-01.png"
+  },
+  {
+   "id": "ab8506ed36fe8cf7",
+   "title": "PQ-WOMBAT: Post-Quantum Witness Encryption for Merkle Openings and Laconic OT",
+   "url": "https://eprint.iacr.org/2026/3366",
+   "summary": "Witness encryption for Merkle openings encrypts a message to the statement \"position $i$ of the vector committed in root holds $\\beta$\". Fleischhacker, Hall-Andersen and Simkin (ASIACRYPT 2024) built it for KZG commitments from pairings and used it for laconic oblivious transfer (LOT). We present PQ-WOMBAT (post-quantum Witness encryption Over…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-12-14T15:48:18Z",
+   "first_seen": "2026-12-20T07:53:00Z"
   },
   {
    "id": "6d7fe9b84ec3e28e",
@@ -3317,6 +3346,21 @@
    "date": "2026-12-14T14:12:05Z",
    "first_seen": "2026-12-14T21:42:59Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-x-labs-publishes-proofs-perfect.png"
+  },
+  {
+   "id": "cfaa9e92637ea06e",
+   "title": "ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography",
+   "url": "https://eprint.iacr.org/2026/3365",
+   "summary": "As post-quantum deployment accelerates, lattice-based cryptography increasingly spans KEMs, signatures, and proof systems. Although these workloads share highly parallel polynomial arithmetic, their GPU implementations remain mostly handwritten and scheme-specific, entangling reusable computation with protocol-specific scheduling and control flow.…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-14T13:57:58Z",
+   "first_seen": "2026-12-20T07:53:00Z"
   },
   {
    "id": "3fb59359c36d72d1",
@@ -30969,48 +31013,6 @@
    ],
    "date": "2026-05-01T15:25:59Z",
    "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "07704a5845171cf6",
-   "title": "Lattice Group Signatures, Revisited",
-   "url": "https://eprint.iacr.org/2026/847",
-   "summary": "Group signatures are one of the central privacy-preserving authentication mechanisms, offering an interesting trade-off between accountability and anonymity. Their versatility has led to many applications and even standardization at ISO/IEC. Unfortunately, they lack so far efficient quantum-safe constructions, despite several works implementing…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-04-30T12:12:33Z",
-   "first_seen": "2026-12-06T19:09:38Z"
-  },
-  {
-   "id": "813590a486ebf7cb",
-   "title": "The weirdness of quantum contextuality is not a bug – it’s a feature",
-   "url": "https://physicsworld.com/a/the-weirdness-of-quantum-contextuality-is-not-a-bug-its-a-feature/",
-   "summary": "Counterintuitive quantum property turns out to be the hidden backbone of fault-tolerant quantum computers The post The weirdness of quantum contextuality is not a bug – it’s a feature appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-04-30T12:00:12Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "af4d3f93fa66b2ce",
-   "title": "SOLMAE: Lightweight Post-Quantum Signature based on NTRU lattices with Hybrid Sampling",
-   "url": "https://eprint.iacr.org/2026/817",
-   "summary": "The paper introduces SOLMAE, a lightweight post-quantum signature scheme that follows the traditional hash-and-sign paradigm of Gentry–Peikert–Vaikuntanathan and is instantiated over NTRU lattices using hybrid Gaussian samplers. As a natural successor to earlier designs including Falcon, Mitaka and Antrag, SOLMAE combines the strengths of these…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-04-25T22:52:17Z",
-   "first_seen": "2026-12-14T21:42:59Z"
   }
  ]
 }
