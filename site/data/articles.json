@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:35:16Z",
+ "generated_at": "2026-12-20T21:53:30Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 27
+   "kept": 28
   },
   {
    "name": "arXiv quant-ph",
@@ -364,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-20T18:35:16Z",
+   "date": "2026-12-20T21:53:30Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -2343,6 +2343,21 @@
    "first_seen": "2026-12-16T07:29:38Z"
   },
   {
+   "id": "19040f2b28838e47",
+   "title": "COMFiZ: CORDIC-based Masked Fixed-point SamplerZ",
+   "url": "https://eprint.iacr.org/2026/3403",
+   "summary": "Falcon is a compact and efficient lattice-based digital signature scheme selected by NIST for post-quantum standardization under the name FN-DSA. Its signature generation relies on discrete Gaussian sampling, with the integer sampler $\\textsf{SamplerZ}$ operating on secret-dependent inputs and invoked for each coefficient. Protecting this sampler…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-16T00:39:25Z",
+   "first_seen": "2026-12-20T21:53:30Z"
+  },
+  {
    "id": "9b2415d21914898f",
    "title": "Congruity360 launches qSIGHT to map network crypto for quantum threats",
    "url": "https://quantumzeitgeist.com/congruity360-qsight-map-network-crypto-quantum/",
@@ -2469,6 +2484,20 @@
    "date": "2026-12-15T21:48:13Z",
    "first_seen": "2026-12-16T07:29:38Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/working-blockchain-prototype-tested-post-quantum.png"
+  },
+  {
+   "id": "cc09186682b80cd8",
+   "title": "Beyond the Randomized-Basis: Split-Sieve Attacks on ML-DSA",
+   "url": "https://eprint.iacr.org/2026/3399",
+   "summary": "Concrete security analyses of FIPS 204 ML-DSA evaluate $\\ell_2$-BKZ sieving on the underlying $\\mathrm{MSIS}_\\infty$ benchmarks by testing sieve outputs individually ($L = 1$). Because individual testing stalls behind the leading $q$-plateau on ML-DSA-65 and ML-DSA-87, the reference Dilithium analysis models basis re-randomization to remove that…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-15T20:15:43Z",
+   "first_seen": "2026-12-20T21:53:30Z"
   },
   {
    "id": "f6ae11109e349388",
@@ -30986,37 +31015,6 @@
    ],
    "date": "2026-05-29T13:08:16Z",
    "first_seen": "2026-10-28T08:43:35Z"
-  },
-  {
-   "id": "d7ff899cc35aed8f",
-   "title": "How To Track Qubits Through Space and Time (Or: Sailing in a Quantum Boat)",
-   "url": "https://eprint.iacr.org/2026/1090",
-   "summary": "While quantum position verification aims to certify a prover's location using quantum information, existing security definitions only guarantee that part of the successful adversarial party is in the claimed location. This leaves open the possibility that a distributed team of adversaries can jointly simulate a prover in a way that defeats the…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "Menace quantique",
-    "PQC"
-   ],
-   "date": "2026-05-29T03:05:14Z",
-   "first_seen": "2026-10-19T16:03:33Z",
-   "lang": "en"
-  },
-  {
-   "id": "6985bae8223f7fb0",
-   "title": "GATOR: Group Action AdapTOR Signatures via MPC-in-the-Head",
-   "url": "https://eprint.iacr.org/2026/1067",
-   "summary": "Adaptor signatures are a foundational fairness primitive for blockchain applications. They enhance blockchain functionality by enabling applications such as atomic swaps, payment channels, and other fair-exchange protocols. At a high level, they allow a buyer to produce a pre-signature tied to a public statement, which a seller holding a…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "QKD"
-   ],
-   "date": "2026-05-27T09:15:53Z",
-   "first_seen": "2026-12-18T01:21:34Z"
   }
  ]
 }
