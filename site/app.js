@@ -229,7 +229,7 @@
     const sources = new Set(), picks = []; // les plus utiles d'abord, une seule fois par source
     for (const a of fresh.slice().sort((x, y) => score(y) - score(x))) { if (sources.has(a.source)) continue; sources.add(a.source); picks.push(a); if (picks.length === 3) break; }
     box.hidden = false;
-    box.innerHTML = `<div class="mh"><p class="mk">Depuis votre dernière visite</p><span class="mn">${plural(fresh.length, "nouveauté", "nouveautés")}</span><button type="button" class="mx" aria-label="Masquer le mini-briefing">×</button></div><ul>${picks.map((a) => `<li>${link(a, `<span class="t">${esc(a.title)}</span>`)}<small>${esc(a.source)} · ${ago(a.first_seen || a.date)}</small></li>`).join("")}</ul><div class="ma"><button type="button" class="m-all">Tout voir (${fresh.length})</button><button type="button" class="m-brief">Briefing du jour</button></div>`;
+    box.innerHTML = `<button type="button" class="mx" aria-label="Masquer les nouveautés">×</button><h2>Nouveautés · ${fresh.length}</h2><div class="mi-list">${picks.map((a) => `<a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer"><span class="t">${esc(a.title)}</span><small>${esc(a.source)} · ${ago(a.first_seen || a.date)}</small></a>`).join("")}</div><div class="mi-act"><button type="button" class="m-all">Tout voir (${fresh.length})</button><button type="button" class="m-brief">Briefing du jour</button></div>`;
   }
 
   /* ---------- À la une ---------- */
