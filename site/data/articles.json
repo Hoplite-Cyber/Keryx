@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:53:30Z",
+ "generated_at": "2026-12-21T01:03:20Z",
  "count": 2000,
  "sources": [
   {
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 86
+   "kept": 85
   },
   {
    "name": "The Quantum Insider",
@@ -364,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-20T21:53:30Z",
+   "date": "2026-12-21T01:03:20Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -3293,6 +3293,21 @@
    ],
    "date": "2026-12-15T03:26:00Z",
    "first_seen": "2026-12-20T14:19:04Z"
+  },
+  {
+   "id": "368eb418cbf10389",
+   "title": "A quantum computer may steal 5,700 bitcoins each year unnoticed",
+   "url": "https://quantumzeitgeist.com/iranian-conference-quantum-computer-steal-bitcoins/",
+   "summary": "About 1.7 million bitcoins, mined in the network's first four years and never moved, are held under public keys that a large quantum computer could compute; a careful thief could potentially steal around 5,700 bitcoins each year without being noticed. The study measures quantities on the complete record of the first 210,000 block rewards up to…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-21T01:03:20Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/a-quantum-computer-may-steal-5700-bitcoins-each.jpg"
   },
   {
    "id": "83e8716851a49358",
@@ -31000,21 +31015,6 @@
    ],
    "date": "2026-05-30T05:08:07Z",
    "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "d95d0f0e31293415",
-   "title": "A gentle introduction to lattice-based cryptography",
-   "url": "https://eprint.iacr.org/2026/1098",
-   "summary": "We present four quantum-safe schemes: the Kyber (ML-KEM) and FrodoKEM key encapsulation mechanisms, and the Dilithium (ML-DSA) and Falcon (FN-DSA) signature schemes. We also develop the mathematical background on lattices needed to understand why Kyber, FrodoKEM, Dilithium and Falcon are regarded as lattice-based cryptosystems, and we provide…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-05-29T13:08:16Z",
-   "first_seen": "2026-10-28T08:43:35Z"
   }
  ]
 }
