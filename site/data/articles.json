@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:04:12Z",
+ "generated_at": "2026-12-21T15:17:58Z",
  "count": 2000,
  "sources": [
   {
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 86
+   "kept": 88
   },
   {
    "name": "The Quantum Insider",
@@ -364,9 +364,39 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-21T15:04:12Z",
+   "date": "2026-12-21T15:17:58Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "667f9668bf7d607f",
+   "title": "Pasqal and and FPT Corporation to Deploy Vietnam’s First 100+ Qubit Quantum Computer",
+   "url": "https://quantumzeitgeist.com/fpt-qubit-quantum-computer-pasqal-vietnam/",
+   "summary": "Pasqal and FPT Corporation announced a seven-year agreement for the deployment and acquisition of a 140-qubit quantum processing unit at FPT AI Factory in Vietnam. Expected to be operational in 2027, the system will mark Vietnam’s first 100+ qubit quantum computer and its first based on neutral-atom technology.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-21T15:14:46Z",
+   "first_seen": "2026-12-21T15:17:58Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/pasqal-and-and-fpt-corporation-to-deploy-vietnams.jpg"
+  },
+  {
+   "id": "c5b6579e9910babe",
+   "title": "Andhra Pradesh to Unveil India’s First Quantum Chip",
+   "url": "https://quantumzeitgeist.com/rajiv-gandhi-quantum-chip-andhra-pradesh/",
+   "summary": "Andhra Pradesh will unveil India's first indigenously designed quantum chip at an event in Vijayawada, alongside projects to strengthen the country's quantum technology ecosystem. Chief Minister N Chandrababu Naidu will receive the packaged quantum processor on Monday, organized by Amaravati Quantum Valley.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-21T15:06:01Z",
+   "first_seen": "2026-12-21T15:17:58Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/andhra-pradesh-indias-first-quantum-chip.jpg"
   },
   {
    "id": "6fb13575339001bd",
@@ -30971,39 +31001,6 @@
    ],
    "date": "2026-06-26T13:40:03Z",
    "first_seen": "2026-10-19T14:46:21Z"
-  },
-  {
-   "id": "fcef528d4eb731b6",
-   "title": "Pasqal at VivaTech 2026: Quantum Computing Meets Real-World Impact",
-   "url": "https://www.pasqal.com/blog/pasqal-at-vivatech-2026-quantum-computing-meets-real-world-impact/",
-   "summary": "Photo credit: ©VivaTech 2026 Author: Laura Vinel Over four days, Europe’s largest technology conference brought together 180,000 visitors from 171 countries. Throughout exhibits and panels, the maturation of quantum computing became evident, transitioning from a research curiosity to operational infrastructure. Pasqal’s participation spanned…",
-   "source": "Pasqal",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-06-26T11:49:54Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://www.pasqal.com/wp-content/uploads/2026/06/image.png?w=744&h=558&quality=80&strip=all"
-  },
-  {
-   "id": "62c9d94a9cbe921c",
-   "title": "Trump-Vance Administration Prioritizes Federal Encryption Against Quantum Threats",
-   "url": "https://quantumzeitgeist.com/trump-vance-administration-prioritizes-federal/",
-   "summary": "The Trump-Vance Administration is accelerating Federal migration to post-quantum cryptography, fulfilling the Quantum Computing Cybersecurity.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "QKD",
-    "Normes & politiques"
-   ],
-   "date": "2026-06-26T08:01:05Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/trump-vance-administration-prioritizes-federal-encryption.jpg",
-   "lang": "en"
   }
  ]
 }
