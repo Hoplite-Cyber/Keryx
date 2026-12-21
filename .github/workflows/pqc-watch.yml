@@ -4,11 +4,17 @@ on:
   schedule:
     - cron: "7,22,37,52 * * * *" # toutes les 15 minutes (décalé de la pointe :00/:30)
   workflow_dispatch:
+    inputs:
+      digest:
+        description: "Envoyer aussi le briefing du matin maintenant (test des notifications)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
       - "scripts/**"
       - "sources.json"
+      - "notify.json"
       - "site/**"
       - "tests/**"
       - ".github/workflows/pqc-watch.yml"
@@ -60,6 +66,15 @@ jobs:
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      # Notifications ntfy : après la sauvegarde, pour ne jamais notifier un article qui n'aurait pas été enregistré.
+      # Le canal est un secret du dépôt (NTFY_TOPIC) ; sans lui, l'étape ne fait rien.
+      - name: Notifications
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NOTIFY_DIGEST_NOW: ${{ inputs.digest && '1' || '' }}
+        run: |
+          if [ -n "$NOTIFY_DIGEST_NOW" ]; then python scripts/notify.py --digest-now; else python scripts/notify.py; fi
 
       # Déploiement seulement si les données ont changé, ou si le code a été modifié / lancé à la main.
       - name: Déploiement nécessaire ?

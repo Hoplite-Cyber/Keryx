@@ -99,6 +99,24 @@ Deux types de sources :
 
 Le scraping est fragile par nature : si un site change sa structure, la source passe en erreur dans le journal du workflow sans bloquer les autres. Les pages rendues en JavaScript (ex. ANSSI) ne sont pas lisibles par ce scraper simple.
 
+## Notifications (ntfy)
+
+Le workflow peut envoyer des notifications sur un téléphone avec [ntfy](https://ntfy.sh), un service gratuit :
+
+- **des alertes** quand un article important sort : source officielle (NIST, ANSSI, NCSC, ETSI…) sur un des sujets, ou un titre qui cite une norme (FIPS 203 à 209, CNSA 2.0, Q-Day, CRQC). Environ une à deux par semaine, trois au maximum par passage (au-delà, un seul message groupé). Les prépublications (arXiv, IACR) n'en déclenchent jamais ;
+- **le briefing du matin**, les jours ouvrés vers 8 h (heure de Paris) : cinq articles des dernières 24 h, un par source.
+
+Ce qui est envoyé : le titre, la source et le lien d'articles déjà publics. Les règles sont dans `notify.json`.
+
+**Mise en place (une fois)**
+
+1. Créer un nom de canal secret : `python -c "import secrets; print('pqc-' + secrets.token_urlsafe(18))"`. Ce nom sert de mot de passe : quiconque le connaît peut lire et écrire dans le canal. Ne le mettre ni dans le code ni dans une discussion publique.
+2. Sur GitHub : *Settings → Secrets and variables → Actions → New repository secret*, nom `NTFY_TOPIC`, valeur le nom du canal.
+3. Sur le téléphone : installer l'appli ntfy (Android, iPhone), puis *S'abonner à un canal* avec le même nom (serveur par défaut `ntfy.sh`).
+4. Pour essayer : *Actions → PQC Watch → Run workflow* en cochant « Envoyer aussi le briefing du matin maintenant ».
+
+Sans le secret `NTFY_TOPIC`, l'étape ne fait rien. Pour changer de canal ou le révoquer : changer le secret et se réabonner. En local : `python scripts/notify.py --dry-run --digest-now` affiche les messages sans rien envoyer.
+
 ## Limites connues
 
 - L'ANSSI n'est pas incluse : sa liste d'actualités est rendue en JavaScript et n'est pas accessible au scraper actuel.

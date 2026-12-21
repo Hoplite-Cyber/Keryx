@@ -14,3 +14,6 @@ ILLUSTRATIONS/
 site/motif-cuivre.png
 site/motif-cell.png
 site/motif-cell.json
+
+# Identifiants des articles neufs du passage en cours (fichier de travail des notifications)
+.notify/

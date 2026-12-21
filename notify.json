@@ -1,0 +1,37 @@
+{
+  "server": "https://ntfy.sh",
+  "site_url": "https://hoplite-cyber.github.io/Keryx/",
+  "alerts": {
+    "categories": [
+      "Officiel"
+    ],
+    "sources": [],
+    "themes": [
+      "PQC",
+      "QKD",
+      "Menace quantique",
+      "Normes & politiques"
+    ],
+    "title_patterns": [
+      "\\bFIPS[ -]?20[3-9]\\b",
+      "\\bCNSA ?2\\.0\\b",
+      "\\bQ-Day\\b",
+      "\\bCRQC\\b"
+    ],
+    "max_age_hours": 48,
+    "max_per_run": 3,
+    "exclude_categories": [
+      "Recherche"
+    ]
+  },
+  "digest": {
+    "hour": 8,
+    "weekdays_only": true,
+    "timezone": "Europe/Paris",
+    "count": 5,
+    "window_hours": 24,
+    "exclude_categories": [
+      "Recherche"
+    ]
+  }
+}

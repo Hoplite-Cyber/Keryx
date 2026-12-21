@@ -498,6 +498,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sources", type=Path, default=DEFAULT_SOURCES)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
+    parser.add_argument("--fresh", type=Path, default=ROOT / ".notify" / "fresh.json", help="identifiants des articles vus pour la première fois (lus par notify.py)")
     args = parser.parse_args(argv)
 
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
@@ -511,6 +512,12 @@ def main(argv: list[str] | None = None) -> int:
     if not any(r["ok"] for r in report):
         print("Aucune source joignable : fichier de données non modifié.", file=sys.stderr)
         return 1
+
+    # Articles jamais vus : base des notifications. Rien à signaler au tout premier passage (historique vide).
+    known = {a["id"] for a in existing}
+    fresh = [a["id"] for a in new_articles if a["id"] not in known] if existing else []
+    args.fresh.parent.mkdir(parents=True, exist_ok=True)
+    args.fresh.write_text(json.dumps(fresh), encoding="utf-8")
 
     articles = merge(existing, new_articles, now)
     payload = {
