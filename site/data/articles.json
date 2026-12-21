@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:17:58Z",
+ "generated_at": "2026-12-21T16:48:15Z",
  "count": 2000,
  "sources": [
   {
@@ -194,9 +194,8 @@
   {
    "name": "ZATAZ",
    "category": "Actualité cyber",
-   "ok": true,
-   "fetched": 10,
-   "kept": 0
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Next",
@@ -364,9 +363,54 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-21T15:17:58Z",
+   "date": "2026-12-21T16:48:15Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "6ea60b6318359fee",
+   "title": "Fibre QKD reach grows by a third or more with joint optimisation, modelling shows",
+   "url": "https://quantumzeitgeist.com/fibre-qkd-reach-extension-noise-modelling-analysis/",
+   "summary": "Balancing signal acceptance against background noise has long challenged optical fiber quantum key distribution (QKD) alongside conventional data traffic. Jointly optimising photon properties extends maximum QKD transmission distance by an average of 57.7% at 1310nm compared to fixed settings, a result achieved through numerical modelling…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-21T15:56:42Z",
+   "first_seen": "2026-12-21T16:48:15Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/fibre-qkd-extends-reach-by-up-to-34-noise-modelling-shows-scaled.jpeg"
+  },
+  {
+   "id": "1106407464e1ae1b",
+   "title": "CERTIQS-KEY could simplify finite-size quantum key distribution tests",
+   "url": "https://quantumzeitgeist.com/quantum-key-distribution-certiqs-key-finite-size-tests/",
+   "summary": "Can a secure key length be reliably calculated for real-world quantum key distribution, with every assumption on record? This work presents CERTIQS-KEY, an open-source engine drafted by AI agents designed to compute these finite-size key rates for protocols like BB84 while explicitly tracking all underlying assumptions. The prototype addresses…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-21T15:46:16Z",
+   "first_seen": "2026-12-21T16:48:15Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/certiqs-key-could-simplify-finite-size-quantum-key-distribution-tests-scaled.jpeg"
+  },
+  {
+   "id": "7532cabf41b0f087",
+   "title": "Quantum network randomness gains certification via new optimisation method",
+   "url": "https://quantumzeitgeist.com/quantum-network-randomness-certification-optimisation-method/",
+   "summary": "An eavesdropper achieving perfect knowledge of measurement outcomes, a guessing probability of one, would definitively prove that observed correlations are not genuinely quantum. This work introduces a new method demonstrating how well such attacks can succeed within quantum networks, finding achievable lower bounds on optimal guessing…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-21T15:21:29Z",
+   "first_seen": "2026-12-21T16:48:15Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-network-randomness-gains-certification-via-new-optimisation-method.png"
   },
   {
    "id": "667f9668bf7d607f",
@@ -4390,6 +4434,40 @@
    "date": "2026-12-14T03:12:40Z",
    "first_seen": "2026-12-14T21:42:59Z",
    "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/02/quantique-1.jpg"
+  },
+  {
+   "id": "27c4e9c5b1145d6c",
+   "title": "AgileSec dashboard maps quantum crypto exposure for firms",
+   "url": "https://quantumzeitgeist.com/keyfactor-quantum-crypto-exposure-agilesec-dashboard/",
+   "summary": "Keyfactor added a post-quantum cryptography (PQC) readiness dashboard and support for importing cryptographic bills of materials (CBOMs) to AgileSec, providing one inventory for assessing quantum exposure and migration progress. The December 14, 2026 update measures cryptographic readiness, identifies concentrations of quantum exposure, and tracks…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-21T16:48:15Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/agilesec-dashboard-maps-quantum-crypto-exposure.png"
+  },
+  {
+   "id": "a8a05c0913a41e0b",
+   "title": "Keyfactor launches dashboard to map post-quantum cryptography exposure",
+   "url": "https://quantumzeitgeist.com/keyfactor-dashboard-map-post-quantum-exposure/",
+   "summary": "Security leaders gain visibility on post-quantum exposure with Keyfactor, responding to U.S., U.K., Germany, and Australia cybersecurity agency urgings to accelerate post-quantum cryptography adoption. Gartner’s December 2026 report states cryptographic inventory is a cornerstone of every postquantum program, and Keyfactor is responding with a…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-21T16:48:15Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/keyfactor-dashboard-map-post-quantum-cryptography.png"
   },
   {
    "id": "538b5763c1aa3d1f",
@@ -30925,82 +31003,6 @@
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/qbird-system-distribute-qkd-pqc-keys.jpg",
    "lang": "en"
-  },
-  {
-   "id": "7754bcc1e362a11e",
-   "title": "WiMi Trains Neural Nets to Predict QKD’s Optimal Parameters",
-   "url": "https://quantumzeitgeist.com/wimi-trains-neural-nets-qkds/",
-   "summary": "WiMi Hologram Cloud is exploring how neural networks can optimize dual-field quantum key distribution, or TF-QKD, systems.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-06-30T07:05:25Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/wimi-trains-neural-nets-qkds-optimal.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "f67aa98b88f6f3f1",
-   "title": "Stronger Quantum Encryption Built from Basic Device Tests",
-   "url": "https://quantumzeitgeist.com/quantum-verification-anti-commuting-operators/",
-   "summary": "Reducing an adversary’s advantage in guessing challenger bits from δ to δ2 + negl(λ) after two repetitions represents a quantifiable leap in cryptographic security. This work demonstrates that verifying quantum devices through tests of non-commutation can underpin classical key agreement and oblivious transfer. Establishing this link offers a new…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "QKD"
-   ],
-   "date": "2026-06-29T20:32:00Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/stronger-quantum-encryption-built-from-basic-device-tests.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "081c34226c22824b",
-   "title": "NIST Launches Center to Drive the Manufacture of Quantum Technologies",
-   "url": "https://www.nist.gov/news-events/news/2026/06/nist-launches-center-drive-manufacture-quantum-technologies",
-   "summary": "NIST has announced an agreement with SRI International to establish the Quantum Manufacturing Engineering Center (QMEC).",
-   "source": "NIST",
-   "category": "Officiel",
-   "themes": [
-    "Normes & politiques"
-   ],
-   "date": "2026-06-29T12:00:00Z",
-   "first_seen": "2026-10-19T14:47:11Z",
-   "image": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/06/29/Quantum%20cryo_0.png?itok=MHltBSAa",
-   "lang": "en"
-  },
-  {
-   "id": "96e2b3f66ab72a80",
-   "title": "Researchers Develop Signature-Free BFT Consensus for Low-Latency Systems",
-   "url": "https://quantumzeitgeist.com/byzantine-fault-tolerance-signature-free-consensus-protocol/",
-   "summary": "Simple-IT achieves a theoretical latency of four message delays, a performance previously only possible with systems vulnerable to quantum attack. This new protocol bypasses complex cryptography, instead relying on authenticated channels to secure consensus without digital signatures. Experimental results demonstrate Simple-IT matches the speed of…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-06-27T14:47:00Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/yu-and-colleagues-develop-signature-free-bft-consensus-for-low-latency-systems.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "9f44c896c85ecec7",
-   "title": "LaMS: A p-adic Layered Modulus Switching for Provable Dual Attacks on LWE",
-   "url": "https://eprint.iacr.org/2026/1326",
-   "summary": "The Learning with Errors (LWE) problem is a central foundation for post-quantum schemes such as Kyber and Dilithium. Dual attacks are among the main tools for assessing the concrete hardness of LWE instances. At EUROCRYPT 2024, Pouly and Shen introduced the first provable dual attack against LWE. Subsequently, at ASIACRYPT 2025, Qu and Xu…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-06-26T13:40:03Z",
-   "first_seen": "2026-10-19T14:46:21Z"
   }
  ]
 }
