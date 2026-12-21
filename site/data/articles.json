@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:49:59Z",
+ "generated_at": "2026-12-21T15:04:12Z",
  "count": 2000,
  "sources": [
   {
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 85
+   "kept": 86
   },
   {
    "name": "The Quantum Insider",
@@ -364,9 +364,39 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-21T14:49:59Z",
+   "date": "2026-12-21T15:04:12Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "6fb13575339001bd",
+   "title": "UK ProQure programme to validate Zurich Instruments’ quantum control",
+   "url": "https://quantumzeitgeist.com/zurich-instruments-proqure-programme-validate-quantum/",
+   "summary": "Zurich Instruments will supply its ZQCS Quantum Control System in the UK ProQure programme, as part of IQM’s FabriQ Consortium. The system will power an IQM Quantum Computers 150-qubit quantum computing system, a testbed set to be delivered in Phase 1 of the UK government’s ProQure programme.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-21T14:58:19Z",
+   "first_seen": "2026-12-21T15:04:12Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/uk-proqure-programme-to-validate-zurich-instruments-quantum.jpg"
+  },
+  {
+   "id": "08942fabc2b5fcd4",
+   "title": "Physics-informed network generates randomness for multi-image cryptography",
+   "url": "https://quantumzeitgeist.com/physics-informed-neural-network-image-cryptography/",
+   "summary": "A physics-informed neural network trained on chaotic Henon Heiles dynamics generates pseudorandom sequences with an entropy of 7.9994 bits, offering a potential alternative to conventional methods for securing multimedia data. Unlike earlier work relying solely on data, this approach incorporates physical knowledge into the learning process…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-21T14:51:20Z",
+   "first_seen": "2026-12-21T15:04:12Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/physics-informed-network-generates-randomness-for-multi-image-cryptography.webp"
   },
   {
    "id": "4c1eb3e4cba43e5d",
@@ -30973,36 +31003,6 @@
    "date": "2026-06-26T08:01:05Z",
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/trump-vance-administration-prioritizes-federal-encryption.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "cd54d74f1f5bc9f7",
-   "title": "ProtogaLattice: Lattice-based Algebraic Folding",
-   "url": "https://eprint.iacr.org/2026/1317",
-   "summary": "Folding schemes are gaining traction recently as they are suited to prove streaming computations with low memory footprint. In particular, there has been a growing interest in post-quantum folding schemes for more expressive relations, and with improved proof sizes. While the landscape is vast, every lattice-based construction, such as…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-06-25T14:59:16Z",
-   "first_seen": "2026-12-11T17:11:06Z"
-  },
-  {
-   "id": "3ad30a16638c2d0e",
-   "title": "NIST Defines Crypto-Agility as Key to PQC Resilience Says Microsoft",
-   "url": "https://quantumzeitgeist.com/microsoft-nist-defines-crypto-agility-key/",
-   "summary": "Crypto-agility is now essential as NIST explains it’s the ability to change algorithms without disrupting systems, foundational for PQC resilience.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-06-25T08:49:24Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/nist-defines-crypto-agility-key-pqc.jpg",
    "lang": "en"
   }
  ]
