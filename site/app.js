@@ -398,14 +398,25 @@
   }
 
   function bindTheme() {
-    const btn = $("theme"), sync = () => btn.setAttribute("aria-pressed", String(isDark()));
+    const btn = $("theme"), sync = () => btn.setAttribute("aria-checked", String(isDark()));
     sync();
-    btn.addEventListener("click", () => {
-      const dark = !isDark();
+    const apply = (dark) => {
       if (dark) document.documentElement.dataset.theme = "dark"; else delete document.documentElement.dataset.theme;
       try { localStorage.setItem("pqc-theme", dark ? "dark" : "light"); } catch (e) { /* stockage indisponible : le choix vaut pour cette visite */ }
       sync();
       if ($("pouls").firstChild) renderPouls();
+    };
+    btn.addEventListener("click", () => {
+      const dark = !isDark();
+      if (!document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches) { apply(dark); return; }
+      // le nouveau thème se déploie en cercle depuis l'endroit où le disque va se poser
+      const kr = btn.querySelector(".kn").getBoundingClientRect(), x = kr.left + kr.width / 2 + (dark ? 30 : -30), y = kr.top + kr.height / 2;
+      const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+      const vt = document.startViewTransition(() => apply(dark));
+      vt.ready.then(() => document.documentElement.animate(
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
+        { duration: 600, easing: "cubic-bezier(.4, 0, .2, 1)", pseudoElement: "::view-transition-new(root)" }
+      )).catch(() => { /* animation indisponible : le thème a changé quand même */ });
     });
   }
 
