@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:55:45Z",
+ "generated_at": "2026-12-21T14:07:40Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 28
+   "kept": 27
   },
   {
    "name": "arXiv quant-ph",
@@ -119,7 +119,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 5
+   "kept": 7
   },
   {
    "name": "ETSI – actualités",
@@ -364,9 +364,56 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-21T12:55:45Z",
+   "date": "2026-12-21T14:07:40Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "4c1eb3e4cba43e5d",
+   "title": "Ericsson and Telefónica Germany secure 5G roaming with quantum-safe keys",
+   "url": "https://quantumzeitgeist.com/telefonica-germany-ericsson-roaming-quantum-safe/",
+   "summary": "Ericsson and Telefónica Germany achieved interoperable quantum-safe 5G roaming, demonstrating post-quantum cryptography (PQC) for secure communications. The proof of concept, completed on November 17, counters the Harvest Now, Decrypt Later threat by achieving quantum-safe key exchange while remaining compatible with current cryptography.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-21T13:03:27Z",
+   "first_seen": "2026-12-21T14:07:40Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ericsson-telefonica-germany-5g-roaming-quantum.webp"
+  },
+  {
+   "id": "f8a5dd9e04b92356",
+   "title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
+   "url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
+   "summary": "Insider Brief Pasqal and FPT Corporation signed a seven-year agreement to deploy a 140-qubit neutral-atom quantum computer in Vietnam and offer quantum computing services across Asia. Expected to become operational in 2027, the Orion Gamma system will be Vietnam’s first quantum computer with more than 100 qubits and Pasqal’s first commercial…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-21T12:55:21Z",
+   "first_seen": "2026-12-21T14:07:40Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Vietnam-1.png"
+  },
+  {
+   "id": "70f4e933895eab59",
+   "title": "D-Wave Announces Seven Investor and Industry Events for Q1 2027",
+   "url": "https://thequantuminsider.com/2026/12/21/d-wave-seven-investor-industry-events-q1-2027/",
+   "summary": "Insider Brief D-Wave Quantum announced plans to participate in seven investor and industry conferences during the first quarter of 2027. The schedule includes investor events hosted by Rosenblatt, Needham, Susquehanna, Cantor, StoneX and Morgan Stanley. D-Wave will also host its Qubits 2027 quantum computing user conference in Boca Raton, Florida…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-21T12:46:31Z",
+   "first_seen": "2026-12-21T14:07:40Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-16_18-13-2.png"
   },
   {
    "id": "e8f9bf2ae1bbb7c2",
@@ -30957,53 +31004,6 @@
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/nist-defines-crypto-agility-key-pqc.jpg",
    "lang": "en"
-  },
-  {
-   "id": "132598e889fd124b",
-   "title": "Forward Edge-AI Completes Post-Quantum Encryption Proof of Concept",
-   "url": "https://quantumzeitgeist.com/post-quantum-encryption-forward-edge-ai/",
-   "summary": "Forward Edge-AI completed a proof of concept for post-quantum cryptography (PQC) with its Isidore Quantum platform in Palau, Micronesia, validating.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "QKD"
-   ],
-   "date": "2026-06-25T08:41:19Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/forward-edge-ai-completes-post-quantum.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "413679ee959900db",
-   "title": "IonQ | IonQ Launches Clavis XG Multiplex for Metro Fiber Networks",
-   "url": "https://ionq.com/news/ionq-introduces-clavis-xg-multiplex-making-quantum-security-deployable-at-scale-in-metro-networks",
-   "summary": "IonQ announces Clavis XG Multiplex, allowing quantum and classical traffic to coexist on existing fiber networks for cost-effective, practical QKD security.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-06-24T15:38:24Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "27c6a2a511567bdd",
-   "title": "liboqs version 0.16.0-rc1",
-   "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.16.0-rc1",
-   "summary": "The Open Quantum Safe (OQS) project has the goal of developing and prototyping quantum-resistant cryptography. More information on OQS can be found on our website: https://openquantumsafe.org/ and on Github at https://github.com/open-quantum-safe/ . liboqs is an open source C library for quantum-resistant cryptographic algorithms. Details about…",
-   "source": "Open Quantum Safe (liboqs)",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "Normes & politiques"
-   ],
-   "date": "2026-06-24T15:10:52Z",
-   "first_seen": "2026-10-26T09:55:10Z"
   }
  ]
 }
