@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:05:57Z",
+ "generated_at": "2026-12-21T12:55:45Z",
  "count": 2000,
  "sources": [
   {
@@ -119,7 +119,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "ETSI – actualités",
@@ -154,7 +154,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "BleepingComputer",
@@ -182,7 +182,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "InCyber",
@@ -251,7 +251,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 30,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "IBM Research",
@@ -293,7 +293,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Futura Sciences",
@@ -364,9 +364,121 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-21T07:05:57Z",
+   "date": "2026-12-21T12:55:45Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "e8f9bf2ae1bbb7c2",
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains…",
+   "source": "The Hacker News",
+   "category": "Actualité cyber",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "Menace quantique"
+   ],
+   "date": "2026-12-21T11:30:00Z",
+   "first_seen": "2026-12-21T12:55:45Z",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg"
+  },
+  {
+   "id": "0128b50fa79b272c",
+   "title": "India to Unveil Its First Domestically Designed Quantum Chip in Amaravati",
+   "url": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/",
+   "summary": "Insider Brief Andhra Pradesh is set to unveil India’s first domestically designed quantum chip at the Quantum Leap Day event in Vijayawada on December 21. The event will feature announcements covering quantum chip manufacturing, exports, control systems, software, cybersecurity and secure quantum communications. Amaravati Quantum Valley will also…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-21T10:56:32Z",
+   "first_seen": "2026-12-21T12:55:45Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-21_15-55.png"
+  },
+  {
+   "id": "35730c2f13951cbd",
+   "title": "Dubai event showcases DeAI Teleport Plaque Address’s quantum-resistant blockchain",
+   "url": "https://quantumzeitgeist.com/deai-tpa-quantum-resistant-blockchain-dubai/",
+   "summary": "DeAI TPA showcased TPAI Chain at Dubai’s Quantum Shift, a blockchain built to defend against future quantum computing attacks.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-21T10:32:18Z",
+   "first_seen": "2026-12-21T12:55:45Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/dubai-event-showcases-deai-teleport-plaque-addresss-quantum-scaled.jpg"
+  },
+  {
+   "id": "61912b13f47faeb1",
+   "title": "Nippon telegraph and telephone data and Docomo business support post-quantum shift",
+   "url": "https://quantumzeitgeist.com/ntt-post-quantum-shift-nippon-telegraph/",
+   "summary": "NTT, NTT DATA, and NTT DOCOMO BUSINESS will provide post-quantum cryptography (PQC) migration support solutions for cryptographic systems, enabling continued use with confidence in the AI era. This response to December 2026 reports from U.S. AI companies and calls for migration from the United States, the United Kingdom, Germany, and Australia…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-21T10:09:42Z",
+   "first_seen": "2026-12-21T12:55:45Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nippon-telegraph-telephone-data-docomo-business.png"
+  },
+  {
+   "id": "4029faf1cbe6c728",
+   "title": "HashKey Group launches post-quantum security plan for digital assets",
+   "url": "https://quantumzeitgeist.com/hashkey-post-quantum-security-plan-assets/",
+   "summary": "HashKey Group (3887.HK) announced a phased rollout of post-quantum security initiatives to safeguard digital assets and financial infrastructure, addressing long-term risks posed by advances in quantum computing and AI-assisted cryptic analysis. The program focuses on digital asset custody, core technical systems, on-chain financial…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-21T10:08:26Z",
+   "first_seen": "2026-12-21T12:55:45Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/hashkey-post-quantum-security-plan-digital.jpg"
+  },
+  {
+   "id": "7c6c1a8f30f35343",
+   "title": "Guest Post: Why Post-Quantum Cryptography Needs an AI Stress Test",
+   "url": "https://thequantuminsider.com/2026/12/21/ai-change-testing-post-quantum-cryptography/",
+   "summary": "Guest Post By Hassan Faizan, X-Labs Senior Security Researcher. For the past few years, there has been growing concern about the impact of quantum computing on modern cryptography. Governments, security researchers and technology companies are already working toward adopting post-quantum cryptography (PQC) to protect sensitive information against…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-21T09:28:50Z",
+   "first_seen": "2026-12-21T12:55:45Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-21_14-14.png"
+  },
+  {
+   "id": "0135eac891573ccb",
+   "title": "Microsoft avance de deux ans son calendrier post-quantique",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
+   "summary": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité. L'éditeur vise désormais fin 2027 pour équiper ses produits et services critiques de mécanismes hybrides associant cryptographie classique et post-quantique.",
+   "source": "Le Monde Informatique – quantique",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-21T08:05:01Z",
+   "first_seen": "2026-12-21T12:55:45Z",
+   "image": "https://cdn.overlord.media/Microsoft_df8bfe4bff.jpg"
   },
   {
    "id": "539a2aa4ceb4ed1c",
@@ -525,6 +637,20 @@
    "date": "2026-12-21T01:06:38Z",
    "first_seen": "2026-12-21T07:05:57Z",
    "image": "https://assets.buttondown.email/images/eb72d8b7-dcc5-4526-82f6-ca696f633e4d.jpeg?w=960&fit=max"
+  },
+  {
+   "id": "b8cfd0fe0978def6",
+   "title": "Learning parallel decoding for real-time quantum error correction",
+   "url": "https://www.nature.com/articles/s42256-026-01337-2",
+   "summary": "",
+   "source": "Nature – information quantique",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-21T12:55:45Z"
   },
   {
    "id": "0a74f81dd93127d0",
@@ -13029,6 +13155,20 @@
    ],
    "date": "2026-11-27T20:09:07Z",
    "first_seen": "2026-11-29T10:54:37Z"
+  },
+  {
+   "id": "627259ed34f3d2f9",
+   "title": "Chord Reduction: Efficient Enumeration in Practical Lattice Attacks",
+   "url": "https://eprint.iacr.org/2026/3087",
+   "summary": "Lattices are used as a basis for post-quantum cryptosystems. To break such schemes, one must find short vectors of a lattice within a particular area. The majority of lattice attacks consider data in the infinity norm. Short integer solution (for lattice signature schemes), learning with bounded noise errors (for lattice-based encryption schemes)…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-11-27T20:03:44Z",
+   "first_seen": "2026-12-21T12:55:45Z"
   },
   {
    "id": "bf7374e72ff22ee0",
@@ -30864,147 +31004,6 @@
    ],
    "date": "2026-06-24T15:10:52Z",
    "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "2fdfca55abbb7aad",
-   "title": "Accompagner la transition vers la cryptographie post-quantique",
-   "url": "https://campuscyber.fr/5893/",
-   "summary": "Le groupe de travail Cryptographie Post-Quantique du Campus Cyber annonce la publication de deux nouveaux livrables destinés à accompagner les organisations dans leur transition vers la cryptographie post-quantique : • Panorama des outils de migration vers la cryptographie post-quantique • Guide de migration vers la cryptographie post-quantique…",
-   "source": "Cyber Campus",
-   "category": "Officiel",
-   "lang": "fr",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-06-24T09:18:05Z",
-   "first_seen": "2026-10-20T13:01:42Z"
-  },
-  {
-   "id": "3608b5da387bd5dd",
-   "title": "STMicroelectronics Launches First Mobile Chip With PQC Hardware Accelerator",
-   "url": "https://quantumzeitgeist.com/stmicroelectronics-first-mobile-chip-pqc/",
-   "summary": "STMicroelectronics unveiled the ST54M, a secure mobile chip—the first with a dedicated post-quantum cryptography hardware accelerator.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-06-24T08:13:43Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/stmicroelectronics-first-mobile-chip-pqc-hardware-scaled.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "bc2426f7b8b08b6d",
-   "title": "SEALSQ’s QS7001 Validated for ANSSI’s Post-Quantum Mandate",
-   "url": "https://quantumzeitgeist.com/anssi-post-quantum-mandate-sealsqs-qs7001/",
-   "summary": "France’s ANSSI will soon require post-quantum security for critical infrastructure, ceasing certification of non-compliant products by 2025.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-06-23T07:24:08Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/sealsqs-qs7001-validated-for-anssis-post-quantum-mandate-circuit.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "04003d7dccb25788",
-   "title": "Quantum enhances the HPC stack",
-   "url": "https://www.pasqal.com/blog/quantum-enhances-the-hpc-stack/",
-   "summary": "Authors: Aleksander Wennersteen, Lucia Garbini QPUs are no longer limited to the lab and are now entering the operating environment of HPC centers and supercomputing workflows. For many years, the central question was whether quantum processors could be built, controlled, and programmed at all. The field has moved beyond that question and today is…",
-   "source": "Pasqal",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-06-22T12:59:00Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://www.pasqal.com/wp-content/uploads/2026/06/user-centric-HPC-QC-architecture.png?w=1024&h=542&quality=80&strip=all"
-  },
-  {
-   "id": "7ee0c027201d0870",
-   "title": "Wait & see is not an option: Q-day is here",
-   "url": "https://www.etsi.org/newsroom/news/wait-see-is-not-an-option-q-day-is-here/",
-   "summary": "More than 250 participants from around the world gathered to discuss one of the most pressing challenges of our time: advancing the transition to quantum-safe security. The post Wait & see is not an option: Q-day is here appeared first on ETSI .",
-   "source": "ETSI – actualités",
-   "category": "Officiel",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-06-22T08:51:46Z",
-   "first_seen": "2026-10-20T12:34:11Z",
-   "image": "https://www.etsi.org/wp-content/uploads/headers-website-16-1024x352.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "a1044fd17adf0457",
-   "title": "Ex-CIA Officer Blair Joins QuSecure Amid Agency Quantum Readiness Push",
-   "url": "https://quantumzeitgeist.com/ex-cia-officer-blair-joins-qusecure/",
-   "summary": "Eman Blair, former CIA Chief Digital and Innovation Officer, joins QuSecure’s advisory board as agencies begin post-quantum cryptography migration.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-06-19T11:51:59Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/ex-cia-officer-blair-joins-qusecure.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "75b1e4445a97d81d",
-   "title": "A Toolkit for Succinct Lattice-Based Zero Knowledge Proofs",
-   "url": "https://eprint.iacr.org/2026/1289",
-   "summary": "The development of proof systems whose security relies on the hardness of lattice problems has been a fruitful research area in recent years. By leveraging the techniques introduced in LaBRADOR (Beullens, Seiler, Crypto 2023), the state-of-the-art lattice-based schemes have very fast provers and have output sizes under 100KB for arbitrarily large…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-06-19T09:18:07Z",
-   "first_seen": "2026-11-03T22:03:54Z"
-  },
-  {
-   "id": "c5aa25e5f5ee99d2",
-   "title": "Scottish quantum start-up Quantcore wins IOP qBIG prize",
-   "url": "https://physicsworld.com/a/scottish-quantum-start-up-quantcore-wins-iop-qbig-prize/",
-   "summary": "Firm develops superconducting processors, resonators and sensors for quantum computers The post Scottish quantum start-up Quantcore wins IOP qBIG prize appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-06-17T12:40:52Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "46f2b1ee4d6d35bb",
-   "title": "Efficient Private Set Intersection and Searchable Encryption using Homomorphic Bloom Filters",
-   "url": "https://eprint.iacr.org/2026/1267",
-   "summary": "Existing encrypted search and private set intersection (PSI) protocols struggle to reconcile post-quantum security with practical efficiency, often leaking search and access patterns or requiring prohibitively deep fully homomorphic encryption (FHE) circuits. We address these limitations by introducing a new Homomorphic Bloom Filters (HBF)…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "Menace quantique",
-    "PQC"
-   ],
-   "date": "2026-06-16T14:24:06Z",
-   "first_seen": "2026-10-20T19:32:25Z"
   }
  ]
 }
