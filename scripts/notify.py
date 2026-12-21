@@ -49,6 +49,14 @@ def pick_alerts(articles: list[dict], fresh_ids: list[str], cfg: dict, now: dt.d
     return sorted(chosen, key=lambda a: a["date"], reverse=True)
 
 
+def pick_all(articles: list[dict], fresh_ids: list[str], cfg: dict, now: dt.datetime) -> list[dict]:
+    """Tous les articles neufs et récents (pas l'arriéré d'une source qu'on vient d'ajouter)."""
+    by_id = {a["id"]: a for a in articles}
+    limit = dt.timedelta(hours=cfg.get("max_age_hours", 48))
+    chosen = [by_id[i] for i in fresh_ids if i in by_id and now - _parse(by_id[i]["date"]) <= limit]
+    return sorted(chosen, key=lambda a: a["date"], reverse=True)
+
+
 def is_digest_time(now: dt.datetime, cfg: dict) -> bool:
     """Vrai au premier passage du workflow de l'heure choisie (heure locale), les jours ouvrés."""
     local = now.astimezone(ZoneInfo(cfg.get("timezone", "Europe/Paris")))
@@ -81,30 +89,45 @@ def _safe_url(url: str) -> str | None:
     return url if re.match(r"^https?://", url or "", re.IGNORECASE) else None
 
 
-def alert_messages(alerts: list[dict], cfg: dict, site_url: str) -> list[dict]:
-    """Un message par alerte ; au-delà du plafond, un seul message groupé (pas d'avalanche)."""
+def _view(label: str, url: str) -> dict:
+    return {"action": "view", "label": label, "url": url, "clear": True}
+
+
+def alert_messages(alerts: list[dict], cfg: dict, site_url: str, priority: int = 4, group_title: str = "nouveaux articles importants") -> list[dict]:
+    """Un message par article ; au-delà du plafond, un seul message groupé (pas d'avalanche)."""
     if not alerts:
         return []
     if len(alerts) <= cfg.get("max_per_run", 3):
-        return [
-            {"title": f"{a['source']} · {a['themes'][0] if a.get('themes') else 'Veille'}", "message": a["title"], "click": _safe_url(a["url"]) or site_url}
-            for a in alerts
-        ]
+        out = []
+        for a in alerts:
+            link = _safe_url(a["url"]) or site_url
+            out.append({
+                "title": f"{a['source']} · {a['themes'][0] if a.get('themes') else 'Veille'}",
+                "message": a["title"], "click": link, "priority": priority,
+                "actions": [_view("Lire l'article", link), _view("Ouvrir PQC Watch", site_url)],
+            })
+        return out
     lines = "\n".join(f"• {a['title']} ({a['source']})" for a in alerts[:4])
     more = f"\n… et {len(alerts) - 4} autres" if len(alerts) > 4 else ""
-    return [{"title": f"{len(alerts)} nouveaux articles importants", "message": lines + more, "click": site_url + "#actu"}]
+    return [{"title": f"{len(alerts)} {group_title}", "message": lines + more, "click": site_url + "#actu", "priority": priority,
+             "actions": [_view("Toute l'actu", site_url + "#actu")]}]
 
 
 def digest_message(picks: list[dict], site_url: str) -> dict | None:
     if not picks:
         return None
     lines = "\n".join(f"• {a['title']} ({a['source']})" for a in picks)
-    return {"title": "PQC Watch · le briefing du matin", "message": lines, "click": site_url + "#briefing"}
+    return {"title": "PQC Watch · le briefing du matin", "message": lines, "click": site_url + "#briefing", "priority": 2,
+            "actions": [_view("Briefing", site_url + "#briefing"), _view("Toute l'actu", site_url + "#actu")]}
 
 
-def publish(topic: str, server: str, msg: dict, opener=urllib.request.urlopen) -> None:
+def publish(topic: str, server: str, msg: dict, opener=urllib.request.urlopen, icon: str = "") -> None:
     """Envoie un message via l'API JSON de ntfy (gère correctement les accents)."""
-    payload = {"topic": topic, "title": msg["title"], "message": msg["message"], "click": msg["click"]}
+    payload = {"topic": topic, "title": msg["title"], "message": msg["message"], "click": msg["click"], "priority": msg.get("priority", 3)}
+    if msg.get("actions"):
+        payload["actions"] = msg["actions"]
+    if icon:
+        payload["icon"] = icon
     req = urllib.request.Request(
         server.rstrip("/") + "/",
         data=json.dumps(payload).encode("utf-8"),
@@ -124,8 +147,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--digest-now", action="store_true", help="envoie le résumé maintenant, quelle que soit l'heure")
     args = parser.parse_args(argv)
 
-    topic = os.environ.get("NTFY_TOPIC", "").strip()
-    if not topic and not args.dry_run:
+    topic = os.environ.get("NTFY_TOPIC", "").strip()  # alertes et briefing du matin
+    topic_all = os.environ.get("NTFY_TOPIC_ALL", "").strip()  # facultatif : tous les nouveaux articles, en discret
+    if not (topic or topic_all) and not args.dry_run:
         print("NTFY_TOPIC absent : notifications désactivées.")
         return 0
 
@@ -135,21 +159,28 @@ def main(argv: list[str] | None = None) -> int:
     now = dt.datetime.now(dt.timezone.utc)
     site = cfg.get("site_url", "")
 
-    messages = alert_messages(pick_alerts(articles, fresh, cfg["alerts"], now), cfg["alerts"], site)
+    main_msgs = alert_messages(pick_alerts(articles, fresh, cfg["alerts"], now), cfg["alerts"], site)
     if args.digest_now or is_digest_time(now, cfg["digest"]):
         digest = digest_message(build_digest(articles, cfg["digest"], now), site)
         if digest:
-            messages.append(digest)
+            main_msgs.append(digest)
+    batches = [(topic, main_msgs)] if topic or args.dry_run else []
 
-    print(f"{len(fresh)} article(s) neuf(s), {len(messages)} notification(s).")
-    for msg in messages:
-        if args.dry_run:
-            print(f"--- {msg['title']}\n{msg['message']}\n→ {msg['click']}")
-            continue
-        try:
-            publish(topic, cfg.get("server", "https://ntfy.sh"), msg)
-        except Exception as exc:  # une panne de ntfy ne doit pas faire échouer la publication du site
-            print(f"[ERREUR] envoi ntfy : {type(exc).__name__}", file=sys.stderr)
+    if topic_all or args.dry_run:  # tous les articles neufs et récents, sans sonnerie
+        recent = pick_all(articles, fresh, cfg.get("all", {}), now)
+        batches.append((topic_all, alert_messages(recent, cfg.get("all", {}), site, priority=2, group_title="nouveaux articles")))
+
+    print(f"{len(fresh)} article(s) neuf(s), {sum(len(m) for _, m in batches)} notification(s).")
+    icon = site + "assets/pwa/icon-192.png" if site else ""
+    for tp, msgs in batches:
+        for msg in msgs:
+            if args.dry_run:
+                print(f"--- [priorité {msg.get('priority', 3)}] {msg['title']}\n{msg['message']}\n→ {msg['click']}  boutons : {[a['label'] for a in msg.get('actions', [])]}")
+                continue
+            try:
+                publish(tp, cfg.get("server", "https://ntfy.sh"), msg, icon=icon)
+            except Exception as exc:  # une panne de ntfy ne doit pas faire échouer la publication du site
+                print(f"[ERREUR] envoi ntfy : {type(exc).__name__}", file=sys.stderr)
     return 0
 
 

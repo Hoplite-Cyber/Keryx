@@ -87,6 +87,59 @@ class MessageTests(unittest.TestCase):
         self.assertEqual(sent["body"]["message"], "Résumé été")
 
 
+class RichMessageTests(unittest.TestCase):
+    SITE = "https://example.org/site/"
+
+    def test_alert_is_loud_with_two_buttons(self):
+        msg = notify.alert_messages([article()], CFG["alerts"], self.SITE)[0]
+        self.assertEqual(msg["priority"], 4)
+        self.assertEqual([a["label"] for a in msg["actions"]], ["Lire l'article", "Ouvrir PQC Watch"])
+        self.assertEqual(msg["actions"][0]["url"], "https://example.org/a")
+
+    def test_digest_is_quiet_with_buttons(self):
+        msg = notify.digest_message([article()], self.SITE)
+        self.assertEqual(msg["priority"], 2)
+        self.assertEqual([a["label"] for a in msg["actions"]], ["Briefing", "Toute l'actu"])
+
+    def test_publish_carries_icon_priority_and_buttons(self):
+        sent = {}
+
+        class Resp:
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self): return b"{}"
+
+        def fake_open(req, timeout=0):
+            sent["body"] = json.loads(req.data.decode("utf-8"))
+            return Resp()
+
+        msg = notify.alert_messages([article()], CFG["alerts"], self.SITE)[0]
+        notify.publish("t", "https://ntfy.sh", msg, opener=fake_open, icon=self.SITE + "assets/pwa/icon-192.png")
+        self.assertEqual(sent["body"]["priority"], 4)
+        self.assertEqual(sent["body"]["icon"], self.SITE + "assets/pwa/icon-192.png")
+        self.assertEqual(len(sent["body"]["actions"]), 2)
+
+
+class AllChannelTests(unittest.TestCase):
+    SITE = "https://example.org/site/"
+
+    def test_every_fresh_recent_article_is_included(self):
+        arts = [article(id="1", category="Recherche"), article(id="2", category="Presse spécialisée"), article(id="3")]
+        picked = notify.pick_all(arts, ["1", "2"], CFG["all"], NOW)
+        self.assertEqual({a["id"] for a in picked}, {"1", "2"})
+
+    def test_backlog_of_a_new_source_is_ignored(self):
+        old = article(id="o", date="2026-11-01T05:00:00Z")
+        self.assertEqual(notify.pick_all([old], ["o"], CFG["all"], NOW), [])
+
+    def test_quiet_priority_and_grouping(self):
+        many = [article(id=str(i), title=f"T{i}") for i in range(6)]
+        msgs = notify.alert_messages(many, CFG["all"], self.SITE, priority=2, group_title="nouveaux articles")
+        self.assertEqual(len(msgs), 1)
+        self.assertEqual(msgs[0]["priority"], 2)
+        self.assertIn("6 nouveaux articles", msgs[0]["title"])
+
+
 class DigestTests(unittest.TestCase):
     D = CFG["digest"]
 

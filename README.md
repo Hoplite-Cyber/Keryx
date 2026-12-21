@@ -108,6 +108,10 @@ Le workflow peut envoyer des notifications sur un téléphone avec [ntfy](https:
 
 Ce qui est envoyé : le titre, la source et le lien d'articles déjà publics. Les règles sont dans `notify.json`.
 
+Les alertes sont plus insistantes (priorité haute), le briefing du matin est discret (sans sonnerie). Chaque notification porte l'icône Hoplite et des boutons : « Lire l'article » et « Ouvrir PQC Watch » pour une alerte, « Briefing » et « Toute l'actu » pour le résumé.
+
+**Facultatif : être prévenu de chaque nouvel article.** Un second canal, discret, reçoit tous les nouveaux articles des dernières 48 h (jusqu'à trois messages par passage, au-delà un seul message groupé). Il y en a une trentaine par jour : à réserver à qui veut tout suivre, et à couper à volonté dans l'appli. Pour l'activer, créer un second nom de canal comme ci-dessous, le déclarer dans un second secret `NTFY_TOPIC_ALL`, et s'y abonner dans l'appli ntfy. Sans ce secret, rien n'est envoyé.
+
 **Mise en place (une fois)**
 
 1. Créer un nom de canal secret : `python -c "import secrets; print('pqc-' + secrets.token_urlsafe(18))"`. Ce nom sert de mot de passe : quiconque le connaît peut lire et écrire dans le canal. Ne le mettre ni dans le code ni dans une discussion publique.

@@ -72,6 +72,7 @@ jobs:
       - name: Notifications
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOPIC_ALL: ${{ secrets.NTFY_TOPIC_ALL }}
           NOTIFY_DIGEST_NOW: ${{ inputs.digest && '1' || '' }}
         run: |
           if [ -n "$NOTIFY_DIGEST_NOW" ]; then python scripts/notify.py --digest-now; else python scripts/notify.py; fi
