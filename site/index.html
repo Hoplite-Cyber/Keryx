@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="style.css">
   <script src="theme.js"></script>
 </head>
-<body>
+<body class="loading">
   <a class="skip" href="#contenu">Aller au contenu</a>
 
   <header class="topbar">
@@ -41,17 +41,26 @@
   <nav class="views" aria-label="Vues">
     <div class="wrap">
       <div class="vtabs" role="tablist">
+        <span class="vglide" aria-hidden="true"></span>
         <button class="vtab" role="tab" data-view="une">À la une</button>
         <button class="vtab" role="tab" data-view="briefing">Briefing</button>
         <button class="vtab" role="tab" data-view="actu">Toute l'actu</button>
         <button class="vtab" role="tab" data-view="sources">Sources</button>
       </div>
+      <button class="vsb" id="vsb" type="button" aria-label="Rechercher" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
       <input class="vsearch" id="q" type="search" placeholder="Rechercher dans la veille" aria-label="Rechercher">
     </div>
   </nav>
 
   <main class="wrap" id="contenu">
     <section class="view" id="v-une">
+      <div class="skeleton" id="skeleton" aria-hidden="true">
+        <div class="sk sk-date"></div>
+        <div class="sk-front">
+          <div class="sk-main"><div class="sk sk-lead"></div><div class="sk-minis"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div></div>
+          <div class="sk-side"><div class="sk sk-pouls"></div><div class="sk sk-brief"></div></div>
+        </div>
+      </div>
       <aside class="mini brief" id="mini" hidden aria-label="Nouveautés depuis votre dernière visite"></aside>
       <div class="dateline"><span id="date"></span><span class="upd" id="upd"></span><button class="go" id="gob" type="button">▶ Briefing du jour</button></div>
       <div class="front">

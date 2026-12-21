@@ -273,6 +273,7 @@
       fsrc.value = current; fsrc.dataset.ready = "1";
     }
     $("tabs").innerHTML = [["all", "Tout"], ...THEMES.map((t) => [t.id, t.id])].map(([id, label]) => `<button class="tab" data-id="${esc(id)}" aria-pressed="${state.theme === id}">${esc(label)}</button>`).join("");
+    placeTabGlide();
     $("fday").value = state.day; $("fday-x").hidden = !state.day; $("fper").disabled = !!state.day;
     $("newf").hidden = !state.newOnly;
     const src = fsrc.value, per = $("fper").value, lang = $("flang").value, now = new Date(), q = state.query;
@@ -366,12 +367,31 @@
   }
   const goBrief = (k) => { brief.i = Math.max(0, Math.min(brief.picks.length, k)); renderBrief(); };
 
+  /* ---------- Pastilles qui glissent d'un onglet à l'autre ---------- */
+  const vGlide = document.querySelector(".vglide");
+  let tabGlide = null; // trait cuivré sous l'onglet de sujet actif (recréé avec les onglets, mais l'élément reste le même)
+  function glideTo(el, active, underline) {
+    if (!el || !active) return;
+    el.style.width = active.offsetWidth + "px";
+    el.style.height = underline ? "2px" : active.offsetHeight + "px";
+    el.style.transform = `translate(${active.offsetLeft}px, ${active.offsetTop + (underline ? active.offsetHeight - 2 : 0)}px)`;
+    requestAnimationFrame(() => el.classList.add("on")); // les mouvements suivants s'animent ; le tout premier placement, non
+  }
+  const placeViewGlide = () => glideTo(vGlide, document.querySelector('.vtab[aria-selected="true"]'), false);
+  function placeTabGlide() {
+    const box = $("tabs");
+    if (!tabGlide) { tabGlide = document.createElement("span"); tabGlide.className = "tabglide"; tabGlide.setAttribute("aria-hidden", "true"); }
+    box.appendChild(tabGlide);
+    glideTo(tabGlide, box.querySelector('.tab[aria-pressed="true"]'), true);
+  }
+
   /* ---------- Navigation entre vues ---------- */
   const VIEWS = ["une", "briefing", "actu", "sources"];
   function show(view) {
     state.view = view;
     document.querySelectorAll(".view").forEach((v) => { v.hidden = v.id !== "v-" + view; });
     document.querySelectorAll(".vtab").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === view)));
+    placeViewGlide();
     history.replaceState(null, "", "#" + view);
     if (view === "actu") renderActu();
     if (view === "briefing") { renderBrief(); window.scrollTo(0, document.querySelector(".views").offsetTop); } // le briefing occupe tout l'écran sous la barre des vues
@@ -400,6 +420,11 @@
     });
     document.querySelector(".vtabs").addEventListener("click", (e) => { const b = e.target.closest(".vtab"); if (b) show(b.dataset.view); });
     $("gob").addEventListener("click", () => { brief.i = 0; show("briefing"); });
+    const views = document.querySelector(".views"), vsb = $("vsb"), narrow = matchMedia("(max-width: 600px)");
+    const setSearch = (open) => { views.classList.toggle("searching", open); vsb.setAttribute("aria-expanded", String(open)); };
+    vsb.addEventListener("click", () => { const open = !views.classList.contains("searching"); setSearch(open); if (open) $("q").focus(); });
+    $("q").addEventListener("blur", () => { if (!$("q").value && narrow.matches) setSearch(false); }); // la loupe se referme quand on n'a rien cherché
+    $("q").addEventListener("keydown", (e) => { if (e.key === "Escape" && narrow.matches) { $("q").blur(); setSearch(false); } });
     $("q").addEventListener("input", () => { state.query = $("q").value.trim().toLowerCase(); state.shown = 15; show("actu"); });
 
     $("tabs").addEventListener("click", (e) => { const b = e.target.closest(".tab"); if (b) { state.theme = b.dataset.id; state.shown = 15; renderActu(); } });
@@ -441,6 +466,8 @@
   async function init() {
     state.since = readSeen();
     bindEvents();
+    addEventListener("resize", () => { placeViewGlide(); if (state.view === "actu") placeTabGlide(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { placeViewGlide(); if (state.view === "actu") placeTabGlide(); });
     try {
       const res = await fetch("data/articles.json", { cache: "no-store" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -452,8 +479,10 @@
       addMotif($("b-stage")); // le motif Hoplite anime aussi l'écran du briefing
       renderUne();
       renderSources();
+      document.body.classList.remove("loading"); // les blocs gris laissent la place aux articles
       show(VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "une");
     } catch (err) {
+      document.body.classList.remove("loading");
       $("v-une").innerHTML = `<p class="empty">Impossible de charger les données (${esc(err.message)}).</p>`;
     }
   }
