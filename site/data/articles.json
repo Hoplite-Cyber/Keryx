@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T01:03:20Z",
+ "generated_at": "2026-12-21T07:05:57Z",
  "count": 2000,
  "sources": [
   {
@@ -62,15 +62,15 @@
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 0,
-   "kept": 0
+   "fetched": 212,
+   "kept": 9
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 0,
-   "kept": 0
+   "fetched": 86,
+   "kept": 3
   },
   {
    "name": "Cloudflare Blog",
@@ -335,7 +335,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Let's Encrypt",
@@ -364,9 +364,167 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-21T01:03:20Z",
+   "date": "2026-12-21T07:05:57Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "539a2aa4ceb4ed1c",
+   "title": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
+   "url": "https://arxiv.org/abs/2612.29498",
+   "summary": "Sharing optical fibers with classical traffic requires quantum key distribution (QKD) systems to balance signal acceptance against background noise. We develop an analytical framework for optimizing the spectral and temporal properties of single-photon QKD in the presence of spontaneous Raman scattering, channel crosstalk, and detector dark…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-21T05:00:00Z",
+   "first_seen": "2026-12-21T07:05:57Z"
+  },
+  {
+   "id": "209107f38e868652",
+   "title": "Robust Quantum Communication with Energy-Time Entanglement",
+   "url": "https://arxiv.org/abs/2612.29768",
+   "summary": "Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment. Polarization-based protocols require tracking of polarization transformations during transmission, whereas energy-time encodings require interferometric phase stabilization between distant parties. Reference-Frame-Independent Quantum Key…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-21T05:00:00Z",
+   "first_seen": "2026-12-21T07:05:57Z"
+  },
+  {
+   "id": "0357ef18b0998333",
+   "title": "FockQKAN: Quantum Photonic Kolmogorov-Arnold Networks",
+   "url": "https://arxiv.org/abs/2612.30188",
+   "summary": "Quantum-inspired Kolmogorov-Arnold networks (QKANs) use efficiently simulable single-qubit data re-uploading circuits to construct learnable edge functions. Building on this approach, we introduce FockQKAN, a photonic extension that implements these functions through data re-uploading in fixed-photon-number Fock space. The architecture alternates…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-21T05:00:00Z",
+   "first_seen": "2026-12-21T07:05:57Z"
+  },
+  {
+   "id": "4080c43fd7f69a90",
+   "title": "Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine",
+   "url": "https://arxiv.org/abs/2612.30233",
+   "summary": "Certifying a quantum key distribution (QKD) system requires a key rate backed by a complete security proof accounting for device imperfections and finite-size effects, with assumptions mapped to and tested on the real implementation. European cybersecurity agencies have judged that these requirements are not yet met. This whitepaper explores ideas…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-21T05:00:00Z",
+   "first_seen": "2026-12-21T07:05:57Z"
+  },
+  {
+   "id": "6d9e1baf1d6c1332",
+   "title": "Design and Implementation of a Multi-Level Compiler Infrastructure for Quantum Internet Programs running on the Qoala Runtime",
+   "url": "https://arxiv.org/abs/2612.30850",
+   "summary": "Quantum internet applications integrate classical control, local quantum operations, and entanglement and classical communication across loosely integrated nodes under strict protocol-level ordering constraints. While Qoala and QNodeOS provide programming and execution abstractions for such applications, there is no compiler infrastructure that…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-21T05:00:00Z",
+   "first_seen": "2026-12-21T07:05:57Z"
+  },
+  {
+   "id": "be970ce47987a681",
+   "title": "Three-Time Predictability and Quantum Random Number Generators",
+   "url": "https://arxiv.org/abs/2612.31219",
+   "summary": "We propose a scheme for generating and certifying randomness in a quantum system by extending predictability---the ability to predict measurement outcomes with certainty---to three-time sequential measurements. Previous approaches based on two-time predictability link randomness certification to violations of Leggett--Garg inequalities, which…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-21T05:00:00Z",
+   "first_seen": "2026-12-21T07:05:57Z"
+  },
+  {
+   "id": "195d35aa2f7c2191",
+   "title": "Physics Informed Neural Surrogate of Henon Heiles Dynamics for QKD Assisted Pseudo-Random Number Generation and Its Application to Cross Image Encryption",
+   "url": "https://arxiv.org/abs/2612.29908",
+   "summary": "Random numbers play a critical role in cryptography and are essential for ensuring the security of consumer multimedia data, including digital images and videos. Recently, artificial neural networks (ANNs) have been adopted for pseudo random sequence generation due to their ability to capture nonlinear dynamic. However, in ANNs, the learning…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-21T05:00:00Z",
+   "first_seen": "2026-12-21T07:05:57Z"
+  },
+  {
+   "id": "2a5d77a8684f6887",
+   "title": "Fiber-optic power limiter device based on carbon nanotubes",
+   "url": "https://arxiv.org/abs/2510.09301",
+   "summary": "We experimentally demonstrate a power limiter based on single-walled carbon nanotubes dispersed in a polymer matrix. This simple fiber-optic device permanently increases its attenuation when subjected to 50-mW or higher cw illumination at 1550 nm and initiates a fiber-fuse effect at 1 to 5 W. It may be used for protecting quantum key distribution…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-21T05:00:00Z",
+   "first_seen": "2026-12-21T07:05:57Z"
+  },
+  {
+   "id": "6bf53e064ed1443d",
+   "title": "Homomorphic Federated Learning of Quantum Neural Networks in the Unit-Quaternion Representation",
+   "url": "https://arxiv.org/abs/2609.30581",
+   "summary": "Federated training of a quantum neural network on remote hardware exposes its parameters to both the executing processor and the aggregating server. Quantum one-time pads and homomorphic encryption protect these two channels, respectively, but do not compose for rotation-angle gates: averaging is linear, whereas pad-key updates require…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-21T05:00:00Z",
+   "first_seen": "2026-12-21T07:05:57Z"
+  },
+  {
+   "id": "c62ac4ec4753c6f8",
+   "title": "Measured quantum attack kernels on superconducting processors: a pre-registered prediction study and its pairing with code-level cryptographic inventories",
+   "url": "https://arxiv.org/abs/2612.30844",
+   "summary": "Migration away from quantum-vulnerable public-key cryptography is planned against published fault-tolerant resource estimates, while hardware demonstrations of small Shor and Grover circuits are reported separately. We report a pre-registered study that measures textbook-scale cryptographic kernels (Grover search, toy-cipher key search, order…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-12-21T05:00:00Z",
+   "first_seen": "2026-12-21T07:05:57Z"
+  },
+  {
+   "id": "bedd7bfb6bca4e24",
+   "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+   "url": "https://words.filippo.io/yubikey-agent-pqc/",
+   "summary": "yubikey-agent v0.2.0 can generate post-quantum SSH keys on both current YubiKey 4/5 and upcoming YubiKey 6.",
+   "source": "Filippo Valsorda",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-21T01:06:38Z",
+   "first_seen": "2026-12-21T07:05:57Z",
+   "image": "https://assets.buttondown.email/images/eb72d8b7-dcc5-4526-82f6-ca696f633e4d.jpeg?w=960&fit=max"
   },
   {
    "id": "0a74f81dd93127d0",
@@ -30847,174 +31005,6 @@
    ],
    "date": "2026-06-16T14:24:06Z",
    "first_seen": "2026-10-20T19:32:25Z"
-  },
-  {
-   "id": "6fc6abf2f08caec6",
-   "title": "A Billion Hard CRYSTALS: Automated Design Space Exploration of Mixed-Domain Masking for PQC in Hardware",
-   "url": "https://eprint.iacr.org/2026/1265",
-   "summary": "Lattice-based post-quantum cryptographic schemes such as ML-KEM or ML-DSA combine bitwise operations, which are most efficiently masked using Boolean secret sharing, with arithmetic operations modulo q, which are cheaper to mask using an additive sharing in the respective field or ring. Previous work has automated the generation of Boolean-masked…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-06-16T12:05:25Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "ffddc3f965fbd71a",
-   "title": "Atlantis: Lattice-based Anonymous Tokens with Private Metadata Bit",
-   "url": "https://eprint.iacr.org/2026/1248",
-   "summary": "Anonymous tokens with private metadata bit (ATPM) allow an issuer to embed a hidden trust flag, as a single bit, within issued tokens. The bit remains hidden from the clients, but verifiers can read the bit and rate-limit or discard tokens marked suspect. A series of ATPM constructions exist in the literature, however all current constructions…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-06-12T20:54:19Z",
-   "first_seen": "2026-11-08T09:11:35Z"
-  },
-  {
-   "id": "5e1452a84c45e770",
-   "title": "Déclaration du groupe de travail sur la cybersécurité du G7 concernant la préparation d'une migration vers la cryptographie post-quantique",
-   "url": "https://cyber.gouv.fr/nous-connaitre/publications/publications-internationales/d%C3%A9claration-du-groupe-de-travail-sur-la-cybers%C3%A9curit%C3%A9-du-g7-concernant-la-pr%C3%A9paration-dune-migration-vers-la-cryptographie-post-quantique/",
-   "summary": "",
-   "source": "ANSSI",
-   "category": "Officiel",
-   "lang": "fr",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "Normes & politiques"
-   ],
-   "date": "2026-06-11T00:00:00Z",
-   "first_seen": "2026-10-20T12:52:48Z"
-  },
-  {
-   "id": "9815fb41a83779fa",
-   "title": "IonQ | IonQ and Florida LambdaRail to Launch 100-Mile Quantum-Safe Network",
-   "url": "https://ionq.com/news/ionq-and-florida-lambdarail-launch-first-statewide-quantum-safe-network-initiative-in-united-states",
-   "summary": "IonQ (NYSE: IONQ) and Florida LambdaRail announce a landmark agreement to build a quantum-secure corridor in Florida, linking research institutions via QKD technology.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD"
-   ],
-   "date": "2026-06-09T20:42:36Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/68836d4838193cb461ebc7d2/693ad1cc5bb2d028b5616a6b_OG%20Image%20(5).jpg"
-  },
-  {
-   "id": "ae0209a8b69020d5",
-   "title": "Rank Ceiling for Twiddle-Perturbation Faults on the Forward NTT",
-   "url": "https://eprint.iacr.org/2026/1188",
-   "summary": "NIST standardised ML-KEM and ML-DSA in 2024 for post-quantum key establishment and digital signatures. Both compute forward number-theoretic transforms on secret polynomials. Their fixed multipliers, called twiddles, are a documented fault-attack target. Published attacks zero every twiddle during Kyber key generation with a single fault, or…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-06-06T19:43:13Z",
-   "first_seen": "2026-10-21T19:11:42Z"
-  },
-  {
-   "id": "9a28e1cb1241f12a",
-   "title": "Forensic categories: a framework for SQIsign-like primitives",
-   "url": "https://eprint.iacr.org/2026/1171",
-   "summary": "Using the language of categories, we introduce a novel framework abstracting the key algorithmic features of the Deuring correspondence between supersingular elliptic curves and quaternion orders and of the post-quantum signature scheme SQIsign based on it. We then show how to construct an interactive identification scheme and digital signature…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-06-04T13:52:59Z",
-   "first_seen": "2026-10-21T12:41:28Z"
-  },
-  {
-   "id": "4053f93f05d567cf",
-   "title": "Quantum influencers gather to celebrate London’s role in quantum tech",
-   "url": "https://physicsworld.com/a/quantum-influencers-gather-to-celebrate-londons-role-in-quantum-tech/",
-   "summary": "Matin Durrani reports from a meeting of the London Quantum Cluster The post Quantum influencers gather to celebrate London’s role in quantum tech appeared first on Physics World .",
-   "source": "Physics World – quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-06-03T11:23:34Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://physicsworld.com/wp-content/uploads/2026/06/People-sitting-in-a-conference-room-listening-to-Janet-Coyle.jpg"
-  },
-  {
-   "id": "f614d01e2b125cc0",
-   "title": "A Post-Quantum Future for Let's Encrypt",
-   "url": "https://letsencrypt.org/2026/06/03/pq-certs.html",
-   "summary": "Update: December 2, 2026 Please see this blog post for an updated timeline for moving MTCs to production. Let’s Encrypt is committed to a post-quantum-safe Web PKI. The path we’re planning to take is Merkle Tree Certificates (“MTCs”), a new approach that adds post-quantum authentication to the web without sacrificing the speed and reliability that…",
-   "source": "Let's Encrypt",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "Normes & politiques",
-    "QKD",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-06-03T00:00:00Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://letsencrypt.org/images/blog/2026.06.03-pq-certs-handshake-size.svg"
-  },
-  {
-   "id": "738e943cde77a201",
-   "title": "DASTE: Decentralized Ad-Hoc Access-Structured Threshold Encryption with Dynamic Policy Evolution",
-   "url": "https://eprint.iacr.org/2026/1141",
-   "summary": "We introduce DASTE, a decentralized encryption primitive for auditable access control in settings where users independently generate public keys, register them on an immutable ledger, and decrypt only through collaboration. In DASTE, a sender encrypts under an access structure (e.g., an access tree / LSSS) whose leaves are concrete registered…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-06-02T14:41:08Z",
-   "first_seen": "2026-10-20T19:32:25Z"
-  },
-  {
-   "id": "eea13cdb1c7ff71b",
-   "title": "SoK: Cryptographic Erasure on Public Ledgers: Application-Layer Architectures, Key-Lifecycle Adversaries, and GDPR Art. 17 Sufficiency",
-   "url": "https://eprint.iacr.org/2026/1109",
-   "summary": "Public permissionless ledgers are append-only by design, yet are increasingly asked to host data subject to statutory erasure obligations (GDPR Art. 17, EDPB Guidelines 02/2025). The prevailing cryptographic response, redacting the chain itself, needs either a different chaining hash or the cooperation of every node, neither of which a controller…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-05-30T10:56:55Z",
-   "first_seen": "2026-11-02T19:49:23Z"
-  },
-  {
-   "id": "8183316afbdd1501",
-   "title": "Stanford quantum computing breakthrough uses twisted light to work without extreme cooling",
-   "url": "https://www.sciencedaily.com/releases/2026/05/260528074028.htm",
-   "summary": "A new room-temperature quantum device uses twisted light to entangle photons and electrons, overcoming one of the biggest hurdles in quantum technology. The breakthrough could pave the way for smaller, cheaper quantum systems with applications ranging from secure communications to future AI and computing platforms.",
-   "source": "ScienceDaily – informatique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-05-30T05:08:07Z",
-   "first_seen": "2026-10-26T08:46:11Z"
   }
  ]
 }
