@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:48:15Z",
+ "generated_at": "2026-12-21T23:16:52Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 27
+   "kept": 25
   },
   {
    "name": "arXiv quant-ph",
@@ -98,7 +98,7 @@
    "category": "Industrie",
    "ok": true,
    "fetched": 20,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Quantum Zeitgeist – cryptographie",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 88
+   "kept": 87
   },
   {
    "name": "The Quantum Insider",
@@ -363,9 +363,58 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-21T16:48:15Z",
+   "date": "2026-12-21T23:16:52Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "94c846e31ff3d5cc",
+   "title": "Post-quantum encryption is ready to use, says a researcher who helped shape it",
+   "url": "https://quantumzeitgeist.com/nist-michigan-expert-university-explains-post/",
+   "summary": "Chris Peikert of the University of Michigan explains why organisations should move to post-quantum encryption now. He says a recently reported attack is not a practical threat.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-21T22:54:30Z",
+   "first_seen": "2026-12-21T23:16:52Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/university-michigan-expert-explains-post-quantum.png"
+  },
+  {
+   "id": "b91026d6e9ebe890",
+   "title": "PQShield lists 12 questions to answer before switching to quantum-safe encryption",
+   "url": "https://quantumzeitgeist.com/organizations-nist-quantum-safe-standards-drive/",
+   "summary": "Security firm PQShield has published a 12-question checklist for organisations moving to post-quantum cryptography. It starts with finding out where vulnerable encryption is used and ends with who owns the job.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-21T22:42:04Z",
+   "first_seen": "2026-12-21T23:16:52Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nist-quantum-safe-standards-drive-pqc.jpg"
+  },
+  {
+   "id": "bb208698b55afe76",
+   "title": "Patero offers fixed-price assessment for quantum cryptographic exposure",
+   "url": "https://quantumzeitgeist.com/fixed-price-assessment-patero-offers-cryptographic/",
+   "summary": "Patero is selling a fixed-price assessment of an organisation’s exposure to future quantum attacks on encryption. The $47,500 package promises findings within seven business days.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-21T22:38:30Z",
+   "first_seen": "2026-12-21T23:16:52Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/patero-offers-fixed-price-assessment-quantum.png"
   },
   {
    "id": "6ea60b6318359fee",
@@ -1678,6 +1727,20 @@
    "first_seen": "2026-12-18T06:46:14Z"
   },
   {
+   "id": "6eaa2652afa37163",
+   "title": "Evaluating the Impact of Secret-Key Sparsity on LWE Key-Recovery Attacks at Kyber's Dimensions",
+   "url": "https://eprint.iacr.org/2026/3440",
+   "summary": "ML-KEM (Kyber) uses a dense secret, and existing estimates do not separate how much of the cost of key recovery depends on the secret's norm and how much on its sparsity. We study plain LWE instances at Kyber's three dimensions with the lattice-estimator, using seven primal, dual and hybrid attacks, cost the leakage of zero positions of a real…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-17T14:39:22Z",
+   "first_seen": "2026-12-21T23:16:52Z"
+  },
+  {
    "id": "4c187f11e1840e05",
    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
@@ -1725,6 +1788,20 @@
    "date": "2026-12-17T14:19:36Z",
    "first_seen": "2026-12-17T18:05:41Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/qusecure-gains-peter-shor-to-advise-on-quantum.jpg"
+  },
+  {
+   "id": "eef99ad804c2ec53",
+   "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots",
+   "url": "https://eprint.iacr.org/2026/3438",
+   "summary": "Since its publication in 1994, Shor's algorithm, which factors integers in quantum polynomial time, has been studied extensively. At the logical level, where the quantum machine is assumed to be noise-free, successive works have reduced the number of logical qubits needed to factor RSA-2048. In the last decade, it went from around 6,000 to around…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T13:23:36Z",
+   "first_seen": "2026-12-21T23:16:52Z"
   },
   {
    "id": "51a773b5a81665ed",
@@ -1929,6 +2006,34 @@
    "date": "2026-12-17T08:54:31Z",
    "first_seen": "2026-12-17T12:49:24Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/lattice-reconstitution-attack-recovers-keys-in-under-a-scaled.jpg"
+  },
+  {
+   "id": "df7f2984b35c4ef9",
+   "title": "Importable Anonymity: Broadcast Group-Uniform Credentials for Post-Quantum EUDIW",
+   "url": "https://eprint.iacr.org/2026/3431",
+   "summary": "The regulation establishing the European Digital Identity Framework states that the technical framework of the European Digital Identity Wallet (EUDIW) shall not allow providers of attestations, or any other group, to obtain data that enables tracking or linking of user behavior. However, the current Architecture and Reference Framework (ARF) of…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-17T08:47:01Z",
+   "first_seen": "2026-12-21T23:16:52Z"
+  },
+  {
+   "id": "f4744f842373313b",
+   "title": "Beyond Lattices on Embedded Devices: Faster HQC Multiplication on the ARM Cortex-M4",
+   "url": "https://eprint.iacr.org/2026/3428",
+   "summary": "As the cryptanalysis of lattices progresses, the code-based HQC, which NIST selected as a second KEM, becomes more important. However, HQC requires more computation and larger public keys and ciphertexts than the lattice-based ML-KEM, which can hinder its deployment. We optimize the multiplication of binary polynomials, which dominates this…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-17T07:08:57Z",
+   "first_seen": "2026-12-21T23:16:52Z"
   },
   {
    "id": "c2fd7ce1846992e5",
@@ -2182,6 +2287,20 @@
    "first_seen": "2026-12-17T18:05:41Z"
   },
   {
+   "id": "323def7724903851",
+   "title": "Finite-Sample Lower Confidence Bounds on HQC Decryption Failure Rates via Multilevel Splitting",
+   "url": "https://eprint.iacr.org/2026/3423",
+   "summary": "How much can the positions of errors change the probability of a decoding failure in HQC? We compare cyclic products with Model 2 of the HQC specification, using uniform messages and the same reference decoder. Under independent uniform fixed-weight inputs, ideal random draws and correct execution, the multilevel splitting procedure gives…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-17T02:05:34Z",
+   "first_seen": "2026-12-21T23:16:52Z"
+  },
+  {
    "id": "b830d95206f975a7",
    "title": "Accelerating PQC migration on AWS",
    "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
@@ -2212,6 +2331,20 @@
    "date": "2026-12-17T01:08:00Z",
    "first_seen": "2026-12-17T05:59:09Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/L-R-Gregg-Rowley-and-Simon-Devitt.jpg"
+  },
+  {
+   "id": "9ee062dc0d502263",
+   "title": "When Can Bitcoin Be Broken? Hardware Requirements for Shor’s Algorithm on secp256k1",
+   "url": "https://eprint.iacr.org/2026/3420",
+   "summary": "Bitcoin signs payments on the elliptic curve secp256k1, which Shor's algorithm breaks in polynomial time. Published estimates for 256-bit curves differ in gate decompositions, Shor-level structures, and physical models and cannot be compared directly. We recount published point addition circuits for secp256k1 under one convention, assemble them…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-16T18:45:52Z",
+   "first_seen": "2026-12-21T23:16:52Z"
   },
   {
    "id": "20fe84d528fec147",
@@ -2437,6 +2570,20 @@
    "date": "2026-12-16T12:53:59Z",
    "first_seen": "2026-12-16T15:11:23Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/xanadus-pennylane-20-scales-quantum-application-development.jpg"
+  },
+  {
+   "id": "ec723955258e9521",
+   "title": "Chosen-Ciphertext Security from Hinted-Plaintext-Checking in the Standard Model",
+   "url": "https://eprint.iacr.org/2026/3413",
+   "summary": "IND-CCA2 is the standard security notion for PKE, yet the most practical generic route to achieve it, the FO transformation, relies on the random oracle model. Standard-model alternatives all require stronger building blocks such as randomness-recoverability in the work of Hohenberger, Koppula, and Waters (CRYPTO 2020). These building blocks…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-16T12:21:55Z",
+   "first_seen": "2026-12-21T23:16:52Z"
   },
   {
    "id": "84500bb9c9ec15cf",
@@ -6389,6 +6536,23 @@
    "date": "2026-12-10T00:00:00Z",
    "first_seen": "2026-12-11T01:40:43Z",
    "image": "https://letsencrypt.org/images/blog/Josh-Aas-Headshot.jpg"
+  },
+  {
+   "id": "8b330406e22c4b40",
+   "title": "NSA urges agencies to speed up post-quantum security plans",
+   "url": "https://quantumzeitgeist.com/keyfactor-post-quantum-security-nsa-urges/",
+   "summary": "The NSA is urging agencies to accelerate adoption of cryptography designed to withstand quantum computing, as AI advances weaken current algorithms.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "Normes & politiques",
+    "PQC"
+   ],
+   "date": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-21T23:16:52Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nsa-urges-agencies-to-speed-up-post-quantum-scaled.png"
   },
   {
    "id": "b17282e73efbe069",
@@ -29610,6 +29774,21 @@
    "lang": "en"
   },
   {
+   "id": "147a4d474701db1f",
+   "title": "Quantum Pessiland",
+   "url": "https://eprint.iacr.org/2026/1834",
+   "summary": "Pessiland is a world where NP is hard on average but one-way functions (OWFs) do not exist [Impagliazzo 1995]. Because almost all classical cryptographic primitives imply OWFs [Impagliazzo and Luby 1989], there is almost no classical cryptography in Pessiland. On the other hand, quantum cryptography can exist even when OWFs do not [Kretschmer…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-08-30T00:54:12Z",
+   "first_seen": "2026-12-21T23:16:52Z"
+  },
+  {
    "id": "e01065df9adc4991",
    "title": "IETF workshop to speed up post-quantum authentication rollout",
    "url": "https://quantumzeitgeist.com/nist-post-quantum-authentication-ietf-workshop/",
@@ -30815,194 +30994,6 @@
    ],
    "date": "2026-07-09T14:59:09Z",
    "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "0f198f7aa5abf7b0",
-   "title": "NTT docomo Business: 600km Quantum Network Links Tokyo, Nagoya, Osaka for Secure Comms",
-   "url": "https://quantumzeitgeist.com/ntt-docomo-business-quantum-network-links/",
-   "summary": "NTT docomo Business, Toshiba & NEC are building a 600km quantum cryptographic communication network connecting Tokyo, Nagoya, & Osaka.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-07-09T14:12:06Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/ntt-docomo-business-600km-quantum-network.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "98a2140e56a9cd4a",
-   "title": "SEALSQ and GlobalFoundries Align on Trusted Supply Chains",
-   "url": "https://quantumzeitgeist.com/sealsq-globalfoundries-align-trusted-supply/",
-   "summary": "SEALSQ and GlobalFoundries are co-developing secure semiconductor platforms, including Post-Quantum Cryptography solutions.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-07-08T13:07:09Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/sealsq_2.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "acbff9a5bef759c6",
-   "title": "1978 McEliece System Becomes New Post-Quantum International Security Standard",
-   "url": "https://quantumzeitgeist.com/iso-mceliece-system-becomes-standard/",
-   "summary": "Classic McEliece, a post-quantum algorithm rooted in 1978 research, is now an international standard, safeguarding data against future quantum.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-07-07T19:59:02Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/padlock01-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "ef3574b686785acd",
-   "title": "QoreChain Claims First Fully Post-Quantum Transfer on Live Public Blockchain",
-   "url": "https://quantumzeitgeist.com/qorechains-1000-qor-transfer-validated/",
-   "summary": "QoreChain validated the first fully post-quantum transaction on a live blockchain, transferring 1,000 QOR to a Keplr wallet.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-07-06T10:02:21Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/qorechains-1000-qor-transfer-validated-keplr.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "a057a8fc19799392",
-   "title": "Tsinghua University Team Proposes Geometrical-Configuration Modulation Framework for Free-Space QKD",
-   "url": "https://quantumzeitgeist.com/tsinghua-university-proposes-geometrical-configuration-modulation/",
-   "summary": "Can a quantum link maintain stable communication when buffeted by atmospheric turbulence and subtle alignment shifts. A new framework addresses slowly varying centre drift in free-space quantum key distribution by utilising photon source separation as a modulation variable. This geometrical-configuration modulation, and specifically the $R-Δx$…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-07-04T16:37:00Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/tsinghua-university-team-proposes-geometrical-configuration-modulation-framework.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "f24da3c3977d70b7",
-   "title": "QoreChain Validates Post-Quantum Crypto With 1,000 QOR Transfer",
-   "url": "https://quantumzeitgeist.com/post-quantum-crypto-qorechain-validates-qor/",
-   "summary": "QoreChain has recorded the first fully post-quantum transaction on a live public blockchain mainnet, secured end-to-end by three NIST-standardized algorithms. This transaction, involving 1,000 QOR, differs from other projects by applying post-quantum cryptography across the entire cryptographic path, not just a single component.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Normes & politiques",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-07-03T13:14:53Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/qorechain-validates-post-quantum-crypto-1000.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "3a3fe9de7c9ee1b7",
-   "title": "Scientists make quantum time flow backward in stunning physics breakthrough",
-   "url": "https://www.sciencedaily.com/releases/2026/06/260625014802.htm",
-   "summary": "Researchers have created quantum control techniques that can make a system appear to run backward in time. By precisely managing quantum measurements, they can reshape the system's arrow of time and even harvest energy from the measurement process itself. The breakthrough could lead to more powerful quantum computers, quantum batteries, and other…",
-   "source": "ScienceDaily – informatique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-07-03T09:34:54Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "721c93e0f8241d8d",
-   "title": "CEA-Leti’s SEQUENCES Project Financed by Carnot Program",
-   "url": "https://quantumzeitgeist.com/sequences-project-financed-cea-letis-carnot/",
-   "summary": "CEA-Leti’s SEQUENCES project, financed by the Carnot program, investigated physical attacks on Quantum Key Distribution (QKD) systems.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-07-02T18:28:49Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/key-1.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "45b546ab5b7d029f",
-   "title": "Microsoft Targets Code Signing for Quantum Resilience by 2029",
-   "url": "https://quantumzeitgeist.com/microsoft-quantum-resilience-targets-code/",
-   "summary": "Microsoft is accelerating its Quantum Safe Program (QSP), targeting product transitions to post-quantum cryptography by 2029.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-07-02T18:10:07Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/PQSNews_Microsoft-timeline.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "6ab06f94154de081",
-   "title": "Tiny magnetic waves could unlock quantum computers the size of a penny",
-   "url": "https://www.sciencedaily.com/releases/2026/06/260626030431.htm",
-   "summary": "A major breakthrough in quantum technology has turned magnons, tiny magnetic waves once considered too short-lived for practical use, into promising carriers of quantum information. Researchers extended their lifetime by nearly 100 times, reaching up to 18 microseconds, and discovered that the main limitation is not a law of physics but the purity…",
-   "source": "ScienceDaily – informatique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-07-02T06:48:14Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "6c76ba2ed8cdbecd",
-   "title": "StarkWare Maps Post-Quantum Roadmap for Starknet’s Future",
-   "url": "https://quantumzeitgeist.com/post-quantum-roadmap-starkware-maps-starknets/",
-   "summary": "StarkWare has released a post-quantum (PQ) roadmap for Starknet, addressing the increasing threat of quantum computing and guidance from institutions like the White House and NIST. Starknet’s architecture, built on STARKs and native account abstraction, offers a structurally advantageous and less costly path to quantum resistance compared to other…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-06-30T20:54:50Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/starkware.webp",
-   "lang": "en"
-  },
-  {
-   "id": "174f2f6f4b56e17d",
-   "title": "Q*Bird Launches System to Distribute QKD & PQC Keys Across Networks",
-   "url": "https://quantumzeitgeist.com/q-bird-qbird-system-distribute-qkd/",
-   "summary": "Q*Bird announced the Falqon Key Manager, enabling scalable quantum secure networks, following a June 30, 2026 release.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD"
-   ],
-   "date": "2026-06-30T11:57:57Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/qbird-system-distribute-qkd-pqc-keys.jpg",
-   "lang": "en"
   }
  ]
 }
