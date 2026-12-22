@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:16:52Z",
+ "generated_at": "2026-12-22T03:57:08Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 25
+   "kept": 22
   },
   {
    "name": "arXiv quant-ph",
@@ -194,8 +194,9 @@
   {
    "name": "ZATAZ",
    "category": "Actualité cyber",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "fetched": 10,
+   "kept": 0
   },
   {
    "name": "Next",
@@ -326,7 +327,7 @@
    "name": "IETF – blog",
    "category": "Officiel",
    "ok": true,
-   "fetched": 611,
+   "fetched": 612,
    "kept": 5
   },
   {
@@ -363,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-21T23:16:52Z",
+   "date": "2026-12-22T03:57:08Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -914,6 +915,21 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/metric-entanglement-reduces-crypto-complexity-scaled.jpeg"
   },
   {
+   "id": "0c1cceef7bb4e367",
+   "title": "Compact Adaptively-Secure Two-Round Lattice-based Threshold Signatures",
+   "url": "https://eprint.iacr.org/2026/3469",
+   "summary": "Lattice-based threshold signatures have recently become an active area of research due to the transition to post-quantum secure primitives and the vast applications of threshold signatures. An important property in practice, and one preferred by NIST's call for threshold schemes, is adaptive security: the signatures should remain unforgeable even…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-18T22:52:29Z",
+   "first_seen": "2026-12-22T03:57:08Z"
+  },
+  {
    "id": "da0a4db94202d571",
    "title": "Snyk Labs boosts query times with quantum Evo CBOM on 1,000 repos",
    "url": "https://quantumzeitgeist.com/evo-cbom-snyk-labs-boosts-repos/",
@@ -1351,6 +1367,48 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/studiox-deploys-post-quantum-encryption-after-nsa-warning-1.jpg"
   },
   {
+   "id": "e2a2a7ef0cc06192",
+   "title": "How Fast Can You Do the NTT of ML-DSA on ARM Cortex-M4?",
+   "url": "https://eprint.iacr.org/2026/3450",
+   "summary": "The Module-Lattice-Based Digital Signature Algorithm (ML-DSA), standardized as FIPS 204, performs its polynomial arithmetic with number-theoretic transforms (NTTs) modulo the 23-bit prime $q = 8380417$. On the ARM Cortex-M4, the previous optimized 32-bit NTTs of ML-DSA use Montgomery multiplication, so that each butterfly takes five instructions.…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-18T06:31:10Z",
+   "first_seen": "2026-12-22T03:57:08Z"
+  },
+  {
+   "id": "b31e49c704576451",
+   "title": "Tiercel: Three-Party Threshold Falcon with Distributed Key Generation and Key Derivation",
+   "url": "https://eprint.iacr.org/2026/3449",
+   "summary": "Peregrine (Garg, Kondi and Wang, 2026) is a signature scheme whose signatures are verified by the unmodified Falcon verifier and whose key generation and signing use integers and fixed-point numbers only, which makes both fit for a multiparty computation. Its authors evaluate it for any number of parties with a dishonest majority, at the price of…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-18T06:22:23Z",
+   "first_seen": "2026-12-22T03:57:08Z"
+  },
+  {
+   "id": "d5ff7a6ec7bfcf8e",
+   "title": "Galactic Algorithms Are Formalized Rube Goldberg Machines",
+   "url": "https://eprint.iacr.org/2026/3447",
+   "summary": "In late 2026, frontier AI reasoning systems paired with formal proof checkers (Lean 4) broke decades-old theoretical speed barriers in matrix multiplication, integer factoring, quantum lattice reduction, and elliptic-curve cryptography. Yet every one of these headline breakthroughs turned out to be a galactic algorithm: faster on paper as problem…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T05:23:05Z",
+   "first_seen": "2026-12-22T03:57:08Z"
+  },
+  {
    "id": "129cb94f9570dd83",
    "title": "Machine-learning-enabled predictive polarization channel stabilization in fiber-optic quantum networks",
    "url": "https://arxiv.org/abs/2612.14286",
@@ -1551,6 +1609,21 @@
    "date": "2026-12-18T00:00:00Z",
    "first_seen": "2026-12-20T14:19:04Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/microsoft-quantum-safe-transition-end-2027.webp"
+  },
+  {
+   "id": "fff058c80332bd6b",
+   "title": "Improved Permutable Pseudorandom Permutations: Polynomial Security Loss and Better Decomposability",
+   "url": "https://eprint.iacr.org/2026/3445",
+   "summary": "Permutable pseudorandom permutations (PPRPs), introduced by [Shmueli-Zhandry, Crypto ’25], allow one to derive a permuted key that hides whether the original PRP has been composed with a specified permutation from a supported class. PPRPs are the permutation analogue of puncturable PRFs and, when combined with indistinguishability obfuscation…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T23:32:56Z",
+   "first_seen": "2026-12-22T03:57:08Z"
   },
   {
    "id": "035b2991b218e0b0",
@@ -3082,6 +3155,49 @@
    "first_seen": "2026-12-20T21:53:30Z"
   },
   {
+   "id": "22aeaca95b0132ab",
+   "title": "IonQ | IonQ & UAE Cyber Security Council Partner on Quantum Tech",
+   "url": "https://ionq.com/news/the-uae-cyber-security-council-and-ionq-announce-strategic-collaboration-to-advance-quantum-technologies-in-the-uae",
+   "summary": "The UAE Cyber Security Council and IonQ announce a strategic collaboration to advance quantum-safe security, training, and a Quantum Center of Excellence.",
+   "source": "IonQ",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-15T19:26:23Z",
+   "first_seen": "2026-12-14T21:42:59Z"
+  },
+  {
+   "id": "2cddc405c17ba49c",
+   "title": "IonQ | IonQ & Notch Compute Partner to Build Utah’s Quantum Hub",
+   "url": "https://ionq.com/news/ionq-and-notch-compute-sign-a-multi-year-multi-product-agreement-to-bring-quantum-computing-networking-and-sensing-to-utah",
+   "summary": "IonQ and Notch Compute announce a strategic investment deploying a 100-qubit Tempo system, QKD security network, optical atomic clock, and training across Utah.",
+   "source": "IonQ",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques",
+    "QKD"
+   ],
+   "date": "2026-12-15T19:26:23Z",
+   "first_seen": "2026-12-07T23:43:39Z"
+  },
+  {
+   "id": "85b5271dd3a03603",
+   "title": "IonQ | IonQ Selected for UK ProQure Program to Build 256-Qubit System",
+   "url": "https://ionq.com/news/ionq-selected-for-uks-proqure-national-quantum-computing-programme-becomes-only-company-with-validation-from-multiple-uk-and-u-s-national-quantum-programs",
+   "summary": "IonQ wins a £12.9M UK ProQure contract to build OCTET, a 256-qubit quantum computer in Oxford for the NQCC, adding to its three DARPA program selections.",
+   "source": "IonQ",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-15T19:26:23Z",
+   "first_seen": "2026-12-05T13:49:46Z"
+  },
+  {
    "id": "f6ae11109e349388",
    "title": "Zapata Quantum Launches Q-Day Clock for Encryption Risk Planning",
    "url": "https://thequantuminsider.com/2026/12/15/zapata-quantum-tool-quantum-threat-timelines/",
@@ -3907,20 +4023,6 @@
    "date": "2026-12-14T22:10:20Z",
    "first_seen": "2026-12-15T15:45:45Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/osfi-expects-firms-to-advance-post-quantum-migration.png"
-  },
-  {
-   "id": "22aeaca95b0132ab",
-   "title": "IonQ | IonQ & UAE Cyber Security Council Partner on Quantum Tech",
-   "url": "https://ionq.com/news/the-uae-cyber-security-council-and-ionq-announce-strategic-collaboration-to-advance-quantum-technologies-in-the-uae",
-   "summary": "The UAE Cyber Security Council and IonQ announce a strategic collaboration to advance quantum-safe security, training, and a Quantum Center of Excellence.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-12-14T21:00:18Z",
-   "first_seen": "2026-12-14T21:42:59Z"
   },
   {
    "id": "7cd59a74f3cd03e1",
@@ -8253,21 +8355,6 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/rhino-bitcoin-sees-value-splendor-labs.jpg"
   },
   {
-   "id": "2cddc405c17ba49c",
-   "title": "IonQ | IonQ & Notch Compute Partner to Build Utah’s Quantum Hub",
-   "url": "https://ionq.com/news/ionq-and-notch-compute-sign-a-multi-year-multi-product-agreement-to-bring-quantum-computing-networking-and-sensing-to-utah",
-   "summary": "IonQ and Notch Compute announce a strategic investment deploying a 100-qubit Tempo system, QKD security network, optical atomic clock, and training across Utah.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques",
-    "QKD"
-   ],
-   "date": "2026-12-07T21:05:02Z",
-   "first_seen": "2026-12-07T23:43:39Z"
-  },
-  {
    "id": "f7b1301674d31fdb",
    "title": "Bitcoin Quantum mainnet planned for Q1 2027, building trusted Quantum says",
    "url": "https://quantumzeitgeist.com/btq-bitcoin-quantum-mainnet-planned-trusted/",
@@ -9921,20 +10008,6 @@
    "date": "2026-12-05T10:10:24Z",
    "first_seen": "2026-12-05T13:49:46Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/AegiqSensorsStudio_7.jpg"
-  },
-  {
-   "id": "85b5271dd3a03603",
-   "title": "IonQ | IonQ Selected for UK ProQure Program to Build 256-Qubit System",
-   "url": "https://ionq.com/news/ionq-selected-for-uks-proqure-national-quantum-computing-programme-becomes-only-company-with-validation-from-multiple-uk-and-u-s-national-quantum-programs",
-   "summary": "IonQ wins a £12.9M UK ProQure contract to build OCTET, a 256-qubit quantum computer in Oxford for the NQCC, adding to its three DARPA program selections.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-12-05T09:00:41Z",
-   "first_seen": "2026-12-05T13:49:46Z"
   },
   {
    "id": "d5d8a38264485f93",
@@ -30917,83 +30990,6 @@
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/post-quantums-algorithm-meets-iso-standard.jpg",
    "lang": "en"
-  },
-  {
-   "id": "0696a760a4efb558",
-   "title": "zerothird GmbH Deploys QKD in Live Finance System",
-   "url": "https://quantumzeitgeist.com/zerothird-gmbh-qkd-live-finance/",
-   "summary": "zerothird GmbH has successfully integrated entanglement-based quantum key distribution, or eQKD, into a live financial system, using a 22km fiber link.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-07-14T17:05:12Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/stocksm-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "4d6c612f29d9998e",
-   "title": "Shahrood University of Technology: Researchers Enhance Quantum Key Distribution with Novel Self-Sifting Protocol",
-   "url": "https://quantumzeitgeist.com/shahrood-university-technology-enhance-quantum-key-distribution/",
-   "summary": "Can secure communication rely on discarding data rather than meticulously protecting every signal? This new protocol achieves precisely that, shifting all key sifting and eavesdropper detection to the receiver after quantum transmission. By eliminating public announcements of control modes and utilising previously discarded rounds, it limits…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-07-13T19:52:00Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/shahrood-university-of-technology-researchers-enhance-quantum-key-distribution-w.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "dcfb76e5f487359d",
-   "title": "Quantum readiness made practical | DigiCert",
-   "url": "https://www.digicert.com/blog/start-your-pqc-journey-with-quantum-central",
-   "summary": "A free preview of DigiCert Quantum Central, a new DigiCert ONE solution that helps organizations discover cryptographic assets, prioritize remediation, and track quantum readiness.",
-   "source": "DigiCert",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-07-13T17:38:50Z",
-   "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "844b7bd238ee15d1",
-   "title": "What Is HNDL? Harvest Now, Decrypt Later, Explained",
-   "url": "https://quantumzeitgeist.com/what-is-harvest-now-decrypt-later/",
-   "summary": "Harvest now, decrypt later is the practice of stealing encrypted data today to unlock it once quantum computers can break current cryptography. This guide explains who is at risk and how the migration to post-quantum encryption works.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-07-12T15:14:12Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/harvest-now-decrypt-later-hndl.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "e9756c5d734f9f13",
-   "title": "liboqs version 0.16.0",
-   "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.16.0",
-   "summary": "The Open Quantum Safe (OQS) project has the goal of developing and prototyping quantum-resistant cryptography. More information on OQS can be found on our website: https://openquantumsafe.org/ and on Github at https://github.com/open-quantum-safe/ . liboqs is an open source C library for quantum-resistant cryptographic algorithms. Details about…",
-   "source": "Open Quantum Safe (liboqs)",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "Normes & politiques"
-   ],
-   "date": "2026-07-09T14:59:09Z",
-   "first_seen": "2026-10-26T09:55:10Z"
   }
  ]
 }
