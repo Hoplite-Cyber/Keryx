@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:23:57Z",
+ "generated_at": "2026-12-23T22:06:05Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 23
+   "kept": 26
   },
   {
    "name": "arXiv quant-ph",
@@ -77,7 +77,7 @@
    "category": "Industrie",
    "ok": true,
    "fetched": 20,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Google Security Blog",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 93
+   "kept": 92
   },
   {
    "name": "The Quantum Insider",
@@ -147,7 +147,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 30,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "The Hacker News",
@@ -364,9 +364,89 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-23T17:23:57Z",
+   "date": "2026-12-23T22:06:05Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "eaeb22c180ef84a9",
+   "title": "I’m Returning as CEO of Cryptosec to Help Organizations Change Their Cryptography in Time",
+   "url": "https://postquantum.com/security-pqc/returning-ceo-cryptosec/",
+   "summary": "Organizations must replace the cryptography in almost everything they run, and few could do it quickly. I'm giving up the CEO job at Applied Quantum, which is still my passion, to lead the company I founded in 2012. The post I’m Returning as CEO of Cryptosec to Help Organizations Change Their Cryptography in Time appeared first on PostQuantum -…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-23T20:17:36Z",
+   "first_seen": "2026-12-23T22:06:05Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/Cryptosec-Marin-1170x746.jpg"
+  },
+  {
+   "id": "96a5064dadf1516d",
+   "title": "IBM chip estimates magnet energies with help from an ordinary computer",
+   "url": "https://quantumzeitgeist.com/s-n-algorithm-adapts-basis-quantum/",
+   "summary": "A new method lets a quantum processor pick out the most useful configurations of a magnet and leaves the rest to an ordinary computer. It worked well for some kinds of magnetic order and poorly for another.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-23T19:54:06Z",
+   "first_seen": "2026-12-23T22:06:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/algorithm-adapts-basis-quantum-systems-ground.png"
+  },
+  {
+   "id": "62931ddf0938099d",
+   "title": "US Lawmakers Tell Financial Firms to Sprint to Post-Quantum Cryptography but Leave Out Crypto-Agility",
+   "url": "https://postquantum.com/security-pqc/us-house-cryptographic-sprint-banks/",
+   "summary": "Leaders of two US House committees want financial firms to move to post-quantum cryptography immediately but set no deadline. They give AI as the reason. A bank that accepts that reason should budget for changing its algorithms more than once. The post US Lawmakers Tell Financial Firms to Sprint to Post-Quantum Cryptography but Leave Out…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-23T19:44:53Z",
+   "first_seen": "2026-12-23T22:06:05Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/US-Congress-Financial-Services-Cryptography-Banks-1170x744.png"
+  },
+  {
+   "id": "5e35f5ec3bc5ddb3",
+   "title": "Data stolen today could be read by quantum computers, CEO warns on CBC",
+   "url": "https://quantumzeitgeist.com/quantum-bridge-ceo-explains-decrypt-later/",
+   "summary": "Attackers can copy encrypted data now and wait for a quantum computer able to read it. Quantum Bridge chief executive Mattia Montagna explained the threat on CBC News Toronto on December 21.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-23T18:49:39Z",
+   "first_seen": "2026-12-23T22:06:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-bridge-ceo-explains-decrypt-later.png"
+  },
+  {
+   "id": "c0883b6444e15153",
+   "title": "MQSC links IBM quantum computers to Qiskit, PennyLane and CUDA-Q",
+   "url": "https://quantumzeitgeist.com/quantum-centric-supercomputing-mqsc-interface-ibm/",
+   "summary": "Munich Quantum Software Company has released an open-source connection that lets developers run circuits from Qiskit, PennyLane and CUDA-Q on IBM quantum computers through one interface. It follows the Quantum Device Management Interface, an emerging open standard for talking to quantum hardware.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-23T18:42:05Z",
+   "first_seen": "2026-12-23T22:06:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/mqsc-interface-ibms-quantum-centric-supercomputing.jpg"
   },
   {
    "id": "75a447df1ff988c5",
@@ -784,6 +864,22 @@
    ],
    "date": "2026-12-23T05:00:00Z",
    "first_seen": "2026-12-23T10:14:44Z"
+  },
+  {
+   "id": "2238d20a7c5d0716",
+   "title": "RaCSS: A Rank-CVE Signature Scheme",
+   "url": "https://eprint.iacr.org/2026/3556",
+   "summary": "The rank metric represents a promising foundation for post-quantum cryptography, presenting smaller public keys than the Hamming metric at comparable signature sizes. We revisit the rank-metric analogue of the CVE (Cayrel-V\\'eron-El Yousfi Alaoui) identification scheme and adapt it into a competitive signature scheme, RaCSS. Starting from a…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-23T00:22:44Z",
+   "first_seen": "2026-12-23T22:06:05Z"
   },
   {
    "id": "3df86a80fe1fcf33",
@@ -2626,6 +2722,21 @@
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-18_23-58.png"
   },
   {
+   "id": "bd488fc257082334",
+   "title": "Australia’s central bank tells payment firms to prepare for quantum",
+   "url": "https://quantumzeitgeist.com/rba-urges-payments-firms-prepare-quantum/",
+   "summary": "Australia’s central bank wants payments firms to move faster on encryption that can withstand quantum computers. It is not planning new rules for now, but says it could step in if the industry falls short.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T17:56:31Z",
+   "first_seen": "2026-12-23T22:06:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/rba-urges-payments-firms-prepare-quantum-scaled.jpeg"
+  },
+  {
    "id": "703fbbb2e439f90c",
    "title": "Accelerating the transition to stronger cryptography",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
@@ -2898,6 +3009,23 @@
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-18_15-35.png"
   },
   {
+   "id": "0aa33651f998fefb",
+   "title": "HPE builds post-quantum security into its server chips",
+   "url": "https://quantumzeitgeist.com/post-quantum-cryptography-hpe-urges-start/",
+   "summary": "Hewlett Packard Enterprise is putting post-quantum cryptography into the silicon of its servers. Its deputy technology chief says companies should start by listing where they use encryption today.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-18T14:15:00Z",
+   "first_seen": "2026-12-23T22:06:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/hpe-urges-firms-start-post-quantum.png"
+  },
+  {
    "id": "5d9c424099eb0337",
    "title": "Germany and France Recommend at Least 384-Bit Elliptic Curves Where Post-Quantum Cryptography Will Take Longer",
    "url": "https://postquantum.com/security-pqc/bsi-384-bit-elliptic-curves/",
@@ -3049,6 +3177,21 @@
    "date": "2026-12-18T09:27:11Z",
    "first_seen": "2026-12-18T13:26:57Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/studiox-deploys-post-quantum-encryption-after-nsa-warning-1.jpg"
+  },
+  {
+   "id": "6e9baea23d87f46f",
+   "title": "Single nanodiamonds can store data and carry their own fingerprint",
+   "url": "https://quantumzeitgeist.com/hku-quantum-memory-university-hong-kong/",
+   "summary": "Researchers have written data into individual nanodiamonds that each have a natural atomic fingerprint. The approach puts storage and protection in the same material, which could make data harder to copy or steal.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-18T08:00:00Z",
+   "first_seen": "2026-12-23T22:06:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/university-hong-kong-quantum-memory.webp"
   },
   {
    "id": "e2a2a7ef0cc06192",
@@ -3811,6 +3954,22 @@
    "first_seen": "2026-12-21T23:16:52Z"
   },
   {
+   "id": "eb076e05f8ee88bb",
+   "title": "Almost a third of tracked websites still lack quantum-safe key exchange",
+   "url": "https://quantumzeitgeist.com/pre-q-quantum-vulnerability-texas-university/",
+   "summary": "A new public tracker checks the same large set of websites every day for two weaknesses that a quantum computer could exploit. Its first week shows that many sites have yet to act and that change is slow.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T07:32:06Z",
+   "first_seen": "2026-12-23T22:06:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/texas-am-university-web-tracker-tests.jpg"
+  },
+  {
    "id": "f4744f842373313b",
    "title": "Beyond Lattices on Embedded Devices: Faster HQC Multiplication on the ARM Cortex-M4",
    "url": "https://eprint.iacr.org/2026/3428",
@@ -4120,6 +4279,37 @@
    "date": "2026-12-17T01:08:00Z",
    "first_seen": "2026-12-17T05:59:09Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/L-R-Gregg-Rowley-and-Simon-Devitt.jpg"
+  },
+  {
+   "id": "1da1db2604158a49",
+   "title": "MoneyGram signs a quantum-resistant transaction on the Stellar network",
+   "url": "https://quantumzeitgeist.com/post-quantum-signatures-crossmint-wallets-stellar/",
+   "summary": "MoneyGram has tested a transaction protected by a quantum-resistant signature on the live Stellar blockchain. The wallet it used can add the new protection without anyone having to move their funds.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-23T22:06:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/crossmint-wallets-support-post-quantum-signatures.png"
+  },
+  {
+   "id": "73734167cd9c233a",
+   "title": "Dell readies its servers for the slow switch to post-quantum encryption",
+   "url": "https://quantumzeitgeist.com/dell-technologies-post-quantum-encryption-servers/",
+   "summary": "Dell’s latest PowerEdge servers check firmware with both today’s signatures and post-quantum ones. Some 17th generation models will need a hardware upgrade kit due on 13 January 2027.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-23T22:06:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/dell-servers-support-phased-transition-post.png"
   },
   {
    "id": "18c42f4983726d3d",
@@ -30795,191 +30985,6 @@
    "date": "2026-09-17T14:42:04Z",
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/oracles-java-27-unlocks-quantum-performance-with-nine.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "5d52156ec4f76de3",
-   "title": "Quantum Secure Encryption Corp. poised for growth as encryption shifts",
-   "url": "https://quantumzeitgeist.com/quantum-encryption-corp-poised-growth/",
-   "summary": "Governments are setting deadlines to migrate from current encryption, vulnerable to advances in quantum computing, to post-quantum cryptography (PQC).",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "QKD"
-   ],
-   "date": "2026-09-17T14:04:40Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-encryption-corp-poised-growth-shifts.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "fbed9eac708fba36",
-   "title": "TU/e PhD work explores quantum encryption beyond key creation",
-   "url": "https://quantumzeitgeist.com/mathematics-computer-quantum-encryption-beyond-key/",
-   "summary": "Arpan Ray’s TU/e PhD work expands quantum cryptography beyond secure key exchange, utilizing continuous-variable quantum systems for practical applications.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique",
-    "QKD"
-   ],
-   "date": "2026-09-17T14:00:59Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/tue-phd-work-quantum-encryption-beyond.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "151609869c5056c4",
-   "title": "QShield ran for 72 hours with post-quantum encryption, zero failures",
-   "url": "https://quantumzeitgeist.com/post-quantum-encryption-qshield-ran-hours/",
-   "summary": "QShield completed a 72-hour run with software-only, asymmetric cryptography, recording zero failures.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-09-17T09:26:49Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/qshield-ran-72-hours-post-quantum.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "be39cedb0b71d876",
-   "title": "Quantum States Imply One-Way Functions, Blocking Route to Microcrypt Security",
-   "url": "https://quantumzeitgeist.com/hamiltonian-phase-states-imply-one-way-functions/",
-   "summary": "Instantiating Microcrypt once seemed possible without relying on conventional computational hardness, a potential shortcut around established cryptographic foundations. However, this work demonstrates that Hamiltonian Phase State assumptions necessitate the existence of one-way functions, effectively disproving that route. Instead, these quantum…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-09-17T08:51:11Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-states-imply-one-way-functions-blocking-route-to-microcrypt-security-scaled.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "f304d4411a3b7cd0",
-   "title": "Why the energy sector must plan for post-quantum cyber security now, WEF, Sep 2026Our CEO and Founder, Dr Ali Kaafarani writes for the World Economic Forum on how the energy sector needs to consider quantum security as energy resilience. And it must plan for post-quantum now.",
-   "url": "https://pqshield.com/why-the-energy-sector-must-plan-for-post-quantum-cyber-security-now-wef-sep-2026/",
-   "summary": "",
-   "source": "PQShield – actualités",
-   "category": "Industrie",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-17T00:00:00Z",
-   "first_seen": "2026-10-19T14:49:59Z",
-   "lang": "en"
-  },
-  {
-   "id": "1ff516a599f329c0",
-   "title": "How We Built a Data Warehouse Using ClickHouse",
-   "url": "https://letsencrypt.org/2026/09/17/clickhouse.html",
-   "summary": "When the scripts that generate the data for letsencrypt.org/stats broke yet again, we decided to retire them rather than repair them. Let’s Encrypt issues six to ten million certificates each day , producing a large volume of logs that keeps growing. It became increasingly time-consuming and difficult to answer questions about our own issuance…",
-   "source": "Let's Encrypt",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-17T00:00:00Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://letsencrypt.org/images/blog/2026.09.17-clickhouse-daily-certificate-issuance.png"
-  },
-  {
-   "id": "816cc6980a0dcd18",
-   "title": "Researchers Map Reversals in Crypto Scheme Rankings with GAUGE",
-   "url": "https://quantumzeitgeist.com/gauge-cryptographic-scheme-ranking-reversals-mapping/",
-   "summary": "A hybrid X25519 + ML-KEM-768 handshake cuts the chance of compromise by twenty times with only a 2. 3 kilobyte increase in size. However, analysis reveals that conventional assessments of cryptography can be misleading; ranking one scheme as safer than another may reverse with just a 4, 5% shift in how memory costs are calculated.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-16T17:31:12Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-map-reversals-in-crypto-scheme-rankings-with-gauge.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "9363e5ac03ca83ab",
-   "title": "XRPL targets 2028 quantum upgrade, with no roadmap yet",
-   "url": "https://quantumzeitgeist.com/xrpl-quantum-upgrade-targets-roadmap/",
-   "summary": "An XRP Ledger contributor proposed a 2028 target for a mainnet transition to post-quantum security, following 2027 testing.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-16T06:26:46Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/xrpl-targets-2028-quantum-upgrade-with-no-roadmap-1.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "5ad875104b9201aa",
-   "title": "Quantum PKI from QNu Labs builds a full platform for post-quantum security",
-   "url": "https://quantumzeitgeist.com/qnu-labs-quantum-pki-post-security/",
-   "summary": "QNu Labs delivers a full-stack platform for post-quantum security, starting with Quantum Entropy—physics-based randomness—and including a Quantum PKI module to address expiring algorithms.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-15T19:31:37Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-pki-qnu-labs-full-platform.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "d72f9299d6f4d0ea",
-   "title": "How to Build Your Own PQC Test Server | DigiCert",
-   "url": "https://www.digicert.com/blog/how-to-build-your-own-pqc-test-server",
-   "summary": "To get started on the post-quantum journey, we’ve created a simple web application that is fully protected by PQC and published it in a GitHub repository.",
-   "source": "DigiCert",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-15T18:32:56Z",
-   "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "57948b35a922f33e",
-   "title": "Software Supply Chain Blind Spots | DigiCert",
-   "url": "https://www.digicert.com/blog/software-supply-chain-blind-spots",
-   "summary": "Software supply chains are under unprecedented pressure—from dependency risk and regulatory scrutiny to the coming impact of post-quantum cryptography (PQC).",
-   "source": "DigiCert",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-15T18:24:08Z",
-   "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "e710659111257d4a",
-   "title": "Oracle’s Java 27 boosts TLS 1.3 with quantum-resistant hybrid key exchange.",
-   "url": "https://quantumzeitgeist.com/quantum-resistant-key-exchange-oracles-java/",
-   "summary": "Java 27 boosts TLS 1.3 with hybrid key exchange, advancing post-quantum cryptography capabilities for more secure communications.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-15T15:55:22Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/oracles-java-27-boosts-tls-13.jpg",
    "lang": "en"
   }
  ]
