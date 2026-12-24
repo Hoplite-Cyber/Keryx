@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:06:05Z",
+ "generated_at": "2026-12-24T02:26:48Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 26
+   "kept": 25
   },
   {
    "name": "arXiv quant-ph",
@@ -327,7 +327,7 @@
    "name": "IETF – blog",
    "category": "Officiel",
    "ok": true,
-   "fetched": 612,
+   "fetched": 613,
    "kept": 5
   },
   {
@@ -364,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-23T22:06:05Z",
+   "date": "2026-12-24T02:26:48Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -372,13 +372,13 @@
    "id": "eaeb22c180ef84a9",
    "title": "I’m Returning as CEO of Cryptosec to Help Organizations Change Their Cryptography in Time",
    "url": "https://postquantum.com/security-pqc/returning-ceo-cryptosec/",
-   "summary": "Organizations must replace the cryptography in almost everything they run, and few could do it quickly. I'm giving up the CEO job at Applied Quantum, which is still my passion, to lead the company I founded in 2012. The post I’m Returning as CEO of Cryptosec to Help Organizations Change Their Cryptography in Time appeared first on PostQuantum -…",
+   "summary": "Organizations must replace the cryptography in almost everything they run, and few could do it quickly. I'm going back to the company I founded in 2012 to work on that. The post I’m Returning as CEO of Cryptosec to Help Organizations Change Their Cryptography in Time appeared first on PostQuantum - Quantum Computing, Quantum Security, PQC .",
    "source": "Post-Quantum.com",
    "category": "Presse spécialisée",
    "lang": "en",
    "themes": [
-    "Menace quantique",
     "PQC",
+    "Menace quantique",
     "Ordinateurs quantiques"
    ],
    "date": "2026-12-23T20:17:36Z",
@@ -18016,14 +18016,13 @@
    "id": "6e48ae61f3817afb",
    "title": "Pretzel: Compact Lattice Signatures from Module-LWE and Module-SIS",
    "url": "https://eprint.iacr.org/2026/2970",
-   "summary": "We present Pretzel, a lattice-based signature scheme in the style of ML-DSA. Across parameter sets targeting NIST security categories 2, 3, and 5, its signatures are 52-59% smaller than ML-DSA's, it signs and verifies faster in all three categories, and its quantum security proof needs fewer assumptions. Across all three parameter sets, Pretzel…",
+   "summary": "We present Pretzel, a lattice-based signature scheme in the style of ML-DSA. Across parameter sets targeting NIST security categories 2, 3, and 5, its signatures are 53–61% smaller than ML-DSA's, its public keys are smaller at every category, and on Apple silicon (M3 Max) our implementation is faster than AWS-LC's ML-DSA in all three operations…",
    "source": "IACR ePrint",
    "category": "Recherche",
    "lang": "en",
    "themes": [
     "PQC",
-    "QKD",
-    "Normes & politiques"
+    "QKD"
    ],
    "date": "2026-11-21T00:32:21Z",
    "first_seen": "2026-11-23T03:11:27Z"
