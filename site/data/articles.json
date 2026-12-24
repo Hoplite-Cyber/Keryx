@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:34:05Z",
+ "generated_at": "2026-12-24T21:26:36Z",
  "count": 2000,
  "sources": [
   {
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 91
+   "kept": 89
   },
   {
    "name": "The Quantum Insider",
@@ -249,8 +249,9 @@
   {
    "name": "Nature – information quantique",
    "category": "Recherche",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
+   "ok": true,
+   "fetched": 30,
+   "kept": 3
   },
   {
    "name": "IBM Research",
@@ -363,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-24T16:34:05Z",
+   "date": "2026-12-24T21:26:36Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
