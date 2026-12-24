@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:13:33Z",
+ "generated_at": "2026-12-24T16:34:05Z",
  "count": 2000,
  "sources": [
   {
@@ -112,14 +112,14 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 92
+   "kept": 91
   },
   {
    "name": "The Quantum Insider",
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "ETSI – actualités",
@@ -140,7 +140,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Phys.org – physique quantique",
@@ -249,9 +249,8 @@
   {
    "name": "Nature – information quantique",
    "category": "Recherche",
-   "ok": true,
-   "fetched": 30,
-   "kept": 3
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
   },
   {
    "name": "IBM Research",
@@ -293,7 +292,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Futura Sciences",
@@ -313,7 +312,7 @@
    "name": "DigiCert",
    "category": "Industrie",
    "ok": true,
-   "fetched": 800,
+   "fetched": 799,
    "kept": 45
   },
   {
@@ -364,9 +363,84 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-24T09:13:33Z",
+   "date": "2026-12-24T16:34:05Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "4c0d62e809b0c4f9",
+   "title": "Anthropic’s 222 Cryptography Research Results",
+   "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+   "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down…",
+   "source": "Schneier on Security",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques",
+    "PQC"
+   ],
+   "date": "2026-12-24T12:07:47Z",
+   "first_seen": "2026-12-24T16:34:05Z"
+  },
+  {
+   "id": "41b9b57d4ae336d5",
+   "title": "The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It",
+   "url": "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it/",
+   "summary": "By Domenico Vicinanza, Associate Professor of Intelligent Systems and Data Science, Anglia Ruskin University For The Conversation In the last three decades, the internet has transformed daily life across the globe. Email and video calls have made it easy to connect with friends, family and work contacts wherever they are, ending the need for…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-24T11:41:40Z",
+   "first_seen": "2026-12-24T16:34:05Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/qy-xlcf9zs4.jpg"
+  },
+  {
+   "id": "7c15e4b05bfa1681",
+   "title": "Chinese 37-qubit ion trap computer goes on sale in Japan",
+   "url": "https://quantumzeitgeist.com/ion-trap-kokyo-sales-huayi-quantum/",
+   "summary": "Japanese distributor Kokyo has begun selling the HYQ-A37, a 37-qubit ion trap quantum computer made by China's Huayi Quantum. Kokyo says it is the only company in Japan handling the maker's products.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-24T10:06:25Z",
+   "first_seen": "2026-12-24T16:34:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/kokyo-sales-huayi-quantums-ion-trap.jpeg"
+  },
+  {
+   "id": "d5c93439ef62dbf5",
+   "title": "Quantum networks could share randomness from a single entangled pair",
+   "url": "https://quantumzeitgeist.com/quantum-networks-single-entangled-pair-randomness-sharing/",
+   "summary": "Separate quantum computers could produce randomness that looks shared across a whole network after starting with only a little entanglement. In some cases connected parties need just one entangled pair between them.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-24T09:55:57Z",
+   "first_seen": "2026-12-24T16:34:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-networks-may-need-only-one-entangled-pair-to-share-randomness.png"
+  },
+  {
+   "id": "616c3bb96982234f",
+   "title": "Statistical alarm could spot eavesdroppers on quantum key links",
+   "url": "https://quantumzeitgeist.com/quantum-key-distribution-statistical-intrusion-detection-method/",
+   "summary": "A statistical method could flag intruders on quantum key distribution links by comparing new data with a trusted baseline. It also controls the rate of false alarms across a whole network.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-24T09:55:21Z",
+   "first_seen": "2026-12-24T16:34:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/statistical-test-could-reveal-hidden-attacks-on-quantum-key-distribution-links.png"
   },
   {
    "id": "1d2b75444dd25271",
@@ -2057,6 +2131,39 @@
    "first_seen": "2026-12-22T11:18:19Z"
   },
   {
+   "id": "e94de83880b556ae",
+   "title": "Amazon switches on quantum-safe encryption for its email service",
+   "url": "https://quantumzeitgeist.com/aws-simple-email-service-hybrid-post/",
+   "summary": "Amazon Simple Email Service now supports hybrid post-quantum encryption on its endpoints, with no changes needed to code or settings. It covers sending, receiving and managing email in every region where the service is offered.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-24T16:34:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/amazon-switches-on-quantum-safe-encryption-for-its-scaled.jpg"
+  },
+  {
+   "id": "9f682ae340b57dce",
+   "title": "Twilio brings forward its move to post-quantum encryption",
+   "url": "https://quantumzeitgeist.com/post-quantum-encryption-twilio-speeds-advisory/",
+   "summary": "Twilio plans to extend post-quantum key exchange to all of its public endpoints by the end of the first quarter of 2027. It sped up the plan after the US National Security Agency urged organisations to move faster.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-24T16:34:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/twilio-speeds-up-post-quantum-encryption.jpg"
+  },
+  {
    "id": "94c846e31ff3d5cc",
    "title": "Post-quantum encryption is ready to use, says a researcher who helped shape it",
    "url": "https://quantumzeitgeist.com/nist-michigan-expert-university-explains-post/",
@@ -2813,6 +2920,22 @@
    "first_seen": "2026-12-22T11:18:19Z"
   },
   {
+   "id": "648c498b10d5b48b",
+   "title": "US security buyers must insist on quantum-safe encryption from 1 January",
+   "url": "https://quantumzeitgeist.com/cnsa-2-0-locks-data-sender/",
+   "summary": "New technology bought for US National Security Systems must support quantum-safe encryption from 1 January 2027. Older equipment that cannot do so is due to be phased out by the end of 2030.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-19T00:00:00Z",
+   "first_seen": "2026-12-24T16:34:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/cnsa-20-locks-data-sender.png"
+  },
+  {
    "id": "0c1cceef7bb4e367",
    "title": "Compact Adaptively-Secure Two-Round Lattice-based Threshold Signatures",
    "url": "https://eprint.iacr.org/2026/3469",
@@ -3270,8 +3393,8 @@
    "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
    "summary": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes elliptiques et des clés RSA de 3 072 bits minimum. Cette mesure transitoire doit accompagner l'accélération de la migration vers la cryptographie…",
-   "source": "Le Monde Informatique – quantique",
-   "category": "Presse spécialisée",
+   "source": "Le Monde Informatique – sécurité",
+   "category": "Actualité cyber",
    "lang": "fr",
    "themes": [
     "PQC",
@@ -3623,6 +3746,23 @@
    "date": "2026-12-18T00:00:00Z",
    "first_seen": "2026-12-20T14:19:04Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/microsoft-quantum-safe-transition-end-2027.webp"
+  },
+  {
+   "id": "b1260f99d1c17648",
+   "title": "Luxquanta urges pairing quantum keys with post-quantum encryption",
+   "url": "https://quantumzeitgeist.com/quantum-resistant-encryption-nist-targets-rsa/",
+   "summary": "Quantum security company Luxquanta has published a guide arguing that organisations should combine quantum key distribution with post-quantum cryptography. It follows December reports from AI labs of weaknesses in some of the encryption that protects the internet.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-24T16:34:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nist-targets-2035-rsa-ecc-quantum.png"
   },
   {
    "id": "fff058c80332bd6b",
@@ -30833,145 +30973,6 @@
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/aviatrix-offers-five-free-post-quantum-policies-for.jpg",
    "lang": "en"
-  },
-  {
-   "id": "077857553b948308",
-   "title": "Babcock and Arqit secure data transfer over a quantum-safe network",
-   "url": "https://quantumzeitgeist.com/quantum-safe-network-babcock-arqit-data/",
-   "summary": "Babcock & Arqit securely transferred data at DVD 2026, demonstrating resilient communications against future quantum-enabled threats.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-22T15:00:37Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/babcock-and-arqit-secure-data-transfer-over-a.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "6450bda7e5175701",
-   "title": "For the first time, scientists watch sound jump between quantum states",
-   "url": "https://www.sciencedaily.com/releases/2026/09/260921081054.htm",
-   "summary": "Stanford researchers have recorded the first real-time quantum jumps of sound, watching single phonons abruptly vanish from one energy state to another. The breakthrough could open new paths for quantum computing, error correction, highly sensitive biological sensors, and next-generation sound-based devices.",
-   "source": "ScienceDaily – informatique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-09-22T13:17:20Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "839748400f292188",
-   "title": "Sectigo turns quantum awareness into action",
-   "url": "https://quantumzeitgeist.com/sectigo-turns-quantum-awareness-action/",
-   "summary": "Sectigo Quantum Ready helps organizations move beyond awareness & address the operational challenges of post-quantum cryptography.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-22T08:06:25Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/sectigo-turns-quantum-awareness-into-action.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "499c9c2bd8e93e53",
-   "title": "Researchers Secure Quantum Cryptography to Distances over 70km",
-   "url": "https://quantumzeitgeist.com/continuous-variable-qkd-secures-distances-over-70km/",
-   "summary": "For over twenty years, dependable quantum encryption at distances exceeding seventy kilometres has remained largely theoretical with discrete modulated continuous variable schemes. Now, a complete security proof against realistic ‘coherent’ attacks unlocks that potential, bridging a critical divide between laboratory demonstrations and real-world…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique",
-    "QKD"
-   ],
-   "date": "2026-09-21T18:47:00Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-secure-quantum-cryptography-to-distances-over-70km-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "79e9f5bef94f1807",
-   "title": "Multi-Reprogramming with Quantum Advice in the Quantum Random Oracle Model",
-   "url": "https://eprint.iacr.org/2026/2140",
-   "summary": "Adaptive reprogramming is a central tool for proving security in the quantum random oracle model (QROM). Recently, it has been extended by Huang et al. (TCC 2026) to the setting when an $L$-bit oracle-dependent advice is present. However, the existing result is restricted to a classical advice, suffers a non-tight cubic-root loss, and addresses…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-21T14:38:46Z",
-   "first_seen": "2026-12-20T01:57:58Z"
-  },
-  {
-   "id": "34c4d21f586d913a",
-   "title": "QNu Labs Maps National Cryptographic Sovereignty Capabilities",
-   "url": "https://quantumzeitgeist.com/post-quantum-cryptography-national-sovereignty-capability-mapping/",
-   "summary": "For the first time, national cryptographic sovereignty can be measured alongside preparedness for post-quantum cryptography. Applying this new capability model reveals just twenty countries currently meet criteria for establishing genuinely quantum-safe capacity, fifteen as ‘full-stack makers’ and five focused on research. This assessment moves…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "QKD"
-   ],
-   "date": "2026-09-21T12:22:00Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/qnu-labs-maps-national-cryptographic-sovereignty-capabilities.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "42e6f4497f3581ea",
-   "title": "Do PQC Certificates Require Quantum-Safe HSMs? | DigiCert",
-   "url": "https://www.digicert.com/blog/do-pqc-certificates-require-quantum-safe-hsms",
-   "summary": "In this article, we look at two options for post-quantum HSMs: deploying a new fleet of quantum-safe HSMs or using current HSMs that are upgraded to perform PQC operations.",
-   "source": "DigiCert",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-21T11:58:38Z",
-   "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "62731def3ae75f61",
-   "title": "NIST advances post-quantum signature algorithms | DigiCert",
-   "url": "https://www.digicert.com/blog/nist-advances-post-quantum-signature-algorithms",
-   "summary": "NIST recently announced a third round of competition for post-quantum digital signature algorithms. The agency continues to evaluate additional candidates.",
-   "source": "DigiCert",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-09-21T11:55:07Z",
-   "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "9bf609b31868629c",
-   "title": "A field guide to post-quantum cryptography migration | DigiCert",
-   "url": "https://www.digicert.com/blog/field-guide-to-pqc-migration",
-   "summary": "RFC 9958, Post-Quantum Cryptography for Engineers. It’s not a math paper, and it’s not a marketing deck. It’s a field guide for engineers who have to build, migrate, and ship.",
-   "source": "DigiCert",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-21T11:54:13Z",
-   "first_seen": "2026-10-26T09:55:10Z"
   }
  ]
 }
