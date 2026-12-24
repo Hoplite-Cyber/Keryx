@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:26:48Z",
+ "generated_at": "2026-12-24T09:13:33Z",
  "count": 2000,
  "sources": [
   {
@@ -56,21 +56,21 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 25
+   "kept": 23
   },
   {
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 240,
-   "kept": 9
+   "fetched": 190,
+   "kept": 10
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 85,
-   "kept": 6
+   "fetched": 72,
+   "kept": 5
   },
   {
    "name": "Cloudflare Blog",
@@ -364,9 +364,210 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-24T02:26:48Z",
+   "date": "2026-12-24T09:13:33Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "1d2b75444dd25271",
+   "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
+   "url": "https://arxiv.org/abs/2612.37740",
+   "summary": "We prove that any quantum algorithm making $T$ queries to a uniformly random function $H:[N]\\rightarrow[N]$ and using $S$ qubits of workspace finds a collision with probability at most $O(T^{5/2}S/N)$. From a standard reduction, this also gives a quantum time-space lower bound of $T^{5/2}S=\\Omega(M^2)$ for solving the element distinctness search…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-23T10:14:44Z"
+  },
+  {
+   "id": "364d11572a88e94e",
+   "title": "Classical Verification of Quantum Computation without Structure",
+   "url": "https://arxiv.org/abs/2612.25138",
+   "summary": "We show that a public random oracle alone suffices for classical verification of quantum computation. An untrusted quantum prover sends one classical string that anyone can check. Prior single-prover classical-verifier protocols without quantum setup rely on structured assumptions such as learning with errors, or on homomorphic encryption and…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-16T07:29:38Z"
+  },
+  {
+   "id": "5e28d3a0ca1fc0c5",
+   "title": "Statistical intrusion detection in quantum key distribution through calibrated tests of channel integrity",
+   "url": "https://arxiv.org/abs/2612.37764",
+   "summary": "An intruder can disturb the quantum correlations used for key generation while the receivers continue to register detections at the expected rate. We present a statistical method for detecting such intrusions in quantum key distribution (QKD) links. An initial calibration under trusted conditions establishes the expected measurement statistics of…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-24T09:13:33Z"
+  },
+  {
+   "id": "abea2577bf942d79",
+   "title": "Bell's Inequalities: From Curiosity to Security",
+   "url": "https://arxiv.org/abs/2612.38534",
+   "summary": "These lecture notes weave together two narratives. The first is curiosity-driven research into the nature of randomness in quantum theory: Bell inequalities, the CHSH game, Tsirelson's bound, and what experimental violations tell us about local realism. The second is the age-old desire to protect information and to design a perfect cipher: how to…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-24T09:13:33Z"
+  },
+  {
+   "id": "7705b2ff336932ed",
+   "title": "Digital Adiabatic Doping of the Fermi-Hubbard Model",
+   "url": "https://arxiv.org/abs/2612.38802",
+   "summary": "Preparing low-entropy states of the doped Fermi-Hubbard model remains a longstanding challenge, hindering access to the competing orders relevant to high-$T_c$ cuprates. Digital quantum simulation offers a programmable and potentially fault-tolerant path into this low-energy regime. Here, using the Derby-Klassen compact encoding, we develop a…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-24T09:13:33Z"
+  },
+  {
+   "id": "e099c3f013c42a84",
+   "title": "Finite-key modeling of satellite-to-ground decoy-state BB84 protocol with a nonideal passive receiver",
+   "url": "https://arxiv.org/abs/2612.39500",
+   "summary": "We model the finite-key performance of three-intensity, polarization-encoded decoy-state BB84 over a satellite-to-ground optical downlink with a passive receiver. The simulation combines time-dependent link loss, timing-gate acceptance, and detector noise to generate click statistics for four threshold detectors. It models basis-routing imbalance…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-24T09:13:33Z"
+  },
+  {
+   "id": "405a2a3290a794f6",
+   "title": "Where does the charge go? Encrypted quantum cloning under a conservation law",
+   "url": "https://arxiv.org/abs/2612.39675",
+   "summary": "Encrypted quantum cloning distributes an unknown qubit among several encrypted signals, each recoverable with a shared key. We ask what quantum confidentiality costs when the encoder must respect a conservation law and so be covariant under a $U(1)$ symmetry with a transversal charge, and answer it by following where the logical charge goes. A…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-24T09:13:33Z"
+  },
+  {
+   "id": "9093eb10c9a99a19",
+   "title": "$\\mathsf{MA}^{\\mathrm{cc}}$ Round Hierarchy Theorems",
+   "url": "https://arxiv.org/abs/2612.37884",
+   "summary": "We establish a strict round hierarchy for Merlin--Arthur communication complexity, resolving a question of Klauck and Podder for promise problems. For every fixed $r\\geq 1$, we construct an explicit two-party promise problem of total input length $N$ that admits a public-coin randomized protocol with $r+1$ messages, $O_r(\\log N)$ bits of…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-24T09:13:33Z"
+  },
+  {
+   "id": "76698e0114893264",
+   "title": "High-dimensional quantum key distribution rates for multiple measurement bases",
+   "url": "https://arxiv.org/abs/2501.05890",
+   "summary": "We investigate high-dimensional encoding in a BBM92-like quantum key distribution protocol that uses multiple mutually unbiased bases (MUBs). For prime dimension $d$, we derive and optimize an achievable asymptotic Devetak-Winter rate for every number $2\\leq m\\leq d+1$ of MUBs and give fully analytic expressions for $m=d+1$. We then derive…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-24T09:13:33Z"
+  },
+  {
+   "id": "94b5b49fdb87014c",
+   "title": "A Brief Introduction to Quantum Query Complexity",
+   "url": "https://arxiv.org/abs/2508.08852",
+   "summary": "Quantum query complexity is a fundamental model for analyzing the computational power of quantum algorithms. It has played a key role in characterizing quantum speedups, from early breakthroughs such as Grover's and Simon's algorithms to more recent developments in quantum cryptography and complexity theory. This document provides a structured…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-24T09:13:33Z"
+  },
+  {
+   "id": "b460c3ad9d010d39",
+   "title": "LaWMTS: Non-Interactive Lattice Stake Certificates with Verifier-Chosen Thresholds",
+   "url": "https://arxiv.org/abs/2612.38191",
+   "summary": "Proof-of-stake consensus needs a certificate that validators holding a given fraction of the stake signed a block. A post-quantum replacement for aggregate BLS should let validators sign without interaction, count stake as weight, let the verifier choose the threshold, and be checkable against a short commitment to the validator registry. Lattice…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-24T09:13:33Z"
+  },
+  {
+   "id": "febd7b58f891fd7e",
+   "title": "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access",
+   "url": "https://arxiv.org/abs/2612.38273",
+   "summary": "Bitcoin's transition to post-quantum (PQ) signatures can expose coins during coexistence and strand owners when older spending paths retire. We define six consensus states with separate authorisation and continued-access conditions. In Tamarin models, a hybrid spend can disclose a curve key that still unlocks a live curve-only leaf, including in…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-24T09:13:33Z"
+  },
+  {
+   "id": "2dda477aa0123b6f",
+   "title": "Adaptive Extraction Window Length for Quantum Random Number Generators under Non-Stationary Min-Entropy",
+   "url": "https://arxiv.org/abs/2612.38484",
+   "summary": "In a quantum random number generator, a fixed-window method keeps the observation and extraction window sizes constant even when the entropy source's statistical properties change. If the source's min-entropy per bit decreases, the observation-window estimate can exceed the true value for the current extraction window, potentially leading to an…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-24T09:13:33Z"
+  },
+  {
+   "id": "355b5ad9a5973c18",
+   "title": "Measuring Post-Quantum TLS Deployment Across UK Internet Sectors",
+   "url": "https://arxiv.org/abs/2608.02147",
+   "summary": "Post-quantum cryptography (PQC) is increasingly important for long-term security of Internet-facing infrastructure. However, publicly observable PQC support does not necessarily indicate an organisation's overall migration readiness. We measure observable PQC key-exchange support across HTTPS and SMTP STARTTLS services associated with 4,665 UK…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-24T05:00:00Z",
+   "first_seen": "2026-12-24T09:13:33Z"
   },
   {
    "id": "eaeb22c180ef84a9",
@@ -772,20 +973,6 @@
    "lang": "en",
    "themes": [
     "QKD"
-   ],
-   "date": "2026-12-23T05:00:00Z",
-   "first_seen": "2026-12-23T10:14:44Z"
-  },
-  {
-   "id": "1d2b75444dd25271",
-   "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
-   "url": "https://arxiv.org/abs/2612.37740",
-   "summary": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\). From a standard reduction, this also gives a quantum time-space lower bound of \\(T^{5/2}S=\\Omega(M^2)\\) for solving element distinctness with…",
-   "source": "arXiv cs.CR",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "Menace quantique"
    ],
    "date": "2026-12-23T05:00:00Z",
    "first_seen": "2026-12-23T10:14:44Z"
@@ -4905,21 +5092,6 @@
    "category": "Recherche",
    "lang": "en",
    "themes": [
-    "QKD"
-   ],
-   "date": "2026-12-16T05:00:00Z",
-   "first_seen": "2026-12-16T07:29:38Z"
-  },
-  {
-   "id": "364d11572a88e94e",
-   "title": "Classical Verification of Quantum Computation without Structure",
-   "url": "https://arxiv.org/abs/2612.25138",
-   "summary": "We show that a public random oracle alone suffices for classical verification of quantum computation. An untrusted quantum prover sends a single classical string that anyone can check. To our knowledge, prior single-prover protocols with a classical verifier and no quantum setup rely on structured assumptions such as learning with errors, or…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "Menace quantique",
     "QKD"
    ],
    "date": "2026-12-16T05:00:00Z",
@@ -30800,191 +30972,6 @@
    ],
    "date": "2026-09-21T11:54:13Z",
    "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "466c93a0e9fbca5e",
-   "title": "EO 14412: What the federal PQC mandate means for you | DigiCert",
-   "url": "https://www.digicert.com/blog/what-the-federal-pqc-mandate-means-for-you",
-   "summary": "The United States government has now put a timeline on post-quantum cryptography (PQC). Executive Order 14412 establishes deadlines for migrating critical systems.",
-   "source": "DigiCert",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-21T11:49:52Z",
-   "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "ffc6c42a80cb54d2",
-   "title": "DigiCert’s 2029 post-quantum infrastructure migration plan | DigiCert",
-   "url": "https://www.digicert.com/blog/digicert-post-quantum-infrastructure-migration-plan",
-   "summary": "At DigiCert, our goal is to complete our core post-quantum infrastructure migration by 2029. That work includes confidentiality and authentication systems.",
-   "source": "DigiCert",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-21T11:46:55Z",
-   "first_seen": "2026-10-26T09:55:10Z"
-  },
-  {
-   "id": "a30e4e14504a8634",
-   "title": "Provable dual attack on LWE via lattice projection",
-   "url": "https://eprint.iacr.org/2026/2117",
-   "summary": "The Learning with Errors (LWE) problem is a cornerstone of post-quantum cryptography, and the dual attack is a central tool for evaluating its concrete hardness. In provable dual attacks, the computational cost is dominated by two main components: discrete Gaussian sampling and the guessing procedure. In this paper, we improve the efficiency of…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-20T01:17:19Z",
-   "first_seen": "2026-11-20T12:59:30Z"
-  },
-  {
-   "id": "6d0c6f76222f18e9",
-   "title": "Succinct Arguments for QMA in the Quantum Random Oracle Model",
-   "url": "https://eprint.iacr.org/2026/2099",
-   "summary": "Succinct arguments are a fundamental cryptographic primitive for verifying computational claims with small communication. In the classical setting, succinct arguments for NP can be constructed from unstructured hardness alone (e.g., hash functions) by compiling probabilistically checkable proofs (PCPs) or interactive oracle proofs (IOPs) for NP…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "Menace quantique",
-    "QKD"
-   ],
-   "date": "2026-09-18T20:18:35Z",
-   "first_seen": "2026-11-20T12:59:30Z"
-  },
-  {
-   "id": "0e49aa2de10e099a",
-   "title": "Researchers Secure Healthcare Data Using Quantum Networks over Fibre",
-   "url": "https://quantumzeitgeist.com/quantum-networks-fibre-healthcare-data-security/",
-   "summary": "For twenty-two consecutive days, secure data flowed between a German hospital and rural clinic using only existing fibre optic cables, a feat previously hampered by unstable connections and complex key management. This network uniquely combines quantum encryption with standard VPN technology, bypassing costly infrastructure overhauls to protect…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-09-18T19:00:00Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-secure-healthcare-data-using-quantum-networks-over-fibre.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "c94cc0f81e6554f9",
-   "title": "QCi tackles quantum security hurdles at ECOC 2026 exhibition",
-   "url": "https://quantumzeitgeist.com/quantum-security-hurdles-qci-tackles/",
-   "summary": "QCi will exhibit at ECOC 2026, September 21–23, showcasing a platform addressing limitations of traditional Quantum Key Distribution systems, like scalability and cost.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-09-18T15:44:07Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/qci-tackles-quantum-security-hurdles-ecoc.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "94f99d8d576c1705",
-   "title": "University of Waterloo builds on prepare-and-measure QKD",
-   "url": "https://quantumzeitgeist.com/quantum-key-distribution-flawed-device-security/",
-   "summary": "Security proofs for quantum communication now account for devices functioning *imperfectly* and uncertainty about how they do so, unlike previous methods limited to perfectly characterised equipment. This advance establishes a new framework combining ‘source’ and ‘squashing’ maps to secure prepare-and-measure QKD protocols like decoy-state BB84…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-09-18T09:46:39Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/waterloo-team-secures-quantum-keys-despite-flawed-devices-3.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "507669029f69e331",
-   "title": "WEF urges energy sector to prepare for quantum threats",
-   "url": "https://quantumzeitgeist.com/white-house-quantum-threats-wef-urges/",
-   "summary": "The World Economic Forum warns the energy sector faces growing cybersecurity risks, particularly from vulnerabilities exposed by post-quantum cryptography advances.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-18T09:24:40Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/wef-urges-energy-sector-prepare-quantum-scaled.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "6bf6bd3cf6706be2",
-   "title": "BTQ Technologies builds a quantum key that vanishes after one use",
-   "url": "https://quantumzeitgeist.com/btq-technologies-quantum-key-vanishes/",
-   "summary": "BTQ Technologies recently detailed a quantum algorithm for one-shot signatures, a new cryptographic primitive with single-use security.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-09-18T09:15:40Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/btq-technologies-builds-a-quantum-key-that-vanishes.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "6c28d8f395b59ca6",
-   "title": "Practical Group Signatures from Tag-Based NTRU Sampler",
-   "url": "https://eprint.iacr.org/2026/2077",
-   "summary": "The post-quantum migration for key agreements and signatures being well underway, the focus naturally shifts to other properties and primitives that still lack efficient solutions. One such area is that of privacy-enhanced primitives, with a growing number of post-quantum constructions. Among the most fundamental are group signatures, which…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-18T07:23:51Z",
-   "first_seen": "2026-12-02T10:40:59Z"
-  },
-  {
-   "id": "e5f8ea8157ceec57",
-   "title": "QSE warns stored satellite data could be decrypted by future quantum computers",
-   "url": "https://quantumzeitgeist.com/qse-warns-stored-satellite-data/",
-   "summary": "Quantum Secure Encryption Corp. (QSE) highlights that data captured from today’s satellites could be decrypted, as current encryption won’t last their 2040s lifecycles.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique",
-    "PQC"
-   ],
-   "date": "2026-09-17T14:58:40Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/qse-warns-stored-satellite-data-decrypted.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "a50e9d60e3735443",
-   "title": "Oracle’s Java 27 unlocks quantum performance with nine JDK enhancements",
-   "url": "https://quantumzeitgeist.com/oracles-java-unlocks-quantum-performance/",
-   "summary": "Oracle’s Java 27 release delivers nine JDK enhancements, boosting performance and strengthening post-quantum cryptography with TLS 1.3.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-17T14:42:04Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/oracles-java-27-unlocks-quantum-performance-with-nine.jpg",
-   "lang": "en"
   }
  ]
 }
