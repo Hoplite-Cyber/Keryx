@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:46:34Z",
+ "generated_at": "2026-12-25T20:54:34Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 27
+   "kept": 28
   },
   {
    "name": "arXiv quant-ph",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 89
+   "kept": 91
   },
   {
    "name": "The Quantum Insider",
@@ -363,9 +363,44 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-25T15:46:34Z",
+   "date": "2026-12-25T20:54:34Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "96d0a0765093bae7",
+   "title": "EU lawmakers want faster quantum-safe move after OpenAI and Anthropic findings",
+   "url": "https://quantumzeitgeist.com/eu-parliament-post-quantum-openai-anthropic/",
+   "summary": "Members of the European Parliament have pressed for a faster move to post-quantum cryptography after OpenAI and Anthropic announced that they had found mathematical weaknesses in cryptographic systems. Both companies said the findings pose no immediate threat, and some experts say existing deadlines are still adequate if governments meet them.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-25T16:27:58Z",
+   "first_seen": "2026-12-25T20:54:34Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/anthropic-openai-quantum-flaws-existing-cryptography.jpg"
+  },
+  {
+   "id": "ac670ce9cb9bb3be",
+   "title": "Fujitsu sets 2029 target for post-quantum cryptography across its products",
+   "url": "https://quantumzeitgeist.com/fujitsu-post-quantum-cryptography-2029-roadmap/",
+   "summary": "Fujitsu has published a roadmap for moving its major products, services and internal systems to post-quantum cryptography, the new generation of encryption designed to resist attack by quantum computers. Protected communications come first in fiscal 2027, followed by stored data by fiscal 2028 and digital certificates by the end of 2029.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-25T16:27:11Z",
+   "first_seen": "2026-12-25T20:54:34Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/fujitsu-maps-out-post-quantum-cryptography.png"
   },
   {
    "id": "c76cfef6fd9d6a2e",
@@ -3318,6 +3353,22 @@
    "date": "2026-12-19T00:00:00Z",
    "first_seen": "2026-12-24T16:34:05Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/cnsa-20-locks-data-sender.png"
+  },
+  {
+   "id": "73deacc4f0ab5523",
+   "title": "Nearly half of Gulf bank websites have quantum-safe encryption, often by default",
+   "url": "https://quantumzeitgeist.com/gulf-bank-websites-post-quantum-encryption-default/",
+   "summary": "A test of 46 large Gulf banks by the security company QuantumGenie found that 22 of their public websites already use post-quantum encryption. On 19 of those the protection comes from the network service in front of the site, which turns it on by default, and the test did not cover online banking or internal systems.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-12-19T00:00:00Z",
+   "first_seen": "2026-12-25T20:54:34Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/kpmg-data-informs-quantumgenie-gcc-bank.jpg"
   },
   {
    "id": "0c1cceef7bb4e367",
@@ -30908,54 +30959,6 @@
    ],
    "date": "2026-10-01T00:32:08Z",
    "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "73c161e046b16328",
-   "title": "Researchers Map Path to Software Data Segregation",
-   "url": "https://quantumzeitgeist.com/voice-communication-systems-software-data-segregation-path/",
-   "summary": "Previously reliant on physically isolated systems, dependable voice communications are now consolidating complex technologies into scalable software architectures. This System of Knowledge assesses Software-Defined Networking, Network Slicing, Separation Kernels, Cross-Domain Solutions and Post-Quantum Cryptography in next-generation…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-30T11:34:00Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-map-path-to-software-data-segregation-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "00ba9c0e561cd1b2",
-   "title": "France deploys a quantum key distribution network",
-   "url": "https://quantumzeitgeist.com/cote-dazur-france-deployment-quantum-key/",
-   "summary": "Researchers in France have deployed a quantum key distribution network, expanding reach and user capacity.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-09-30T10:04:02Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/france-quantum-key-distribution-network-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "d75293a4ce3432fc",
-   "title": "LuxQuanta builds quantum keys on existing fiber networks",
-   "url": "https://quantumzeitgeist.com/luxquanta-quantum-keys-existing-fiber/",
-   "summary": "Luxquanta designs systems for quantum key distribution, securing data against future decryption—even with today’s tech.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-30T09:05:49Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/luxquanta-quantum-keys-existing-fiber-networks.jpg",
    "lang": "en"
   }
  ]
