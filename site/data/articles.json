@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:40:30Z",
+ "generated_at": "2026-12-25T08:09:27Z",
  "count": 2000,
  "sources": [
   {
@@ -56,21 +56,21 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 23
+   "kept": 24
   },
   {
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 190,
-   "kept": 10
+   "fetched": 160,
+   "kept": 4
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
    "fetched": 72,
-   "kept": 5
+   "kept": 11
   },
   {
    "name": "Cloudflare Blog",
@@ -363,9 +363,197 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-25T01:40:30Z",
+   "date": "2026-12-25T08:09:27Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "25af8b0ebe863c35",
+   "title": "Compact Assumption-Robust Post-Quantum Signatures",
+   "url": "https://arxiv.org/abs/2612.32281",
+   "summary": "Independent composition of signatures based on different hardness assumptions can preserve unforgeability if one assumption fails, but adds their signature lengths. We propose quantized-target recovery (QTR), a modification of lattice hash-and-sign that embeds part or all of a separately generated auxiliary signature in the signing target.…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-22T11:18:19Z"
+  },
+  {
+   "id": "6fca9b39194087c1",
+   "title": "Non-Interactive Classical Verification of Quantum Computation in the Plain Model",
+   "url": "https://arxiv.org/abs/2612.40447",
+   "summary": "Quantum computers can predict the behavior of nature in regimes where classical simulation appears intractable. The challenge is to verify the underlying computation using a classical proof supplied by the quantum computer itself. Mahadev (SIAM J. Comput. 2022) established that a classical verifier can verify any BQP computation by exchanging four…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z"
+  },
+  {
+   "id": "53e6c929b2b8380b",
+   "title": "A Simulated Single-Qubit Quantum Random Number Generator with Closed-Loop Calibration and Toeplitz Extraction under Gate Over-Rotation, Drift and Readout Memory",
+   "url": "https://arxiv.org/abs/2612.40449",
+   "summary": "Quantum random number generators (QRNGs) that prepare a single qubit in an equal superposition and measure it are simple, but gate over-rotation, calibration drift and readout memory bias the raw stream and correlate successive bits. This work studies a single-qubit Ry(pi/2) generator simulated in Qiskit Aer, where measurement outcomes are drawn…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z"
+  },
+  {
+   "id": "427f42981f0f240a",
+   "title": "Classical Obfuscation of Quantum Channels",
+   "url": "https://arxiv.org/abs/2612.41419",
+   "summary": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions queried in superposition. Evaluation applies the circuit's channel with exponentially small…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z"
+  },
+  {
+   "id": "8378f8c777c9045d",
+   "title": "On the Simplest Quantum-Secure Block Cipher",
+   "url": "https://arxiv.org/abs/2609.40350",
+   "summary": "Pseudorandom permutations are ubiquitous in theoretical and applied cryptography. PRPs that offer security even against adversaries making quantum queries are of increasing interest, and used in applications ranging from constructing pseudorandom unitaries to separating SZK from BQP. A successful framework for constructing classically-secure PRPs…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z"
+  },
+  {
+   "id": "2eac130217529d28",
+   "title": "Post-Quantum OpenID Connect: Measuring the Performance Overhead of ML-DSA Token Signatures and Hybrid TLS in Authorization Code Flows",
+   "url": "https://arxiv.org/abs/2612.40065",
+   "summary": "The OpenID Foundation (OIDF) and its Connect Working Group began active work on post-quantum (PQ) migration in 2026, following the publication of ML-DSA for JOSE (RFC 9964) and hybrid ML-KEM key agreement for TLS 1.3 (RFC 10024). Most of the debate concerns interoperability and crypto agility; quantitative data on the cost of migration remains…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z"
+  },
+  {
+   "id": "31968a3a1b05ad64",
+   "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
+   "url": "https://arxiv.org/abs/2612.40263",
+   "summary": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z"
+  },
+  {
+   "id": "07838360f9d9f9b9",
+   "title": "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report",
+   "url": "https://arxiv.org/abs/2612.40402",
+   "summary": "Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models (LLMs) that could write the incident report are both prone to unsupported claims and exposed to prompt injection…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z"
+  },
+  {
+   "id": "3eaf308e5ff1368d",
+   "title": "LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography",
+   "url": "https://arxiv.org/abs/2612.41018",
+   "summary": "Building efficient vectorized implementations of NTT-based polynomial multiplication in lattice-based cryptography still demands extensive manual optimization whenever the polynomial ring or target vector architecture changes. We present LPMGen, an automatic code generator targeting AVX2 and AVX-512 with both C and Jasmin backends. It jointly…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z"
+  },
+  {
+   "id": "80b9f8498eb6731c",
+   "title": "Post-quantum migration of a deployed quantum-computing web platform: key-storage repair, ML-DSA attestation and remote readiness measurement",
+   "url": "https://arxiv.org/abs/2612.41225",
+   "summary": "Data encrypted today can be recorded and decrypted once a large quantum computer exists, and the standards that answer this threat, ML-KEM (FIPS 203) and ML-DSA (FIPS 204), were published in 2024. We give a reproducible account of a partial, measured migration of a small platform that runs on managed cloud services and uses IBM Quantum hardware.…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z"
+  },
+  {
+   "id": "99b0161af8be93d6",
+   "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era",
+   "url": "https://arxiv.org/abs/2612.41280",
+   "summary": "AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, as the 2024 Snowflake and 2025 Salesloft Drift campaigns showed. Identity management and Zero Trust decide who may ask; neither bounds how much a permitted identity can extract. This paper describes headless…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z"
+  },
+  {
+   "id": "638473db4b653d10",
+   "title": "A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking",
+   "url": "https://arxiv.org/abs/2612.41413",
+   "summary": "Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet customers often authenticate with stored passwords or bearer artifacts that impersonate their holder when stolen. NIPoK-SE is a privacy-preserving framework that removes this class of credential: the customer proves…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z"
+  },
+  {
+   "id": "423c63eb8cc870cb",
+   "title": "SILMARILS: A Unified Algebraic Framework for Designated-Verifier Authentication and Three-Party Information-Theoretic Signatures",
+   "url": "https://arxiv.org/abs/2605.03230",
+   "summary": "We present SILMARILS (Secure Information-theory-Leveraged Mechanism for Authentication and Receipt-Integrated Lightweight Signatures), an authentication framework built on a four-element algebraic transcript over a prime field F_p, obtained from perfect 2-out-of-2 Shamir sharing at identity-dependent interpolation points. We prove that the…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-25T05:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z"
   },
   {
    "id": "4c0d62e809b0c4f9",
@@ -722,6 +910,24 @@
    "date": "2026-12-23T18:42:05Z",
    "first_seen": "2026-12-23T22:06:05Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/mqsc-interface-ibms-quantum-centric-supercomputing.jpg"
+  },
+  {
+   "id": "f45c86bd28304f5e",
+   "title": "New York Tells 11 Utilities to Aim for Post-Quantum Cryptography by March 2027 and to Plan for Manual Operation",
+   "url": "https://postquantum.com/quantum-policy/new-york-utilities-pqc-order/",
+   "summary": "New York's full utility commission has confirmed an emergency order to 11 electric, gas and steam companies. They can protect their remote connections by March, but suppliers control most of the cryptography in their field equipment. The post New York Tells 11 Utilities to Aim for Post-Quantum Cryptography by March 2027 and to Plan for Manual…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-23T17:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/NY-Utilities-PQC-1170x744.png"
   },
   {
    "id": "75a447df1ff988c5",
@@ -2041,21 +2247,6 @@
    "first_seen": "2026-12-22T11:18:19Z"
   },
   {
-   "id": "25af8b0ebe863c35",
-   "title": "Compact Assumption-Robust Post-Quantum Signatures",
-   "url": "https://arxiv.org/abs/2612.32281",
-   "summary": "Combining signatures based on different hardness assumptions reduces dependence on any one of them, but independent composition adds their signature lengths. We introduce quantized-target recovery (QTR), which embeds auxiliary signature material into a lattice signing target. The verifier recovers the embedded bytes and the first response…",
-   "source": "arXiv cs.CR",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD"
-   ],
-   "date": "2026-12-22T05:00:00Z",
-   "first_seen": "2026-12-22T11:18:19Z"
-  },
-  {
    "id": "ee127d41303e56be",
    "title": "Message-Dependent Decryption Failure and an Equivariant Decoder for HQC-1 under Model 2",
    "url": "https://arxiv.org/abs/2612.32581",
@@ -2245,6 +2436,23 @@
    "image": "https://postquantum.com/wp-content/uploads/2026/12/OpenAI-Usage-Policy-AI-Cryptography-1170x744.png"
   },
   {
+   "id": "f345d77b9c34944f",
+   "title": "WhatsApp Is Adding Post-Quantum Encryption to Private Chats, but Users Can’t See Which Messages Have It",
+   "url": "https://postquantum.com/security-pqc/whatsapp-post-quantum-encryption/",
+   "summary": "Meta has started to protect one-to-one WhatsApp messages against future quantum computers. Other parts of the app follow in 2027. Meta hasn't said which algorithm WhatsApp uses or whether backups are included. The post WhatsApp Is Adding Post-Quantum Encryption to Private Chats, but Users Can’t See Which Messages Have It appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-21T19:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z",
+   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
+  },
+  {
    "id": "643194ebcbbef57c",
    "title": "Rounding the Security in HAETAE’s Hyperball Sampler",
    "url": "https://eprint.iacr.org/2026/3515",
@@ -2257,6 +2465,24 @@
    ],
    "date": "2026-12-21T17:26:39Z",
    "first_seen": "2026-12-22T22:55:22Z"
+  },
+  {
+   "id": "7868bea4fc7bb8b3",
+   "title": "Microsoft, AWS and Meta Set 2027 Dates for Post-Quantum Cryptography but None for Certificates on Their Own Services",
+   "url": "https://postquantum.com/security-pqc/big-tech-pqc-migration-targets/",
+   "summary": "AWS expects to finish post-quantum key exchange by March 2027. Microsoft and Meta set broader targets for the end of that year. None of the three says when its own services will use post-quantum certificates. The post Microsoft, AWS and Meta Set 2027 Dates for Post-Quantum Cryptography but None for Certificates on Their Own Services appeared first…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-21T17:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z",
+   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
   },
   {
    "id": "6ea60b6318359fee",
@@ -3078,6 +3304,22 @@
    "date": "2026-12-18T17:00:00Z",
    "first_seen": "2026-12-18T18:19:31Z",
    "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-1.webp"
+  },
+  {
+   "id": "08b13b1662f18569",
+   "title": "IBM Ran Three Error-Correcting Codes on One Silicon Chip but Expects No Gain Yet From a Larger Surface Code",
+   "url": "https://postquantum.com/quantum-research/ibm-silicon-error-correction-codes/",
+   "summary": "IBM's team in Malibu ran three error-correcting codes on one silicon chip without changing its wiring. According to the team's own model, a larger surface code on the same layout would have slightly more errors. The post IBM Ran Three Error-Correcting Codes on One Silicon Chip but Expects No Gain Yet From a Larger Surface Code appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-18T17:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z",
+   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
   },
   {
    "id": "ae96b6534ddb0386",
@@ -3919,6 +4161,22 @@
    "date": "2026-12-17T20:00:00Z",
    "first_seen": "2026-12-23T10:14:44Z",
    "image": "https://postquantum.com/wp-content/uploads/2026/12/Waystone-Bitcoin-PQC-1170x744.png"
+  },
+  {
+   "id": "e76977e060525dd6",
+   "title": "Zcash Holders Moved 0.05% of Public Coins to Post-Quantum Signatures in the First Eight Days",
+   "url": "https://postquantum.com/security-pqc/zcash-solana-post-quantum-signatures/",
+   "summary": "Zcash switched on post-quantum signatures on December 17. No audit report was public by December 25. Holders have to move their coins themselves, and few have. Solana, Stellar and BNB Chain also make the change optional. The post Zcash Holders Moved 0.05% of Public Coins to Post-Quantum Signatures in the First Eight Days appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-17T17:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z",
+   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
   },
   {
    "id": "bfe170a62afe9c8e",
@@ -4820,6 +5078,22 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/trusted-quantum-daou-data-plan-seoul.png"
   },
   {
+   "id": "92f870c5f0996aee",
+   "title": "JPMorganChase and Quantinuum Ran 1,000 Error-Corrected T Gates in a Row and Cut Errors With a Larger Code",
+   "url": "https://postquantum.com/quantum-research/logical-t-gates-helios/",
+   "summary": "JPMorganChase and Quantinuum ran up to 1,000 error-corrected T gates on one logical qubit. With a larger code, the error rate fell by a factor of up to 1.8, but each gate used about ten times as much qubit time. The post JPMorganChase and Quantinuum Ran 1,000 Error-Corrected T Gates in a Row and Cut Errors With a Larger Code appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques",
+    "PQC"
+   ],
+   "date": "2026-12-16T14:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z",
+   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
+  },
+  {
    "id": "71b42d2c9b6d44e2",
    "title": "Mozilla accelerates Firefox’s shift to post-quantum encryption now",
    "url": "https://quantumzeitgeist.com/post-quantum-encryption-mozilla-firefox-shift/",
@@ -5514,6 +5788,22 @@
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-15_23-08.png"
   },
   {
+   "id": "2530e85434e946bc",
+   "title": "Researchers Simulated BlueQubit’s Quantum Advantage Experiment on Graphics Processors a Week After It Was Announced",
+   "url": "https://postquantum.com/quantum-research/bluequbit-riken-advantage-simulated/",
+   "summary": "On December 8, BlueQubit and RIKEN said that classical methods couldn't match a measurement on Quantinuum's Helios. By December 15, a team that includes Scott Aaronson had simulated it. The two results agree within two standard deviations. The post Researchers Simulated BlueQubit’s Quantum Advantage Experiment on Graphics Processors a Week After…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques",
+    "PQC"
+   ],
+   "date": "2026-12-15T17:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z",
+   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
+  },
+  {
    "id": "3c5d3381bc5cd83d",
    "title": "Sealsq embeds quantum crypto in AI agents for secure transactions",
    "url": "https://quantumzeitgeist.com/sealsq-embeds-quantum-crypto-agents-transactions/",
@@ -5673,6 +5963,22 @@
    ],
    "date": "2026-12-15T14:01:11Z",
    "first_seen": "2026-12-15T15:45:45Z"
+  },
+  {
+   "id": "ba9a4b9d6b1b6739",
+   "title": "US Now Requires Export Licenses Worldwide for Large Quantum Cooling Plants and Ultra-Stable Lasers, With Two Exceptions",
+   "url": "https://postquantum.com/quantum-policy/us-quantum-export-licensing-rule/",
+   "summary": "Since December 15, large helium cooling plants, ultra-stable lasers and cryogenic chip design software need a US export license for every destination, with two exceptions. Buyers abroad should check open orders, because a signed contract alone isn't an exemption. The post US Now Requires Export Licenses Worldwide for Large Quantum Cooling Plants…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-15T14:00:00Z",
+   "first_seen": "2026-12-25T08:09:27Z",
+   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
   },
   {
    "id": "7fef023f4842ecbc",
@@ -30670,309 +30976,6 @@
    ],
    "date": "2026-09-26T13:47:38Z",
    "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "46e74cc3160d04a7",
-   "title": "Cloudflare Details 6 Implementation Steps Beyond Quantum-Safe Algorithms",
-   "url": "https://quantumzeitgeist.com/enqase-cloudflare-implementation-steps-details-beyond/",
-   "summary": "Quantum-safe cryptography needs more than just algorithms, recent research shows—testing, configuration, and validation are vital.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-09-26T13:14:22Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/cloudflare-details-6-implementation-steps-beyond.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "0829c2c35a5294dd",
-   "title": "NIST Standards Drive Demand for 11 Quantum Encryption Approaches",
-   "url": "https://quantumzeitgeist.com/nist-standards-drive-demand-quantum/",
-   "summary": "Finalized NIST standards are driving demand for 11 quantum encryption approaches, as organizations prepare for 2026 compliance and evolving data interception risks.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique",
-    "Normes & politiques"
-   ],
-   "date": "2026-09-26T11:00:55Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/nist-standards-drive-demand-11-quantum.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "9692ca3e5890dbf1",
-   "title": "Codetta: High-Capacity, Keyless, and Undetectable Multi-Agent Collusion",
-   "url": "https://eprint.iacr.org/2026/2218",
-   "summary": "Multi-agent systems powered by large language models (LLMs) achieve strong performance through natural-language collaboration. The same communication channel can also enable collusion, such as exfiltrating confidential data or coordinating unauthorized actions. While auditors inspect transcripts to detect suspicious behavior, steganography could…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-25T20:48:36Z",
-   "first_seen": "2026-11-19T23:36:36Z"
-  },
-  {
-   "id": "3ada0a6f08048c2e",
-   "title": "IonQ | FIU Secures Florida’s First IonQ Superion Quantum System",
-   "url": "https://ionq.com/news/ionqs-superion-256-platform-selected-by-florida-international-university-for-flagship-deployment",
-   "summary": "IonQ partners with FIU to install Florida’s first on-premises Superion 256-qubit quantum computer to advance research and workforce development.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-09-25T17:20:37Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "6a80c6850a63732f",
-   "title": "IonQ | IonQ Superion 256 to Power NVIDIA Quantum Research Center",
-   "url": "https://ionq.com/news/ionq-to-advance-quantum-supercomputing-by-bringing-first-qpu-to-nvidia-accelerated-quantum-research-center",
-   "summary": "IonQ announces its Superion 256 quantum processor will be the first deployed at NVIDIA’s NVAQC to advance hybrid AI and quantum supercomputing.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-09-25T17:20:37Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "fa39c641d66b0169",
-   "title": "IonQ | IonQ Breakthrough: CPU-Powered Quantum Error Correction",
-   "url": "https://ionq.com/news/ionq-demonstrates-industrys-first-end-to-end-real-time-quantum-error-decoder",
-   "summary": "IonQ demonstrates the first real-time quantum error correction decoder on a single standard CPU, overcoming a major bottleneck in fault-tolerant quantum computing.",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-09-25T17:20:37Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "fc8f4f7211fb881a",
-   "title": "IonQ | IonQ and SDT Announce the First Strategic Partnership to Bring Both Advanced Quantum Computing and Quantum Networking to the Asia-Pacific Region",
-   "url": "https://ionq.com/news/ionq-and-sdt-announce-the-first-strategic-partnership-to-bring-both-advanced-quantum-computing-and-quantum-networking-to-the-asia-pacific-region",
-   "summary": "‍Deployment will bring the first IonQ Superion 256 system and first silicon-vacancy quantum memory module to South Korea",
-   "source": "IonQ",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-09-25T17:20:37Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "faa1bd9cb2946bff",
-   "title": "Quantum computing’s “dark horse” just proved it can go universal",
-   "url": "https://www.sciencedaily.com/releases/2026/09/260924020403.htm",
-   "summary": "Researchers have shown that exotic quantum particles called non-Abelian anyons can perform the full range of operations needed for universal quantum computing. Using 54 qubits on Quantinuum’s H2 processor, they combined braiding and fusion to unlock capabilities that braiding alone could not provide.",
-   "source": "ScienceDaily – informatique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-09-25T12:45:04Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "547953a13fe7a0ff",
-   "title": "Utimaco says quantum crypto dependency knowledge is step one",
-   "url": "https://quantumzeitgeist.com/quantum-crypto-dependency-utimaco-knowledge/",
-   "summary": "Don’t wait for a quantum computer—assess your organization’s RSA & elliptic-curve cryptography replacement time now.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-09-25T11:53:11Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/utimaco-says-quantum-crypto-dependency-knowledge-is-step-circuit.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "1db5b7cc74d6e683",
-   "title": "enQase Details 6 Steps to Bridge Encryption and Quantum Threats",
-   "url": "https://quantumzeitgeist.com/enqase-details-steps-bridge-encryption/",
-   "summary": "Hybrid encryption models, as detailed by enQase, combine classical & Post-Quantum Cryptography for a secure transition—protecting data today & against future quantum threats.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "QKD"
-   ],
-   "date": "2026-09-25T11:51:03Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/enqase-details-6-steps-bridge-encryption-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "17df772224c572fc",
-   "title": "WISeKey expands its Quantum Root Key to protect AI",
-   "url": "https://quantumzeitgeist.com/wisekey-quantum-root-key-protect/",
-   "summary": "WISeKey and OISTE.ORG are extending their Post-Quantum Root Key initiative, addressing AI security & the threat of quantum computing.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-25T08:10:16Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/wisekey-quantum-root-key-protect-ai-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "0f90366f963dd30a",
-   "title": "QuintessenceLabs helps firms move beyond quantum risk scans",
-   "url": "https://quantumzeitgeist.com/quintessencelabs-helps-firms-move-beyond/",
-   "summary": "QuintessenceLabs announced TSF Sentry, offering firms continuous visibility into cryptographic risks and automated remediation at Quantum World Congress.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-09-24T09:56:02Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/quintessencelabs-helps-firms-move-beyond-quantum-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "ec17cbf5fb5fb546",
-   "title": "ETSI helps manufacturers improve quantum random number generators",
-   "url": "https://www.etsi.org/newsroom/press-releases/etsis-identifies-limitations-of-quantum-random-number-generators/",
-   "summary": "ETSI announces its Technical Report, ETSI TR 104 171, which delivers much needed implementation guidance to mitigate weaknesses that could undermine the quality and security of Quantum Random Number Generator (QRNG) outputs. The post ETSI helps manufacturers improve quantum random number generators appeared first on ETSI .",
-   "source": "ETSI – actualités",
-   "category": "Officiel",
-   "themes": [
-    "Normes & politiques",
-    "QKD"
-   ],
-   "date": "2026-09-24T08:53:38Z",
-   "first_seen": "2026-10-19T14:49:59Z",
-   "image": "https://www.etsi.org/wp-content/uploads/headers-website-30-1024x352.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "71a62834eac8b76e",
-   "title": "QuintessenceLabs maps crypto use to speed quantum-safe shift",
-   "url": "https://quantumzeitgeist.com/quintessencelabs-maps-crypto-use-speed/",
-   "summary": "QuintessenceLabs unveiled TSF Sentry, helping organizations understand how crypto is used & assess post-quantum risks.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-23T18:38:23Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/quintessencelabs-maps-crypto-use-speed-quantum.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "5c020d2333c358f1",
-   "title": "SK Telecom and KISTI test quantum networks with a digital twin",
-   "url": "https://quantumzeitgeist.com/sk-telecom-kisti-test-quantum-networks/",
-   "summary": "SK Telecom and KISTI are virtually testing quantum cryptography networks with a new digital twin, optimizing designs before costly equipment installation.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-23T16:32:49Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/sk-telecom-and-kisti-test-quantum-networks-with.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "0bb5579b6053f4a6",
-   "title": "Breaking the Spell: Cryptanalysis of VDOO",
-   "url": "https://eprint.iacr.org/2026/2178",
-   "summary": "VDOO is a Rainbow-like multivariate signature scheme with additional ``diagonal” structure intended to resist structural attacks. We show that its security is governed primarily by the first two oil layers, while the diagonal structure has negligible impact, and that all proposed parameters fail to meet their claimed NIST security levels. We…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-23T13:43:34Z",
-   "first_seen": "2026-12-18T01:21:34Z"
-  },
-  {
-   "id": "4ab1d24a898bd5b7",
-   "title": "Gartner highlights QuSecure’s platform for quantum-safe data",
-   "url": "https://quantumzeitgeist.com/gartner-highlights-qusecures-platform-quantum-safe/",
-   "summary": "QuSecure was named a Cool Vendor in the Gartner Coolest Vendor Innovations in Data Security report for its QuProtect R3 solution.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-09-22T16:58:51Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/gartner-highlights-qusecures-platform-quantum-safe-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "077964e3589d04ec",
-   "title": "Carahsoft to distribute Quantum XChange’s FIPS-validated platform",
-   "url": "https://quantumzeitgeist.com/carahsoft-distribute-quantum-xchanges-fips-validated/",
-   "summary": "Carahsoft will now distribute Quantum XChange’s FIPS 140-3 validated Phio TX platform to the Public Sector, aiding agencies in post-quantum cryptographic migration.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-22T16:58:48Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/carahsoft-distribute-quantum-xchanges-fips-validated-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "a910bfe66a9aa71a",
-   "title": "Nanjing University team upgrades a key quantum security protocol",
-   "url": "https://quantumzeitgeist.com/nanjing-quantum-security-protocol-university/",
-   "summary": "Nanjing University demonstrated a measurement-device-independent Quantum Cryptographic Conferencing (QCC) network, extending two-user Quantum Key Distribution.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-22T16:17:10Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/nanjing-university-team-upgrades-a-key-quantum-security.png",
-   "lang": "en"
-  },
-  {
-   "id": "671c30d3b48990f2",
-   "title": "Aviatrix offers five free post-quantum policies for cloud networks",
-   "url": "https://quantumzeitgeist.com/post-quantum-policies-aviatrix-offers-five/",
-   "summary": "Aviatrix announced Harvest and Decrypt Protection, the first post-quantum protection that encrypts and governs what a compromised workload can reach, delivering post-quantum encryption and Communication Governance as one policy in software. Aviatrix Harvest Protection comes with five free policies, arriving a month before federal civilian agencies…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-09-22T15:59:45Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/aviatrix-offers-five-free-post-quantum-policies-for.jpg",
-   "lang": "en"
   }
  ]
 }
