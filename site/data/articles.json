@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:09:27Z",
+ "generated_at": "2026-12-25T15:46:34Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 24
+   "kept": 27
   },
   {
    "name": "arXiv quant-ph",
@@ -182,7 +182,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "InCyber",
@@ -217,7 +217,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Usine Digitale",
@@ -363,9 +363,25 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-25T08:09:27Z",
+   "date": "2026-12-25T15:46:34Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "c76cfef6fd9d6a2e",
+   "title": "Merkle Tree Certificates Are Right for Post-Quantum HTTPS and Wrong for Most Private Networks and Crypto Wallets",
+   "url": "https://postquantum.com/post-quantum/merkle-tree-certificates-explained/",
+   "summary": "All four major browser makers have chosen Merkle Tree Certificates for post-quantum HTTPS. I explain how they work, who is ready, why attackers can still use forged classical certificates and what an enterprise should do in 2027. The post Merkle Tree Certificates Are Right for Post-Quantum HTTPS and Wrong for Most Private Networks and Crypto…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-25T10:22:33Z",
+   "first_seen": "2026-12-25T15:46:34Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/merkle-tree-certificate-proof-1170x744.png"
   },
   {
    "id": "25af8b0ebe863c35",
@@ -1057,6 +1073,20 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-dots-achieve-633kbits-in-high-speed-qkd-experiments.jpg"
   },
   {
+   "id": "384c23d2023c5023",
+   "title": "Iris: Asymmetric Two-Party ML-DSA Protocol",
+   "url": "https://eprint.iacr.org/2026/3589",
+   "summary": "The Module-Lattice-based Digital Signature Algorithm (ML-DSA) has been standardized by NIST in the FIPS 204 standard. Threshold ML-DSA protocols allow a set of parties to jointly sign a message without revealing the information of the signing key. Existing protocols focus on the symmetric multi-party setting where each party has similar resources.…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-23T15:24:34Z",
+   "first_seen": "2026-12-25T15:46:34Z"
+  },
+  {
    "id": "f19f9501ff7af686",
    "title": "IBM chip entangles 114 superconducting qubits without discarding data",
    "url": "https://quantumzeitgeist.com/superconducting-qubits-ghz-states-certification-on-ibmphoenix/",
@@ -1121,6 +1151,20 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/financial-firms-must-lead-post-quantum.png"
   },
   {
+   "id": "0bc308657d70242e",
+   "title": "Birds of a Feather Fold Together",
+   "url": "https://eprint.iacr.org/2026/3585",
+   "summary": "Post-quantum polynomial commitments currently trade gigabytes of Reed-Solomon codeword memory in hash-based schemes against slow recursive verification, structured non-standard assumptions, offline folding schedules, or heuristic norm checks in lattice-based schemes. We introduce Kestrel, a transparent multilinear polynomial commitment scheme from…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-23T13:39:36Z",
+   "first_seen": "2026-12-25T15:46:34Z"
+  },
+  {
    "id": "6e0af227f429765f",
    "title": "Quantum proof traces the strength of many quantum-safe codes to one source",
    "url": "https://quantumzeitgeist.com/inria-quantum-algorithm-links-lattice-problems/",
@@ -1135,6 +1179,64 @@
    "date": "2026-12-23T11:24:01Z",
    "first_seen": "2026-12-23T17:23:57Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/codegic-firms-lack-plan-quantum-safe.jpg"
+  },
+  {
+   "id": "8eb89f764cd9fb07",
+   "title": "Omelette: Hash-Based Aggregate Signatures without Polynomial Commitments",
+   "url": "https://eprint.iacr.org/2026/3581",
+   "summary": "Hash-based signatures rely only on the security of a hash function, which makes them a conservative choice for post-quantum security. They are also large, and they have no algebraic structure. Aggregating them therefore means proving, with a succinct argument, that many hash checks pass. Existing aggregators do this with general-purpose proof…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-23T11:16:43Z",
+   "first_seen": "2026-12-25T15:46:34Z"
+  },
+  {
+   "id": "3ababb467d655406",
+   "title": "Composable and Quantum-Secure Verifiable Random Functions",
+   "url": "https://eprint.iacr.org/2026/3580",
+   "summary": "Verifiable random functions (VRFs) provide publicly verifiable pseudorandom outputs and are a central tool in applications such as proof-of-stake leader election. However, widely deployed VRFs such as the ECVRF standard rely on discrete-logarithm assumptions that do not withstand quantum adversaries. While significant progress has been made toward…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-23T11:08:46Z",
+   "first_seen": "2026-12-25T15:46:34Z"
+  },
+  {
+   "id": "411a8c225b054298",
+   "title": "Waltz: Three-Round Maliciously Secure Two-Party ML-DSA with the Exact FIPS 204 Law",
+   "url": "https://eprint.iacr.org/2026/3576",
+   "summary": "Two-party ML-DSA (FIPS 204) signing for phone-server wallets and split HSMs must resist a malicious peer without a trusted helper, while keeping the standard verifier and honest signature distribution. Rejection sampling makes this hard: each attempt checks norm bounds on thousands of secret coefficients without leaking rejected responses. The…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-23T09:26:24Z",
+   "first_seen": "2026-12-25T15:46:34Z"
+  },
+  {
+   "id": "2304225c9282a9f5",
+   "title": "TruePix: Fast and Memory-Efficient Zero-Knowledge Authentication for Images and Videos",
+   "url": "https://eprint.iacr.org/2026/3575",
+   "summary": "The rapid advancement of AI-generated content and deepfake technologies has severely eroded trust in the authenticity of digital images and videos. Zero-knowledge proofs (ZKPs) offer a promising cryptographic foundation for verifiable image editing, enabling public validation of provenance and permissible transformations without disclosing…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-23T09:15:26Z",
+   "first_seen": "2026-12-25T15:46:34Z"
   },
   {
    "id": "c64642f5acc640f9",
@@ -1152,6 +1254,20 @@
    "date": "2026-12-23T08:21:46Z",
    "first_seen": "2026-12-23T10:14:44Z",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg"
+  },
+  {
+   "id": "a671d2627591eb34",
+   "title": "Gust: Rate-Shifting Polynomial Commitments from General Linear Codes",
+   "url": "https://eprint.iacr.org/2026/3570",
+   "summary": "Hash-based multilinear polynomial commitments provide transparent setup and plausibly post-quantum security. STIR (CRYPTO 2024) and WHIR (EUROCRYPT 2025) demonstrate that decreasing the code rate during opening can substantially reduce verifier queries and proof size. However, their rate-reduction techniques are specific to Reed-Solomon codes and…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-23T07:38:10Z",
+   "first_seen": "2026-12-25T15:46:34Z"
   },
   {
    "id": "614a06265c98d40a",
@@ -1331,6 +1447,48 @@
    ],
    "date": "2026-12-23T05:00:00Z",
    "first_seen": "2026-12-23T10:14:44Z"
+  },
+  {
+   "id": "b3d0affbcaec2746",
+   "title": "Airlock: Maliciously Secure Two-Party Decapsulation for Unmodified ML-KEM",
+   "url": "https://eprint.iacr.org/2026/3563",
+   "summary": "Long-lived ML-KEM keys protect stored data, key hierarchies and long-term recipients, so they call for dual control: two parties that must both cooperate to decapsulate. NIST's call for threshold schemes deems threshold decapsulation of ML-KEM impractically expensive. The only published protocol for unmodified ML-KEM tolerates only passive…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-23T03:45:14Z",
+   "first_seen": "2026-12-25T15:46:34Z"
+  },
+  {
+   "id": "fe3cad9ae3e69183",
+   "title": "Sieve: Honest-Majority Threshold ML-DSA via Oblivious Compaction of Rejection Checks",
+   "url": "https://eprint.iacr.org/2026/3562",
+   "summary": "Threshold signing for the FIPS 204 Module-Lattice-Based Digital Signature Algorithm (ML-DSA) removes single points of key compromise while passing the unmodified verifier. Preserving the exact FIPS 204 signature law keeps unforgeability reducible to the UF-NMA security of ML-DSA with public t_0 in the (quantum) random-oracle model. Rejection…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-23T03:32:31Z",
+   "first_seen": "2026-12-25T15:46:34Z"
+  },
+  {
+   "id": "b937a4da885f15f2",
+   "title": "zkDarkroom: Verifiable RAW Development, Multi-Hop Redaction, and Lossy Delivery for Photojournalism",
+   "url": "https://eprint.iacr.org/2026/3561",
+   "summary": "Documentary photojournalism moves images through four stages: 14-bit Bayer RAW capture, nonlinear development, multi-party redaction, and lossy baseline JPEG delivery to browsers. Current signing standards keep closed in-camera image signal processors (ISPs) and re-signing editors or content delivery networks in the trusted computing base. No…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-23T03:07:28Z",
+   "first_seen": "2026-12-25T15:46:34Z"
   },
   {
    "id": "2238d20a7c5d0716",
@@ -2450,7 +2608,7 @@
    ],
    "date": "2026-12-21T19:00:00Z",
    "first_seen": "2026-12-25T08:09:27Z",
-   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/WhatsApp-PQC-1170x744.jpg"
   },
   {
    "id": "643194ebcbbef57c",
@@ -2482,7 +2640,7 @@
    ],
    "date": "2026-12-21T17:00:00Z",
    "first_seen": "2026-12-25T08:09:27Z",
-   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/aws-pqc-1170x744.jpg"
   },
   {
    "id": "6ea60b6318359fee",
@@ -4176,7 +4334,7 @@
    ],
    "date": "2026-12-17T17:00:00Z",
    "first_seen": "2026-12-25T08:09:27Z",
-   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/ZCash-PQC-1170x744.png"
   },
   {
    "id": "bfe170a62afe9c8e",
@@ -5091,7 +5249,7 @@
    ],
    "date": "2026-12-16T14:00:00Z",
    "first_seen": "2026-12-25T08:09:27Z",
-   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/Magic-Gates-Below-Threshold-1170x744.png"
   },
   {
    "id": "71b42d2c9b6d44e2",
@@ -5801,7 +5959,7 @@
    ],
    "date": "2026-12-15T17:00:00Z",
    "first_seen": "2026-12-25T08:09:27Z",
-   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/Simulated-Quantum-Advantage-1170x744.png"
   },
   {
    "id": "3c5d3381bc5cd83d",
@@ -30799,183 +30957,6 @@
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/luxquanta-quantum-keys-existing-fiber-networks.jpg",
    "lang": "en"
-  },
-  {
-   "id": "5083573591763569",
-   "title": "QuantumGenie joins NIST and industry leaders at PQC Summit",
-   "url": "https://quantumzeitgeist.com/quantumgenie-joins-nist-industry-leaders/",
-   "summary": "At the September 22 PQC Summit, QuantumGenie founder Srijan Dhare joined NIST and industry leaders to discuss automated post-quantum migration, emphasizing discovery is key.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-09-30T05:04:13Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantumgenie-joins-nist-industry-leaders-pqc.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "1a416aca0487b598",
-   "title": "Cisco network secured against quantum threats in under an hour per site",
-   "url": "https://quantumzeitgeist.com/cisco-network-quantum-against-threats/",
-   "summary": "A federal agency rapidly bolstered its Cisco network against quantum threats, deploying post-quantum cryptography site-by-site in under 60 minutes.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-29T20:00:23Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/cisco-network-against-quantum-threats-hour.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "806013103d397113",
-   "title": "Cloudflare shields IPsec from quantum downgrade attacks",
-   "url": "https://quantumzeitgeist.com/quantum-downgrade-attacks-cloudflare-shields/",
-   "summary": "Cloudflare is helping to develop stronger protections against quantum downgrade attacks, a mitigation against attacks on IPsec, which has been implemented and is available in beta across their IPsec products. These attacks trick endpoints into using weaker crypto, eliminating the protection provided by post-quantum cryptography and allowing…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-29T18:57:13Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/cloudflare-shields-ipsec-quantum-downgrade-attacks.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "d0ef360799796a8b",
-   "title": "Cloudflare will issue quantum-resistant certificates with Merkle Trees",
-   "url": "https://quantumzeitgeist.com/quantum-resistant-certificates-cloudflare-issue-merkle/",
-   "summary": "Cloudflare will operate a certificate authority issuing Merkle Tree Certificates, preparing for the 2029 transition to post-quantum cryptography.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-29T15:10:43Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/cloudflare-issue-quantum-resistant-certificates-merkle.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "e49da584694a8227",
-   "title": "Project Eleven buys Riva Labs to build post-quantum security",
-   "url": "https://quantumzeitgeist.com/project-eleven-security-post-quantum/",
-   "summary": "Project Eleven acquired Riva Labs, bolstering its work in cryptography for digital assets and blockchain infrastructure.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-09-29T14:35:31Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/project-eleven-buys-riva-labs-post.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "577cbdb02d2ff5e4",
-   "title": "Project Eleven buys Riva Labs to speed up post-quantum security",
-   "url": "https://quantumzeitgeist.com/post-quantum-security-project-eleven-buys/",
-   "summary": "Project Eleven acquired Riva Labs, bolstering its work in cryptography for digital assets and blockchain infrastructure.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-09-29T13:43:18Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/project-eleven-buys-riva-labs-speed.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "2ddeda9a0b4f5975",
-   "title": "Cloudflare’s 1.1.1.1 resolver validates ML-DSA-44 signatures.",
-   "url": "https://quantumzeitgeist.com/ml-dsa-44-signatures-cloudflares-resolver/",
-   "summary": "Cloudflare’s 1.1.1.1 resolver now validates DNSSEC records using ML-DSA-44, a NIST-standardized post-quantum signature scheme.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-09-29T13:31:07Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/cloudflares-1111-resolver-validates-ml-dsa.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "ca6ef17fd9e7066c",
-   "title": "CTM and Huawei build first quantum-secured IP network in Greater Bay Area",
-   "url": "https://quantumzeitgeist.com/huawei-cloud-quantum-ip-network-ctm/",
-   "summary": "CTM & Huawei launched the world’s first integrated QKD-communication target IP network, bolstering digital security in the Greater Bay Area.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD"
-   ],
-   "date": "2026-09-29T07:35:54Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/ctm-and-huawei-build-first-quantum-secured-ip.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "c759bf7a88873128",
-   "title": "European Union reports LuxQuanta speeds up quantum key generation with new math",
-   "url": "https://quantumzeitgeist.com/european-union-luxquanta-speeds-quantum/",
-   "summary": "Researchers at LuxQuanta, ICFO, and the University of Valladolid accelerated quantum key distribution security calculations—reducing processing time from tens of seconds to fractions of a second.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-09-28T14:59:26Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/european-union-reports-luxquanta-speeds-up-quantum-key.webp",
-   "lang": "en"
-  },
-  {
-   "id": "3c57c366b4c3b35d",
-   "title": "Quantum-safe algorithms may fail faster with powerful AI tools From SIKE",
-   "url": "https://quantumzeitgeist.com/qrypt-quantum-safe-algorithms-fail-faster/",
-   "summary": "The SIKE algorithm, a contender for post-quantum cryptography, rapidly collapsed after mathematicians linked it to a 1997 theorem.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-09-27T16:03:58Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-safe-algorithms-fail-faster-powerful-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "c95619913dccf3b5",
-   "title": "Quantum computer simulates matter “popping into existence”",
-   "url": "https://www.sciencedaily.com/releases/2026/09/260925005416.htm",
-   "summary": "Scientists recreated a particle-forming process linked to the extreme physics of the early universe using a 13-ion quantum simulator. The breakthrough suggests quantum computers could eventually help researchers investigate how matter formed and evolved after the Big Bang.",
-   "source": "ScienceDaily – informatique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-09-26T13:47:38Z",
-   "first_seen": "2026-10-26T08:46:11Z"
   }
  ]
 }
