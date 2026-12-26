@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:54:34Z",
+ "generated_at": "2026-12-26T01:01:40Z",
  "count": 2000,
  "sources": [
   {
@@ -363,7 +363,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-25T20:54:34Z",
+   "date": "2026-12-26T01:01:40Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -883,6 +883,37 @@
    "first_seen": "2026-12-24T09:13:33Z"
   },
   {
+   "id": "79e23e5cdc323b27",
+   "title": "On Pseudorandom Correlation Functions for Vector-OLE from Random Oracles",
+   "url": "https://eprint.iacr.org/2026/3597",
+   "summary": "We study the existence of pseudorandom correlation functions for the vector oblivious linear evaluation correlation (VOLE-PCF) in the random oracle model. Following the work of (Boyle et al., FOCS 2020), VOLE-PCFs have been constructed under a variety of code-based assumptions, number-theoretic assumptions, and lattice-based assumptions. In a…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-23T21:42:03Z",
+   "first_seen": "2026-12-26T01:01:40Z"
+  },
+  {
+   "id": "fd693b1321e45a3c",
+   "title": "Performance Analysis of Additional Signatures for Post-Quantum Cryptography",
+   "url": "https://eprint.iacr.org/2026/3596",
+   "summary": "The diversification of post-quantum digital signatures makes implementation-level performance evidence important for cryptographic migration. This paper analyses a benchmark of liboqs 0.18.0-dev conducted on an Amazon Web Services (AWS) EC2 \\texttt{t3.medium} instance running 64-bit Windows. The benchmark covers 293 complete parameter-set and…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-23T21:26:43Z",
+   "first_seen": "2026-12-26T01:01:40Z"
+  },
+  {
    "id": "eaeb22c180ef84a9",
    "title": "I’m Returning as CEO of Cryptosec to Help Organizations Change Their Cryptography in Time",
    "url": "https://postquantum.com/security-pqc/returning-ceo-cryptosec/",
@@ -1042,6 +1073,21 @@
    "date": "2026-12-23T16:41:24Z",
    "first_seen": "2026-12-23T17:23:57Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/ibms-156-qubit-chip-tested-against.png"
+  },
+  {
+   "id": "847b040c78e67bac",
+   "title": "Binius64+1: Zero Knowledge and Straight-Line Extraction in the QROM, with Smaller Proofs",
+   "url": "https://eprint.iacr.org/2026/3591",
+   "summary": "Binius64 is a transparent succinct argument over binary fields. Recent proposals for post-quantum authentication of wallets use it as a NIZK, and their security proofs need statistical zero knowledge and straight-line true-simulation extractability, with the same simulator, in the quantum random oracle model (QROM). Nobody has proved these…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-23T16:22:12Z",
+   "first_seen": "2026-12-26T01:01:40Z"
   },
   {
    "id": "008ffb042f983d57",
@@ -30916,49 +30962,6 @@
    "date": "2026-10-02T06:24:51Z",
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-bound-quantum-key-recovery-time-and-storage-costs-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "e0c4ca27a7f949ff",
-   "title": "Contrivian adds post-quantum encryption to satellite networks",
-   "url": "https://quantumzeitgeist.com/post-quantum-encryption-contrivian-adds-satellite/",
-   "summary": "Contrivian has launched Contrivian Government Solutions, a dedicated division focused on delivering secure, mission-critical connectivity for US federal agencies and defense organizations. The division addresses distinct requirements, including post-quantum-ready encryption over active-active satellite and terrestrial networks, designed for…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-10-01T13:37:02Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/contrivian-adds-post-quantum-encryption-to-satellite-networks.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "e571dc7a17e92b29",
-   "title": "Context-Blind Device-Bound Anonymous Credentials from Signatures and Proofs",
-   "url": "https://eprint.iacr.org/2026/2295",
-   "summary": "Anonymous credentials enable privacy preserving authentication, but their transferability motivates binding each credential to a key protected by a secure element (SE). Such binding should preserve privacy even when the SE is remote or corrupted: every presentation must require fresh SE participation without revealing its context to the SE…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-01T12:56:00Z",
-   "first_seen": "2026-10-19T14:46:21Z"
-  },
-  {
-   "id": "a6a091f0b52929aa",
-   "title": "Knuth–Yao masked (Gaussian) sampling",
-   "url": "https://eprint.iacr.org/2026/2287",
-   "summary": "Discrete Gaussian sampling remains one of the most delicate operations to protect against side-channel attacks in lattice-based cryptography. In this work, we present the first masked evaluation of the Knuth-Yao sampler, a generic building block for lattice-based schemes. Its random-walk formulation might seem fundamentally at odds with masking…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-01T00:32:08Z",
-   "first_seen": "2026-10-19T14:46:21Z",
    "lang": "en"
   }
  ]
