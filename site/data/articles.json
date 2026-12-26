@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:01:40Z",
+ "generated_at": "2026-12-26T07:07:52Z",
  "count": 2000,
  "sources": [
   {
@@ -62,15 +62,15 @@
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 160,
-   "kept": 4
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 72,
-   "kept": 11
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "Cloudflare Blog",
@@ -363,7 +363,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-26T01:01:40Z",
+   "date": "2026-12-26T07:07:52Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -607,6 +607,50 @@
    "first_seen": "2026-12-25T08:09:27Z"
   },
   {
+   "id": "1415783fa4552a88",
+   "title": "A QROM security proof of (a variant of) SQIsign",
+   "url": "https://eprint.iacr.org/2026/3614",
+   "summary": "SQIsign is a compact isogeny-based signature scheme and a third-round candidate in NIST's additional-signatures standardization process. Its classical security proof relies on the $2$-soundness of the underlying $\\Sigma$-protocol, and rewinding the adversary to produce a contradiction. However, such rewinding cannot be carried out on quantum…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-24T14:21:32Z",
+   "first_seen": "2026-12-26T07:07:52Z"
+  },
+  {
+   "id": "ae463909bdff0eb6",
+   "title": "LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography",
+   "url": "https://eprint.iacr.org/2026/3612",
+   "summary": "Building efficient vectorized implementations of NTT-based polynomial multiplication in lattice-based cryptography still demands extensive manual optimization whenever the polynomial ring or target vector architecture changes. We present LPMGen, an automatic code generator targeting AVX2 and AVX-512 with both C and Jasmin backends. It jointly…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-24T13:35:25Z",
+   "first_seen": "2026-12-26T07:07:52Z"
+  },
+  {
+   "id": "3fa90dc9f1b1cb62",
+   "title": "Compact SQIsign Verification for Post-Quantum Firmware Updates on Arm Cortex-M33 and Cortex-M4 Microcontrollers",
+   "url": "https://eprint.iacr.org/2026/3610",
+   "summary": "Firmware updates in IoT networks are typically authenticated with RSA or ECC signatures, which a sufficiently capable quantum computer running Shor's algorithm can break. We present compact post-quantum digital signature verifier implementations for IoT firmware updates based on SQIsign 3.0 (NIST level I, 83-byte public key, 200-byte signature)…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-24T12:32:11Z",
+   "first_seen": "2026-12-26T07:07:52Z"
+  },
+  {
    "id": "4c0d62e809b0c4f9",
    "title": "Anthropic’s 222 Cryptography Research Results",
    "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
@@ -635,6 +679,20 @@
    "date": "2026-12-24T11:41:40Z",
    "first_seen": "2026-12-24T16:34:05Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/qy-xlcf9zs4.jpg"
+  },
+  {
+   "id": "b8ebe867c3fed6b5",
+   "title": "Implicit Certificates from Message-Recoverable FALCON",
+   "url": "https://eprint.iacr.org/2026/3607",
+   "summary": "Post-quantum digital signatures can introduce substantial communication overhead when deployed in conventional public-key infrastructure, particularly for resource-constrained devices. A significant portion of this overhead comes from explicit certificates, which transmit both a user's verification key and a certificate authority signature. To…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-24T10:27:55Z",
+   "first_seen": "2026-12-26T07:07:52Z"
   },
   {
    "id": "7c15e4b05bfa1681",
@@ -881,6 +939,35 @@
    ],
    "date": "2026-12-24T05:00:00Z",
    "first_seen": "2026-12-24T09:13:33Z"
+  },
+  {
+   "id": "52c60196a272c596",
+   "title": "On the Simplest Quantum-Secure Block Cipher",
+   "url": "https://eprint.iacr.org/2026/3604",
+   "summary": "Pseudorandom permutations are ubiquitous in theoretical and applied cryptography. PRPs that offer security even against adversaries making quantum queries are of increasing interest, and used in applications ranging from constructing pseudorandom unitaries to separating SZK from BQP. A successful framework for constructing classically-secure PRPs…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-12-24T03:54:11Z",
+   "first_seen": "2026-12-26T07:07:52Z"
+  },
+  {
+   "id": "72a9be3ea6a4d474",
+   "title": "Wavelet Scattering Transform for Correlation Power Analysis of ML-KEM Pair-Pointwise Multiplication under Temporal Countermeasures",
+   "url": "https://eprint.iacr.org/2026/3601",
+   "summary": "Correlation power analysis (CPA) recovers the secret coefficients of the ML- KEM pair-pointwise multiplication, but it needs aligned traces, which random delays and clock jitter break. We use the wavelet scattering transform (WST) as a non-profiled preprocessing before CPA. The WST is invariant to time shifts up to an averaging scale and stable…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-24T00:23:36Z",
+   "first_seen": "2026-12-26T07:07:52Z"
   },
   {
    "id": "79e23e5cdc323b27",
@@ -30868,100 +30955,6 @@
    "date": "2026-10-04T18:40:35Z",
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-build-resilient-oblivious-transfer-protocol-scaled.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "dbc9e5caf3358d61",
-   "title": "Mosca’s Theorem shows when to start quantum-safe crypto",
-   "url": "https://quantumzeitgeist.com/qetci-quantum-safe-crypto-moscas-theorem/",
-   "summary": "Dr. Michele Mosca discussed Mosca’s Theorem, an inequality organizations can use to determine when to migrate to post-quantum cryptography, during a September 18th event.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-10-03T14:17:14Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/moscas-theorem-start-quantum-safe-crypto.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "de3c38ef9f6a73dc",
-   "title": "Researchers Achieve 74 Per Cent Faster Encryption with Data Reuse Techniques",
-   "url": "https://quantumzeitgeist.com/mlkem-data-reuse-encryption-speedup-technique/",
-   "summary": "Reducing encryption processing time by over seventy per cent may seem improbable, yet this is precisely what new work achieves with existing hardware. Optimising how data flows around cryptographic operations, rather than altering the core code itself, yields dramatic performance increases for secure communications on everyday devices. This…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-03T14:06:47Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-achieve-74-per-cent-faster-encryption-with-data-reuse-techniques.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "9b36d7c152fbf949",
-   "title": "NIST-approved hash schemes are the key to quantum-safe wallets",
-   "url": "https://quantumzeitgeist.com/quip-accounts-nist-approved-hash-schemes/",
-   "summary": "Post-quantum wallets address the threat of quantum computers breaking elliptic-curve signatures, and the strongest rely on hash-based schemes, like those recently standardized by NIST.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Normes & politiques",
-    "Menace quantique"
-   ],
-   "date": "2026-10-03T14:06:43Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/nist-approved-hash-schemes-key-quantum.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "0ef0f315781c345c",
-   "title": "Quantum World Congress 2026: Cutting Through the Noise to Deliver the Next Era of Compute",
-   "url": "https://www.quantinuum.com/blog/quantum-world-congress-2026-cutting-through-the-noise-to-deliver-the-next-era-of-compute",
-   "summary": "For years, the quantum landscape has been crowded with headline hype, speculative roadmaps, and vanity qubit counts. While that noise hasn't completely disappeared, Quantum World Congress 2026 proved that the market's tolerance for hype is rapidly wearing thin. While benchmark simulations and roadmap announcements still generate headlines, the…",
-   "source": "Quantinuum",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-02T16:35:30Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/6abad326312b743e6752c627_QWC-Perspectives-Blog-Media-Preview.png"
-  },
-  {
-   "id": "fdc15e87db33eccd",
-   "title": "ECLIPSE: Strongly Unforgeable Isogeny Signatures from the Prime-Degree Variant of PRISM",
-   "url": "https://eprint.iacr.org/2026/2312",
-   "summary": "ECLIPSE is the prime-degree signature construction the PRISM authors describe beside their salted scheme, with that salt, implemented. It exists because a two-dimensional isogeny signature carries an auxiliary isogeny the hash does not bind: the SQIsign round-3 specification says SQIsign cannot be strongly unforgeable for that reason, and PRISM's…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-10-02T16:32:53Z",
-   "first_seen": "2026-11-14T01:40:13Z"
-  },
-  {
-   "id": "f8c9fd48096b6c61",
-   "title": "Researchers Bound Quantum Key Recovery Time and Storage Costs",
-   "url": "https://quantumzeitgeist.com/quantum-key-recovery-time-space-lower-bounds/",
-   "summary": "Quantum encryption now requires fewer resources than previously understood, achieving security against attacks using just n qubits where up to N were needed before. This represents a reduction in storage complexity from N to N2. New analysis demonstrates adversaries breaking these systems require both time and space proportional to the square root…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-10-02T06:24:51Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-bound-quantum-key-recovery-time-and-storage-costs-scaled.jpeg",
    "lang": "en"
   }
  ]
