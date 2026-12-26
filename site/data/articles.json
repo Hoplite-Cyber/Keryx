@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:54:33Z",
+ "generated_at": "2026-12-26T22:41:05Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 27
+   "kept": 28
   },
   {
    "name": "arXiv quant-ph",
@@ -363,9 +363,56 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-26T18:54:33Z",
+   "date": "2026-12-26T22:41:05Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "2d89f9d18177d095",
+   "title": "RaCSS uses rank metric for smaller keys in post-quantum crypto",
+   "url": "https://quantumzeitgeist.com/south-florida-rank-metric-racss-uses/",
+   "summary": "The rank metric represents a promising foundation for post-quantum cryptography, presenting smaller public keys than the Hamming metric at comparable signature sizes. RaCSS adapts the rank-metric analogue of the CVE identification scheme into a competitive signature scheme, attaining a public key of roughly $40$ bytes and a signature under $10$ kB…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-26T22:32:41Z",
+   "first_seen": "2026-12-26T22:41:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/racss-uses-rank-metric-smaller-keys.png"
+  },
+  {
+   "id": "f9e9989f268e6b85",
+   "title": "LPMGen Open Security Research boosts FastPQ transforms by up to 19% on AVX2",
+   "url": "https://quantumzeitgeist.com/pq-crystals-assembly-6-9-percent/",
+   "summary": "LPMGen is an automatic code generator targeting AVX2 and AVX-512 with both C and Jasmin backends, jointly optimizing coefficient layouts and modular reductions. The generated C code reduces cycle counts compared with pq-crystals assembly by 6.9% for ML-KEM and 5.6% for ML-DSA. The work comes from researchers at Open Security Research (OSR).",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-26T20:59:18Z",
+   "first_seen": "2026-12-26T22:41:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/lpmgens-c-code-security-research-improves.png"
+  },
+  {
+   "id": "d667ff1327ddd8e2",
+   "title": "Government of India funds Pramatra Space’s quantum communications",
+   "url": "https://quantumzeitgeist.com/pramatra-space-qkd-chips-crore-india/",
+   "summary": "Pramatra Space has secured ₹30 crore from the Technology Development Board, under the Government of India’s Research, Development and Innovation (RDI) Scheme, as part of a ₹60 crore program. The financing will accelerate the company’s development of a photonic integrated circuit (PIC)-based hybrid quantum key distribution platform, validated at…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-26T19:40:26Z",
+   "first_seen": "2026-12-26T22:41:05Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/pramatra-space-qkd-chips-30-crore.jpg"
   },
   {
    "id": "bb8bfa20fbb31530",
@@ -1033,7 +1080,7 @@
    "id": "fd693b1321e45a3c",
    "title": "Performance Analysis of Additional Signatures for Post-Quantum Cryptography",
    "url": "https://eprint.iacr.org/2026/3596",
-   "summary": "At present, three main post-quantum digital signature methods have evolved: ML-DSA (FIPS 204), SLH-DSA (FIPS 205), and FN-DSA (FIPS 206). These assessments normally involve understanding the balance between key-generation, signing, and verification times and public-key and signature sizes. While the lattice approaches of ML-DSA and FN-DSA, and the…",
+   "summary": "At present, three main post-quantum digital signature methods have evolved: ML-DSA (FIPS 204), SLH-DSA (FIPS 205), and FN-DSA (FIPS 206). These assessments normally involve understanding the balance between key-generation, signing, and verification times and public-key and signature sizes. While the lattice approaches of ML-DSA and FN-DSA and the…",
    "source": "IACR ePrint",
    "category": "Recherche",
    "lang": "en",
@@ -10483,9 +10530,9 @@
   },
   {
    "id": "2b229e563ca17829",
-   "title": "Where the Cycles Go: SLH-DSA Verification on the ESP32-C3 and the Cost of the Hash Driver",
+   "title": "Where the Cycles Go: SLH-DSA Verification on ESP32 Microcontrollers and the Cost of the Hash Interface",
    "url": "https://eprint.iacr.org/2026/3265",
-   "summary": "Hardware SHA-256 engines are common on microcontrollers, and the SHA2 instantiation of SLH-DSA (FIPS 205) is built from SHA-256, so one would expect them to make signature verification fast. A recent study on the ESP32-C6 found a speed-up of only 1.16x for SLH-DSA-SHA2-128s. We measure SLH-DSA verification on the ESP32-C3 (RV32IMC, 160 MHz) and…",
+   "summary": "Hardware SHA-256 engines are common on microcontrollers, and the SHA2 instantiation of SLH-DSA (FIPS 205) is built from SHA-256, so one would expect them to make signature verification fast. A recent study on the ESP32-C6 found a speed-up of only 1.16x for SLH-DSA-SHA2-128s. We measure SLH-DSA verification on seven chips (the ESP32-C3, C6, C5, H2…",
    "source": "IACR ePrint",
    "category": "Recherche",
    "lang": "en",
@@ -30905,53 +30952,6 @@
    "date": "2026-10-05T13:00:00Z",
    "first_seen": "2026-10-19T14:47:11Z",
    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M45M6F7F4N2RT9KMZ0Q5DRQT.png",
-   "lang": "en"
-  },
-  {
-   "id": "7b0db41b4332c86e",
-   "title": "One year later: the power of 1.1.1.1 interns",
-   "url": "https://blog.cloudflare.com/one-year-later-1111-interns/",
-   "summary": "A year after announcing our goal to hire 1,111 interns, more than 750 early-career builders have shipped real products across 48 teams at Cloudflare. From Birthday Week launches to post-quantum security, our interns prove that AI amplifies human potential instead of replacing it.",
-   "source": "Cloudflare Blog",
-   "category": "Industrie",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-05T13:00:00Z",
-   "first_seen": "2026-10-19T14:47:11Z",
-   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M40BZTRXM8420FKPHKZ2HBJT.png",
-   "lang": "en"
-  },
-  {
-   "id": "c1da0b2ea6fe88e4",
-   "title": "Xiphera’s new chip builds a secure foundation with post-quantum crypto",
-   "url": "https://quantumzeitgeist.com/post-quantum-crypto-xipheras-chip-foundation/",
-   "summary": "Xiphera announces the launch of nQrux Root of Trust, the latest addition to its nQrux product family, providing a hardware-based foundation of trust for secure hardware systems. Developed as part of an ESA General Support Technology Programme (GSTP) project, the technology features Post-Quantum Cryptography (PQC) for quantum-resilient hardware…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "QKD"
-   ],
-   "date": "2026-10-05T12:53:17Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/xipheras-chip-foundation-post-quantum-crypto.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "8f7fd47743b79100",
-   "title": "QNu Labs and partners send quantum keys 5.56km through the air",
-   "url": "https://quantumzeitgeist.com/bisag-n-qnu-partnership-quantum-labs/",
-   "summary": "QNu Labs, BISAG-N, and IIT Gandhinagar achieved India’s first 5.56km free-space quantum key distribution (QKD) link, integrating quantum security with BISAG-N’s Vedic Kavach platform.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-05T11:15:38Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/qnu-labs-and-partners-send-quantum-keys-556km-scaled.jpg",
    "lang": "en"
   }
  ]
