@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:07:52Z",
+ "generated_at": "2026-12-26T14:14:27Z",
  "count": 2000,
  "sources": [
   {
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 91
+   "kept": 92
   },
   {
    "name": "The Quantum Insider",
@@ -363,9 +363,54 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-26T07:07:52Z",
+   "date": "2026-12-26T14:14:27Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "bb8bfa20fbb31530",
+   "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+   "url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+   "summary": "Insider brief Scott Pakin, a computer scientist at Los Alamos National Laboratory and chief scientist on the Quantum Science Center’s leadership team, calls today’s quantum computers “interesting toys” and “physics experiments” in the latest episode of The Quantum Kid. He expects quantum computers and supercomputers to stay good at different…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-26T13:04:10Z",
+   "first_seen": "2026-12-26T14:14:27Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/quantum-computers-vs-supercomputers-los-alamos.jpg"
+  },
+  {
+   "id": "841d8598bc973dd8",
+   "title": "New code shrinks post-quantum signatures for tiny microcontrollers",
+   "url": "https://quantumzeitgeist.com/technical-kosice-post-quantum-signatures-code/",
+   "summary": "IoT firmware updates face quantum threats to RSA/ECC, but new SQIsign 3.0 verification shrinks code size for Arm Cortex-M microcontrollers, using just 200-byte signatures.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-26T11:20:49Z",
+   "first_seen": "2026-12-26T14:14:27Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/new-code-shrinks-post-quantum-signatures-for-tiny.jpg"
+  },
+  {
+   "id": "71b25f8237a62a5d",
+   "title": "Ripple and XRP Ledger Foundation speed up post-quantum security plans",
+   "url": "https://quantumzeitgeist.com/post-quantum-security-ripple-xrp-foundation/",
+   "summary": "Ripple & XRPL Foundation are speeding up XRP Ledger’s transition to a future resistant to quantum computing threats, targeting PQ signatures for validator vote by Q1 2027.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-26T11:13:04Z",
+   "first_seen": "2026-12-26T14:14:27Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ripple-xrp-ledger-foundation-speed-up.jpg"
   },
   {
    "id": "96d0a0765093bae7",
@@ -988,7 +1033,7 @@
    "id": "fd693b1321e45a3c",
    "title": "Performance Analysis of Additional Signatures for Post-Quantum Cryptography",
    "url": "https://eprint.iacr.org/2026/3596",
-   "summary": "The diversification of post-quantum digital signatures makes implementation-level performance evidence important for cryptographic migration. This paper analyses a benchmark of liboqs 0.18.0-dev conducted on an Amazon Web Services (AWS) EC2 \\texttt{t3.medium} instance running 64-bit Windows. The benchmark covers 293 complete parameter-set and…",
+   "summary": "At present, three main post-quantum digital signature methods have evolved: ML-DSA (FIPS 204), SLH-DSA (FIPS 205), and FN-DSA (FIPS 206). These assessments normally involve understanding the balance between key-generation, signing, and verification times and public-key and signature sizes. While the lattice approaches of ML-DSA and FN-DSA, and the…",
    "source": "IACR ePrint",
    "category": "Recherche",
    "lang": "en",
@@ -30907,54 +30952,6 @@
    "date": "2026-10-05T11:15:38Z",
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/qnu-labs-and-partners-send-quantum-keys-556km-scaled.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "bcd51559ea962a7b",
-   "title": "Crypto-Agility for Digital Assets: Chains Are Planning One Post-Quantum Change When They Will Need Several",
-   "url": "https://postquantum.com/post-quantum/crypto-agility-digital-assets/",
-   "summary": "Zcash replaced a flawed proof circuit and sealed a pool then worth $1.7 billion within 60 days. Bitcoin and Ethereum are planning one post-quantum change. Crypto-agility means a chain can change its cryptography again, and retire what it replaced. The post Crypto-Agility for Digital Assets: Chains Are Planning One Post-Quantum Change When They…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-05T07:23:05Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/crypto-agility-digital-assets-1170x744.jpg"
-  },
-  {
-   "id": "2b2f4794e012ac29",
-   "title": "Researchers Verify Quantum Coherence with Experiment",
-   "url": "https://quantumzeitgeist.com/quantum-coherence-basis-independent-experimental-verification/",
-   "summary": "Can multiple quantum states share a single measure of connectedness beyond simple superposition? Experiments now demonstrate this is possible, quantifying ‘set coherence’, a unified property applicable to groups of entangled particles rather than individuals. This advance enables precise analysis of communication systems like BB84, revealing its…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-04T18:45:18Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-verify-quantum-coherence-with-experiment-scaled.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "3f0350e97dfa405f",
-   "title": "Researchers Build Resilient Oblivious Transfer Protocol",
-   "url": "https://quantumzeitgeist.com/device-independent-oblivious-transfer-security-protocol/",
-   "summary": "Previous methods for dependable oblivious transfer demanded either bounded quantum storage or restrictions on potential attacks. Now, protocols exist constructing this secure communication solely from post-quantum one-way functions, removing those limitations entirely. This advance broadens possibilities within device-independent cryptography by…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-10-04T18:40:35Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/researchers-build-resilient-oblivious-transfer-protocol-scaled.jpg",
    "lang": "en"
   }
  ]
