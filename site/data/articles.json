@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T01:57:11Z",
+ "generated_at": "2026-12-27T08:36:28Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 28
+   "kept": 27
   },
   {
    "name": "arXiv quant-ph",
@@ -363,7 +363,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-27T01:57:11Z",
+   "date": "2026-12-27T08:36:28Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -430,6 +430,22 @@
    "date": "2026-12-26T19:40:26Z",
    "first_seen": "2026-12-26T22:41:05Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/pramatra-space-qkd-chips-30-crore.jpg"
+  },
+  {
+   "id": "01ad4481087242c7",
+   "title": "Researchers Say Breaking the BN254 Curve Would Cost Hundreds of Millions of Dollars, but Only Once",
+   "url": "https://postquantum.com/security-pqc/bn254-break-cost-estimate/",
+   "summary": "Two researchers calculated what it would cost to break BN254, the curve behind many Ethereum proofs. The price in their summary is the lower of two estimates. After one large computation, an attacker could forge proofs in many systems. The post Researchers Say Breaking the BN254 Curve Would Cost Hundreds of Millions of Dollars, but Only Once…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-26T17:00:00Z",
+   "first_seen": "2026-12-27T08:36:28Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/BN254-1170x744.png"
   },
   {
    "id": "bb8bfa20fbb31530",
@@ -539,6 +555,24 @@
    "date": "2026-12-25T16:27:11Z",
    "first_seen": "2026-12-25T20:54:34Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/fujitsu-maps-out-post-quantum-cryptography.png"
+  },
+  {
+   "id": "8ab67ceb495c9789",
+   "title": "Japan Sets a 2031 Milestone for Moving Priority Government Systems to Post-Quantum Cryptography",
+   "url": "https://postquantum.com/quantum-policy/japan-pqc-priority-systems/",
+   "summary": "Japanese Prime Minister Sanae Takaichi asked her ministers to advance the migration of priority systems to post-quantum cryptography by 2031. She didn't say whether it has to be finished by then. Suppliers can already see which algorithms the government recommends. The post Japan Sets a 2031 Milestone for Moving Priority Government Systems to…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-25T14:00:00Z",
+   "first_seen": "2026-12-27T08:36:28Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/Japan-PQC-1170x744.jpg"
   },
   {
    "id": "ce7e69591ccf06a1",
@@ -800,6 +834,52 @@
    ],
    "date": "2026-12-25T05:00:00Z",
    "first_seen": "2026-12-25T08:09:27Z"
+  },
+  {
+   "id": "f2b527fbf1dea428",
+   "title": "SOVA-Q cuts false negatives in quantum-vulnerable code analysis",
+   "url": "https://quantumzeitgeist.com/umd-sova-q-cuts-false-negatives/",
+   "summary": "SOVA-Q improves quantum-vulnerable code analysis, reducing false negatives and achieving 99.66% recall on 602 code occurrences.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-25T02:44:47Z",
+   "first_seen": "2026-12-27T08:36:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/sova-q-cuts-false-negatives-quantum.jpg"
+  },
+  {
+   "id": "5c84806fea9c3a4a",
+   "title": "New circuits cut qubit count for breaking elliptic-curve encryption",
+   "url": "https://quantumzeitgeist.com/cas-elliptic-curve-encryption-circuits-cut/",
+   "summary": "New circuits reduce qubit needs for solving the elliptic-curve discrete logarithm problem (ECDLP), a key step in breaking widely used cryptographic systems.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-27T08:36:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/circuits-cut-qubit-count-breaking-elliptic.png"
+  },
+  {
+   "id": "648876aa20b6d6cc",
+   "title": "Delft Researchers Link Two Qubits on a Diamond Chip That Has More Than 8,000 Intact Waveguides",
+   "url": "https://postquantum.com/quantum-research/delft-tin-vacancy-entanglement/",
+   "summary": "A team at QuTech linked two qubits in separate waveguides on one diamond chip. Of its 8,336 waveguides, 99% were intact, so researchers could one day run many links in parallel. So far, the team has shown one. The post Delft Researchers Link Two Qubits on a Diamond Chip That Has More Than 8,000 Intact Waveguides appeared first on PostQuantum -…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-24T19:00:00Z",
+   "first_seen": "2026-12-27T08:36:28Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/Diamond-Chip-Qubits-1170x744.png"
   },
   {
    "id": "1415783fa4552a88",
@@ -30868,85 +30948,6 @@
    ],
    "date": "2026-10-07T15:57:11Z",
    "first_seen": "2026-10-20T13:01:42Z"
-  },
-  {
-   "id": "085dd2a5931e8259",
-   "title": "SAMA pushes banks for quantum-safe encryption inventory now",
-   "url": "https://quantumzeitgeist.com/quantum-safe-encryption-inventory-sama-pushes/",
-   "summary": "SAMA, Saudi Arabia’s central bank, expects financial institutions to assess risks from future quantum computing power.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique",
-    "PQC"
-   ],
-   "date": "2026-10-07T10:33:59Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/sama-pushes-banks-quantum-safe-encryption-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "7a5e536947c4e484",
-   "title": "US Agencies Had Until May 2023 to Inventory Quantum-Vulnerable Cryptography. Auditors Found One of 24 Inventories Complete.",
-   "url": "https://postquantum.com/security-pqc/us-cryptographic-inventory-audit/",
-   "summary": "Washington called the federal inventory of quantum-vulnerable cryptography comprehensive in 2023. An audit made public on October 6 checked the inventories against agencies' own records and asked sampled agencies for evidence. One passed, and most sampled entries had no documentation. The post US Agencies Had Until May 2023 to Inventory…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-07T08:25:17Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/gao-pqc-audit-1170x744.jpg"
-  },
-  {
-   "id": "ff7790a2bf76f490",
-   "title": "Modular Quantum Error Correction: 10x in Simulation",
-   "url": "https://postquantum.com/quantum-research/google-modular-error-correction/",
-   "summary": "Google Quantum AI and DeepMind simulated a modular error-correction memory that needs a tenth of the surface code's physical qubits per logical qubit. The abstract's 30× figure comes from codes too large to simulate. The post Modular Quantum Error Correction: 10x in Simulation appeared first on PostQuantum - Quantum Computing, Quantum Security…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques",
-    "PQC"
-   ],
-   "date": "2026-10-06T21:07:27Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/google-modular-error-correction-1170x744.jpg"
-  },
-  {
-   "id": "140933621e8d8cc7",
-   "title": "Ericsson, Singtel and partners test quantum-safe networks in Singapore",
-   "url": "https://quantumzeitgeist.com/ericsson-singtel-partnership-test-quantum-safe/",
-   "summary": "Singapore is piloting quantum-safe networks with a May 2026 framework, uniting Ericsson, Singtel, IMDA, and NCS.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-06T16:22:38Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/ericsson-singtel-and-partners-test-quantum-safe-networks.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "c6fa3f32f09dcbb2",
-   "title": "Algorand leads major chains with live quantum-safe signatures",
-   "url": "https://quantumzeitgeist.com/quantum-safe-signatures-algorand-leads-major/",
-   "summary": "Almost no blockchains are quantum resistant, as every major chain today settles ownership with elliptic-curve signatures vulnerable to quantum computers. Algorand leads major chains with live quantum-safe signatures, having used the Falcon scheme since 2022 and adding a native opcode in the September 2024 consensus upgrade.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-06T16:14:35Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/algorand-leads-major-chains-live-quantum.jpg",
-   "lang": "en"
   }
  ]
 }
