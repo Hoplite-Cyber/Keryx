@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:36:28Z",
+ "generated_at": "2026-12-27T15:36:53Z",
  "count": 2000,
  "sources": [
   {
@@ -363,9 +363,42 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-27T08:36:28Z",
+   "date": "2026-12-27T15:36:53Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "048010caaf07f061",
+   "title": "Vellore Institute of Technology tests quantum-safe Wi-Fi handshake",
+   "url": "https://quantumzeitgeist.com/quantum-safe-wi-fi-vellore-technology/",
+   "summary": "Vellore Institute of Technology researchers tested PQ-SAE, a hybrid extension to WPA3’s Simultaneous Authentication of Equals, bolstering security against quantum computer attacks.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-27T11:00:09Z",
+   "first_seen": "2026-12-27T15:36:53Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/vellore-institute-technology-tests-quantum-safe.png"
+  },
+  {
+   "id": "1c259915df057140",
+   "title": "Cryptography Consulting Releases Post-Quantum Transition Guide",
+   "url": "https://quantumzeitgeist.com/cryptography-consulting-transition-guide-post-quantum/",
+   "summary": "Cryptography Consulting released the Post-Quantum Transition Guide, a free resource to help organizations plan migration to post-quantum cryptography. The guide covers 118 software packages across 11 categories and explains how to verify cryptography used in production.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-27T09:05:40Z",
+   "first_seen": "2026-12-27T15:36:53Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/cryptography-consulting-post-quantum-transition-guide-1.png"
   },
   {
    "id": "0e16fad44ef5147a",
@@ -30918,36 +30951,6 @@
    "date": "2026-10-08T07:22:58Z",
    "first_seen": "2026-10-26T09:55:10Z",
    "image": "https://postquantum.com/wp-content/uploads/2026/10/europol-pqc-1170x744.jpg"
-  },
-  {
-   "id": "f3652a5d581e8187",
-   "title": "Error semitransparent universal control of a bosonic logical qubit",
-   "url": "https://www.nature.com/articles/s41467-026-78317-y",
-   "summary": "",
-   "source": "Nature – information quantique",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-08T00:00:00Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "05b28db2683e85a7",
-   "title": "Cryptographie post-quantique : l’échéance devient réglementaire",
-   "url": "https://www.riskinsight-wavestone.com/2026/10/cryptographie-post-quantique-lecheance-devient-reglementaire/",
-   "summary": "Si l’informatique quantique était hier l’apanage des experts et des revues spécialisées, elle est aujourd’hui largement relayée dans la presse grand public, et tous les régulateurs majeurs se sont saisis du sujet. Cette médiatisation a contribué à multiplier les alertes,... Cet article Cryptographie post-quantique : l’échéance devient…",
-   "source": "Wavestone RiskInsight",
-   "category": "Industrie",
-   "lang": "fr",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-07T15:57:11Z",
-   "first_seen": "2026-10-20T13:01:42Z"
   }
  ]
 }
