@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:58:39Z",
+ "generated_at": "2026-12-27T23:39:58Z",
  "count": 2000,
  "sources": [
   {
@@ -54,9 +54,8 @@
   {
    "name": "IACR ePrint",
    "category": "Recherche",
-   "ok": true,
-   "fetched": 100,
-   "kept": 27
+   "ok": false,
+   "error": "HTTPError: HTTP Error 521: <none>"
   },
   {
    "name": "arXiv quant-ph",
@@ -363,9 +362,42 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-27T19:58:39Z",
+   "date": "2026-12-27T23:39:58Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "39ae4fa8def13878",
+   "title": "Canada Proposes C$200 Million to Keep Its Quantum Companies but Doesn’t Say How Long They Have to Stay",
+   "url": "https://postquantum.com/quantum-policy/canadian-quantum-champions-program/",
+   "summary": "D-Wave borrowed C$40 million from Canada and promised to keep its head office there open. Its executive office has been in the US since 2023. I'd ask for four things before Canada pays the next companies. The post Canada Proposes C$200 Million to Keep Its Quantum Companies but Doesn’t Say How Long They Have to Stay appeared first on PostQuantum -…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-27T23:38:12Z",
+   "first_seen": "2026-12-27T23:39:58Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/canada-quantum-machine-1170x745.jpg"
+  },
+  {
+   "id": "1fddb9980a7e3a83",
+   "title": "A Cryptographic Center of Excellence Is Not Enough if Nobody in It Can Order a Change",
+   "url": "https://postquantum.com/pqc-governance/cryptographic-center-of-excellence/",
+   "summary": "Gartner advises companies to set up a cryptographic center of excellence. I agree, but its head must also be able to order a change, stop a release and refuse a product, even after the migration is finished. The post A Cryptographic Center of Excellence Is Not Enough if Nobody in It Can Order a Change appeared first on PostQuantum - Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-27T17:00:00Z",
+   "first_seen": "2026-12-27T23:39:58Z",
+   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
   },
   {
    "id": "048010caaf07f061",
@@ -3068,6 +3100,24 @@
    "date": "2026-12-21T21:00:00Z",
    "first_seen": "2026-12-23T10:14:44Z",
    "image": "https://postquantum.com/wp-content/uploads/2026/12/OpenAI-Usage-Policy-AI-Cryptography-1170x744.png"
+  },
+  {
+   "id": "2a31dc429871e199",
+   "title": "US Commission Wants a 24-Month Deadline for Post-Quantum Cryptography, but Cites Little Evidence That China Harvests Encrypted Data",
+   "url": "https://postquantum.com/quantum-policy/us-china-commission-pqc-deadline/",
+   "summary": "A US commission says evidence suggests China is collecting encrypted data to decrypt later. I found little proof in the commission's sources, but Danish intelligence considers it likely. Congress should set the proposed 24-month post-quantum deadline and fund the migration. The post US Commission Wants a 24-Month Deadline for Post-Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-21T20:00:00Z",
+   "first_seen": "2026-12-27T23:39:58Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/US-Commission-Quantum-PQC-HNDL-1170x744.jpg"
   },
   {
    "id": "f345d77b9c34944f",
@@ -30903,54 +30953,6 @@
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-xchange-agency-sites-phio-tx-scaled.jpeg",
    "lang": "en"
-  },
-  {
-   "id": "c73cedda6c909371",
-   "title": "Turning Ideas into QPU Experiments: How Agentic Workflows Make Quantum Computing More Accessible",
-   "url": "https://www.pasqal.com/blog/turning-ideas-into-qpu-experiments-how-agentic-workflows-make-quantum-computing-more-accessible/",
-   "summary": "Author: Jaap Kautz Cloud access has made quantum processors easier to reach, but running a useful experiment still requires a significant amount of technical work. A starting point for a quantum experiment can be a published protocol, a patent, a technical note, or simply a research idea that has not yet been translated into hardware... The post…",
-   "source": "Pasqal",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-08T11:57:12Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://www.pasqal.com/wp-content/uploads/2026/10/image_134f3e.png?w=676&h=399&quality=80&strip=all"
-  },
-  {
-   "id": "dae866a1ec2bc978",
-   "title": "Banks assess quantum threat in live SpecterAI workshop",
-   "url": "https://quantumzeitgeist.com/specterai-banks-assess-quantum-threat-live/",
-   "summary": "At the Asia Fintech Forum, SpecterAI Quantum Security led a workshop where over 40 participants from banks assessed their timelines for migrating to quantum-resistant cryptography.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-10-08T08:14:27Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/banks-assess-quantum-threat-live-specterai-scaled.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "739b9f54c7b072e8",
-   "title": "Europol Urges Early Action on Quantum Threats to Crypto Wallets and Stored Data",
-   "url": "https://postquantum.com/security-pqc/europol-quantum-reports-crypto-hndl/",
-   "summary": "Europol's October 2026 reports place quantum risk on wallet signing keys and long-lived data. Since they were drafted, the IETF has published post-quantum OpenPGP and the hybrid TLS standards behind key exchange already running in major software. The post Europol Urges Early Action on Quantum Threats to Crypto Wallets and Stored Data appeared…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-08T07:22:58Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/europol-pqc-1170x744.jpg"
   }
  ]
 }
