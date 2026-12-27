@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:41:05Z",
+ "generated_at": "2026-12-27T01:57:11Z",
  "count": 2000,
  "sources": [
   {
@@ -363,9 +363,26 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-26T22:41:05Z",
+   "date": "2026-12-27T01:57:11Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "0e16fad44ef5147a",
+   "title": "X25519MLKEM768 gains quantum-safe support across six endpoints tested",
+   "url": "https://quantumzeitgeist.com/sonicium-quantum-x25519mlkem768-gains-safe-support/",
+   "summary": "A platform migrating to post-quantum cryptography found X25519MLKEM768 was selected across six endpoints, successfully used in 11 of 12 TLS 1.3 handshakes.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-26T22:43:56Z",
+   "first_seen": "2026-12-27T01:57:11Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/x25519mlkem768-gains-quantum-safe-support-across.png"
   },
   {
    "id": "2d89f9d18177d095",
@@ -460,6 +477,35 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/ripple-xrp-ledger-foundation-speed-up.jpg"
   },
   {
+   "id": "3eb72fd0322fc6ac",
+   "title": "Reed: Post-Quantum-Secure Byzantine Consensus via Coded Authentication",
+   "url": "https://eprint.iacr.org/2026/3640",
+   "summary": "Post-quantum signatures can make quorum certificates expensive to transmit. QUASI is a recently introduced family of post-quantum aggregate signature protocols operating in a newly conceived regime: when honest parties already agree on a statement, each party authenticates only a few symbols of its encoding. We introduce Reed, a Byzantine…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-26T00:17:55Z",
+   "first_seen": "2026-12-27T01:57:11Z"
+  },
+  {
+   "id": "7083a9611369297c",
+   "title": "A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition",
+   "url": "https://eprint.iacr.org/2026/3637",
+   "summary": "In the standardization and concrete parameter selection of lattice-based Fiat–Shamir signatures—such as ML-DSA (Dilithium), HAETAE, Gärtner's schemes, and Shuttle—security analyses routinely treat self-target assumptions (SelfTargetMSIS and BimodalSelfTargetMSIS) as asymptotically equivalent to MSIS and Module-LWE (MLWE). However, this asymptotic…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD"
+   ],
+   "date": "2026-12-25T17:20:27Z",
+   "first_seen": "2026-12-27T01:57:11Z"
+  },
+  {
    "id": "96d0a0765093bae7",
    "title": "EU lawmakers want faster quantum-safe move after OpenAI and Anthropic findings",
    "url": "https://quantumzeitgeist.com/eu-parliament-post-quantum-openai-anthropic/",
@@ -495,6 +541,35 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/fujitsu-maps-out-post-quantum-cryptography.png"
   },
   {
+   "id": "ce7e69591ccf06a1",
+   "title": "Low-Space Quantum Circuits for Binary Elliptic-Curve Discrete Logarithms",
+   "url": "https://eprint.iacr.org/2026/3634",
+   "summary": "Solving the elliptic-curve discrete logarithm problem (ECDLP) with Shor's algorithm is a central benchmark of quantum cryptanalysis, where logical qubit width is a key early hardware bottleneck. Over binary elliptic curves ($\\F_{2^n}$), we focus on lowering the logical workspace of end-to-end circuits based on Fermat/Itoh--Tsujii inversion, which…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-25T13:37:46Z",
+   "first_seen": "2026-12-27T01:57:11Z"
+  },
+  {
+   "id": "b51497232b2819b7",
+   "title": "Predicate Inner Product Functional Encryption from Ring Learning with Errors",
+   "url": "https://eprint.iacr.org/2026/3632",
+   "summary": "Functional encryption (FE) enables fine-grained access control over encrypted data, allowing a user to compute specific functions of a plaintext while learning nothing beyond the intended output. In this work, we propose ring-LWE (RLWE)-based constructions of predicate encryption (PE) and predicate inner-product functional encryption (P-IPFE) by…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-25T12:34:16Z",
+   "first_seen": "2026-12-27T01:57:11Z"
+  },
+  {
    "id": "c76cfef6fd9d6a2e",
    "title": "Merkle Tree Certificates Are Right for Post-Quantum HTTPS and Wrong for Most Private Networks and Crypto Wallets",
    "url": "https://postquantum.com/post-quantum/merkle-tree-certificates-explained/",
@@ -509,6 +584,34 @@
    "date": "2026-12-25T10:22:33Z",
    "first_seen": "2026-12-25T15:46:34Z",
    "image": "https://postquantum.com/wp-content/uploads/2026/12/merkle-tree-certificate-proof-1170x744.png"
+  },
+  {
+   "id": "a8909b06a4d11f26",
+   "title": "StreamSig: Forecast-Free Streaming Aggregation of Post-Quantum Signatures for Ethereum",
+   "url": "https://eprint.iacr.org/2026/3625",
+   "summary": "Ethereum's draft design for aggregating post-quantum attestations gives a committee aggregator 2.4 seconds after vote collection to prove and broadcast an aggregate of up to 2,048 hash-based signatures. A single proof over all votes cannot start until collection ends. An aggregator can save time by proving groups of votes as they arrive, but a…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-25T08:01:47Z",
+   "first_seen": "2026-12-27T01:57:11Z"
+  },
+  {
+   "id": "20e1f8f97e3e0585",
+   "title": "PQ-SAE: A Hybrid Post-Quantum Handshake for WPA3-SAE",
+   "url": "https://eprint.iacr.org/2026/3624",
+   "summary": "WPA3 uses Simultaneous Authentication of Equals (SAE), a Dragonfly-based password-authenticated key exchange whose elliptic-curve operations are vulnerable to Shor’s algorithm on a sufficiently capable quantum computer. This paper presents PQ-SAE, an experimental hybrid extension that adds Module-Lattice-Based Key-Encapsulation Mechanism (ML- KEM)…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-25T06:42:31Z",
+   "first_seen": "2026-12-27T01:57:11Z"
   },
   {
    "id": "25af8b0ebe863c35",
@@ -30843,115 +30946,6 @@
    "date": "2026-10-06T16:14:35Z",
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/algorand-leads-major-chains-live-quantum.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "25d9a2a29c43cbef",
-   "title": "PoP! Goes the VOLE: Shorter Proofs of Possession for KEM Certificates",
-   "url": "https://eprint.iacr.org/2026/2375",
-   "summary": "Post-quantum protocols such as KEMTLS (Schwabe, Stebila, and Wiggers, CCS ’20) proposed to authenticate with key encapsulation mechanisms (KEMs) by replacing TLS handshake signing operations. Issuing certificates with a KEM public key (KEM-based certificates) automatically via ACME protocol requires protocol modifications. Certificate authorities…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-06T07:44:58Z",
-   "first_seen": "2026-12-14T21:42:59Z"
-  },
-  {
-   "id": "b7ffa1684010103f",
-   "title": "PQShield expands leadership as PQC adoption acceleratesWe’re excited to welcome: Hal Conklin as CCO, driving global commercial growth & US expansion, and Gemma Ungoed-Thomas as Sovereign Advisor.",
-   "url": "https://pqshield.com/pqshield-expands-leadership-as-pqc-adoption-accelerates/",
-   "summary": "",
-   "source": "PQShield – actualités",
-   "category": "Industrie",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-06T00:00:00Z",
-   "first_seen": "2026-10-19T14:49:59Z",
-   "lang": "en"
-  },
-  {
-   "id": "413a80982fadd291",
-   "title": "Dutch Quantum Strategy Says Prepare for Q-Day Around 2030. Medium-Risk Systems Have Until 2035.",
-   "url": "https://postquantum.com/security-pqc/netherlands-quantum-strategy-pqc-deadlines/",
-   "summary": "Dutch central-government organizations are asked to move high-risk systems to post-quantum cryptography by the end of 2030 under a new national strategy, which expects a CRQC between 2029 and 2035 and adds no money for the migration. The post Dutch Quantum Strategy Says Prepare for Q-Day Around 2030. Medium-Risk Systems Have Until 2035. appeared…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "QKD",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-05T17:41:02Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/netherlands-quantum-strategy-pqc-1170x744.jpg"
-  },
-  {
-   "id": "c3dc4179acdecff6",
-   "title": "Directed execution: same performance, more control",
-   "url": "https://research.ibm.com/blog/directed-execution?utm_medium=rss&utm_source=rss",
-   "summary": "See, customize, and extend how your circuits use the error mitigation and correction methods researchers are exploring today on IBM quantum hardware",
-   "source": "IBM Research",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-05T16:30:00Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "b87f780b15690a34",
-   "title": "NCSC urges firms to build quantum-safe resilience with PQC migration",
-   "url": "https://quantumzeitgeist.com/ncsc-urges-firms-quantum-safe-resilience/",
-   "summary": "The NCSC recognizes the need for firms to begin planning for post-quantum cryptography (PQC) migration, setting key target dates—like 2026 for discovery—to address future quantum computing threats.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "Normes & politiques",
-    "QKD"
-   ],
-   "date": "2026-10-05T15:11:14Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/ncsc-urges-firms-quantum-safe-resilience-scaled.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "0a1153bd36f3bc66",
-   "title": "Science Applications International Corp Adds Post-Quantum Security with ISC Deal",
-   "url": "https://quantumzeitgeist.com/isc-post-quantum-security-science-applications/",
-   "summary": "SAIC acquired Information Security Corporation, bolstering capabilities in zero trust and transitioning to cryptography resilient against quantum computing threats.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-10-05T13:11:41Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/science-applications-international-corp-adds-post.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "b898bf00014d48c5",
-   "title": "Everything we launched during Birthday Week 2026",
-   "url": "https://blog.cloudflare.com/birthday-week-2026-wrap-up/",
-   "summary": "We celebrated our 16th birthday with 46 announcements across open source, post-quantum security, AI agents, and developer platform upgrades. Here’s a day-by-day roundup of everything we shipped.",
-   "source": "Cloudflare Blog",
-   "category": "Industrie",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-05T13:00:00Z",
-   "first_seen": "2026-10-19T14:47:11Z",
-   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M45M6F7F4N2RT9KMZ0Q5DRQT.png",
    "lang": "en"
   }
  ]
