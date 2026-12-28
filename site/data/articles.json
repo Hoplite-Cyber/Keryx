@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:16:52Z",
+ "generated_at": "2026-12-28T22:34:12Z",
  "count": 2000,
  "sources": [
   {
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 93
+   "kept": 92
   },
   {
    "name": "The Quantum Insider",
@@ -292,7 +292,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Futura Sciences",
@@ -363,9 +363,43 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-28T12:16:52Z",
+   "date": "2026-12-28T22:34:12Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "cae022694bfda85a",
+   "title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+   "summary": "L'objectif est de protéger les échanges contre les futures capacités de déchiffrement des ordinateurs quantiques, mais aussi contre les attaques dites « collecter maintenant, déchiffrer plus tard ».",
+   "source": "Le Monde Informatique – quantique",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-28T14:27:14Z",
+   "first_seen": "2026-12-28T22:34:12Z",
+   "image": "https://cdn.overlord.media/images_5_309ef3a4ba.jpeg"
+  },
+  {
+   "id": "5133ba24a827215d",
+   "title": "Penta Security launches centre to guide firms to post-quantum security",
+   "url": "https://quantumzeitgeist.com/penta-security-centre-guide-firms-post/",
+   "summary": "Penta Security has opened its PQC Migration Center to help organizations transition to post-quantum cryptography (PQC). The center provides guidance on the fundamentals of PQC, where organizations should begin preparations, and how to implement PQC in existing systems.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-28T13:39:02Z",
+   "first_seen": "2026-12-28T22:34:12Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/penta-security-centre-guide-firms-post.png"
   },
   {
    "id": "ca6363a15e53b3cb",
@@ -411,6 +445,20 @@
    "date": "2026-12-28T09:12:11Z",
    "first_seen": "2026-12-28T12:16:52Z",
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/SEALSQ-Quantum-Security-in-Blue-Violet-Waves-1.png"
+  },
+  {
+   "id": "31a90ee0cc6dbaee",
+   "title": "Courbes elliptiques et transition post-quantique",
+   "url": "https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/",
+   "summary": "",
+   "source": "ANSSI",
+   "category": "Officiel",
+   "lang": "fr",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-18T13:26:57Z"
   },
   {
    "id": "39ae4fa8def13878",
@@ -1354,6 +1402,21 @@
    ],
    "date": "2026-12-24T00:23:36Z",
    "first_seen": "2026-12-26T07:07:52Z"
+  },
+  {
+   "id": "ca580a375cb9ad6b",
+   "title": "Brale launches Nx protocol for post-quantum stablecoin clearing",
+   "url": "https://quantumzeitgeist.com/brale-protocol-post-quantum-stablecoin-clearing/",
+   "summary": "Brale today announced the launch of Nx, a protocol that clears stablecoin transfers in real time using post-quantum signatures. Nx is available to all Brale clients through the Brale API, and gives stablecoins safe passage across 30 blockchains and ecosystems.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-24T00:00:00Z",
+   "first_seen": "2026-12-28T22:34:12Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/brale-nx-protocol-post-quantum-stablecoin.jpg"
   },
   {
    "id": "79e23e5cdc323b27",
@@ -4720,20 +4783,6 @@
    ],
    "date": "2026-12-18T00:08:21Z",
    "first_seen": "2026-12-11T17:11:06Z"
-  },
-  {
-   "id": "31a90ee0cc6dbaee",
-   "title": "Courbes elliptiques et transition post-quantique",
-   "url": "https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/",
-   "summary": "",
-   "source": "ANSSI",
-   "category": "Officiel",
-   "lang": "fr",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-12-18T00:00:00Z",
-   "first_seen": "2026-12-18T13:26:57Z"
   },
   {
    "id": "0a1f603b54d65b94",
@@ -30910,54 +30959,6 @@
    "date": "2026-10-09T05:53:14Z",
    "first_seen": "2026-12-03T15:22:48Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/can-psiquantums-construct-unlock-faster-quantum-innovation.webp"
-  },
-  {
-   "id": "3d8107973374a669",
-   "title": "Lattice Semiconductor wins cybersecurity award for quantum-proof chips",
-   "url": "https://quantumzeitgeist.com/lattice-semiconductor-win-wins-cybersecurity-award/",
-   "summary": "Lattice Semiconductor’s MachXO5-NX TDQ FPGA family earned a 2026 CyberSecurity Breakthrough Award, recognized for its post-quantum cryptography solution.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-10-09T05:53:03Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "lang": "en"
-  },
-  {
-   "id": "e83e939a7234e1e6",
-   "title": "Pentagon’s $350 Million Quantum Package Backs DARPA Testing and PsiQuantum Manufacturing",
-   "url": "https://postquantum.com/industry-news/pentagons-350-million-quantum/",
-   "summary": "The Pentagon’s $350 million quantum package combines DARPA verification funding with conditional manufacturing finance for PsiQuantum. A parallel applications effort will bring quantum researchers and defense users together to define what future machines should actually do. The post Pentagon’s $350 Million Quantum Package Backs DARPA Testing and…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-09T02:38:45Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/pentagon-quantum-computer-1170x693.jpg"
-  },
-  {
-   "id": "42211c515924eb65",
-   "title": "DARPA Advances Four More Quantum Companies to Stage C",
-   "url": "https://postquantum.com/industry-news/darpa-quantum-benchmarking-stage-c/",
-   "summary": "Six quantum companies have reached DARPA’s final evaluation stage. As Atom Computing, Diraq, IBM and IonQ join Microsoft and PsiQuantum, we examine the funding, hardware evidence and what Stage C selection means for the prospect of economically useful quantum computing by 2033. The post DARPA Advances Four More Quantum Companies to Stage C…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques",
-    "PQC"
-   ],
-   "date": "2026-10-09T01:33:13Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/darpa-quantum-benchmarking-1170x744.jpg"
   }
  ]
 }
