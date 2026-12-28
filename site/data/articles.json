@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:39:58Z",
+ "generated_at": "2026-12-28T03:23:39Z",
  "count": 2000,
  "sources": [
   {
@@ -54,8 +54,9 @@
   {
    "name": "IACR ePrint",
    "category": "Recherche",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 521: <none>"
+   "ok": true,
+   "fetched": 100,
+   "kept": 27
   },
   {
    "name": "arXiv quant-ph",
@@ -153,7 +154,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "BleepingComputer",
@@ -221,8 +222,9 @@
   {
    "name": "Usine Digitale",
    "category": "Presse spécialisée",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "fetched": 1,
+   "kept": 0
   },
   {
    "name": "Wavestone RiskInsight",
@@ -362,7 +364,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-27T23:39:58Z",
+   "date": "2026-12-28T03:23:39Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -397,7 +399,7 @@
    ],
    "date": "2026-12-27T17:00:00Z",
    "first_seen": "2026-12-27T23:39:58Z",
-   "image": "https://postquantum.com/wp-content/uploads/2024/06/Quantum-Computer-PostQuantum-Marin-Ivezic.jpg"
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/cryptography-city-1170x744.jpg"
   },
   {
    "id": "048010caaf07f061",
