@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T03:23:39Z",
+ "generated_at": "2026-12-28T12:16:52Z",
  "count": 2000,
  "sources": [
   {
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 92
+   "kept": 93
   },
   {
    "name": "The Quantum Insider",
@@ -147,7 +147,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 30,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "The Hacker News",
@@ -222,9 +222,8 @@
   {
    "name": "Usine Digitale",
    "category": "Presse spécialisée",
-   "ok": true,
-   "fetched": 1,
-   "kept": 0
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Wavestone RiskInsight",
@@ -238,7 +237,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 160,
-   "kept": 61
+   "kept": 62
   },
   {
    "name": "ScienceDaily – informatique quantique",
@@ -364,9 +363,54 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-28T03:23:39Z",
+   "date": "2026-12-28T12:16:52Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "ca6363a15e53b3cb",
+   "title": "Quantum science and technology: highlights of 2026",
+   "url": "https://physicsworld.com/a/quantum-science-and-technology-highlights-of-2026/",
+   "summary": "How are things looking in the quantum world? Margaret Harris casts an eye over a few of the year's most interesting developments The post Quantum science and technology: highlights of 2026 appeared first on Physics World .",
+   "source": "Physics World – quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-28T10:00:17Z",
+   "first_seen": "2026-12-28T12:16:52Z",
+   "image": "https://physicsworld.com/wp-content/uploads/2026/01/28-01-26-einstein-slit-featured.jpg"
+  },
+  {
+   "id": "d3f0c4e3a746cb47",
+   "title": "Quantum era nears as AES and Camellia block ciphers get government nod",
+   "url": "https://quantumzeitgeist.com/cryptrec-block-ciphers-quantum-era-nears/",
+   "summary": "Japan’s government approved AES and Camellia, key symmetric-key algorithms for data encryption, for use in electronic procurement as of December 25, 2026.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-28T09:22:57Z",
+   "first_seen": "2026-12-28T12:16:52Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-era-nears-aes-camellia-block.png"
+  },
+  {
+   "id": "22b187a8ac83a29a",
+   "title": "SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments",
+   "url": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
+   "summary": "Insider Brief SEALSQ plans to allocate $150 million in 2027 to expand its U.S. semiconductor operations and pursue quantum technology investments and acquisitions. The company has earmarked $100 million for U.S. expansion, including semiconductor design, testing, post-quantum security operations in Dallas and engineering recruitment. The remaining…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-28T09:12:11Z",
+   "first_seen": "2026-12-28T12:16:52Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/SEALSQ-Quantum-Security-in-Blue-Violet-Waves-1.png"
   },
   {
    "id": "39ae4fa8def13878",
@@ -3023,6 +3067,24 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/twilio-speeds-up-post-quantum-encryption.jpg"
   },
   {
+   "id": "5f5d8465a571cfe8",
+   "title": "Marvell LiquidSecurity 2 gains NIST certification for post-quantum algorithms",
+   "url": "https://quantumzeitgeist.com/marvell-liquidsecurity-gains-nist-certification-algorithms/",
+   "summary": "Marvell Technology, Inc. announced that the Marvell LiquidSecurity 2 hardware security module (HSM) received certification from the National Institute of Standards and Technology (NIST) for two post-quantum cryptography (PQC) algorithms, ML-KEM and ML-DSA, as defined in FIPS 203 and FIPS 204. This new PQC certification builds upon the FIPS 140-3…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-28T12:16:52Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/marvell-liquidsecurity-2-gains-nist-certification.png"
+  },
+  {
    "id": "94c846e31ff3d5cc",
    "title": "Post-quantum encryption is ready to use, says a researcher who helped shape it",
    "url": "https://quantumzeitgeist.com/nist-michigan-expert-university-explains-post/",
@@ -3679,6 +3741,21 @@
    "date": "2026-12-21T00:00:00Z",
    "first_seen": "2026-12-23T17:23:57Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/kpmg-crypto-inventory-links-business-resilience.jpg"
+  },
+  {
+   "id": "7dfd7c7fe4061d26",
+   "title": "BitGo launches post-quantum security roadmap for bitcoin wallets",
+   "url": "https://quantumzeitgeist.com/bitgo-post-quantum-security-roadmap-wallets/",
+   "summary": "BitGo published its post-quantum security roadmap and aims to bring the share of bitcoin held at addresses with unexposed public keys to 100% in Q1 2027. The company plans automated migration in Q1 2027 and targets production readiness for two post-quantum signing implementations by Q2 2027.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-28T12:16:52Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/bitgo-post-quantum-security-roadmap-bitcoin-scaled.jpg"
   },
   {
    "id": "643ca8bd621cb6ee",
@@ -30881,80 +30958,6 @@
    "date": "2026-10-09T01:33:13Z",
    "first_seen": "2026-10-26T09:55:10Z",
    "image": "https://postquantum.com/wp-content/uploads/2026/10/darpa-quantum-benchmarking-1170x744.jpg"
-  },
-  {
-   "id": "db5ee720bbf80f90",
-   "title": "Magnetar: High-speed post-quantum RV64 zkVM from standard hashes",
-   "url": "https://eprint.iacr.org/2026/2423",
-   "summary": "We describe the design, implementation, and experimental evaluation of Magnetar, a transparent proof system for RV64I program executions (i.e., a zkVM). Magnetar is the first zkVM to simultaneously satisfy the following three properties: 1. General-purpose proving. Magnetar proves programs compiled to the general-purpose RV64I ISA. An…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-10-09T00:37:27Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "f8463585bc0a024b",
-   "title": "Post-quantum authentication: Why organizations should start testing certificate ecosystems now",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/10/08/post-quantum-authentication-why-organizations-should-start-testing-certificate-ecosystems-now/",
-   "summary": "Prepare for post-quantum authentication by testing certificate ecosystems now. Learn how Microsoft’s PQC TLS Pilot Program helps advance future readiness. The post Post-quantum authentication: Why organizations should start testing certificate ecosystems now appeared first on Microsoft Security Blog .",
-   "source": "Microsoft Security Blog",
-   "category": "Industrie",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-08T20:44:28Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "c482a029633361d3",
-   "title": "Independent Study Shows Quantinuum Outperforming Superconducting Systems on Key Operations for Fault Tolerance",
-   "url": "https://www.quantinuum.com/blog/independent-study-shows-quantinuum-outperforming-superconducting-systems-on-key-operations-for-fault-tolerance",
-   "summary": "In a new independent study from the Jülich Supercomputing Centre, Quantinuum’s Helios demonstrated an approximately order-of-magnitude advantage over superconducting hardware in tests of operations essential to quantum error correction. More precisely, Helios’ effective hardware error was approximately 13 times lower at 30 data qubits and eight…",
-   "source": "Quantinuum",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-08T20:11:51Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/6ac7c16487f1a30342e712f2_JulichBenchmarking-Media-Preview.png"
-  },
-  {
-   "id": "f0bc6f0a99bc4c55",
-   "title": "Simulating NMR on a Quantum Computer: A Step Toward Practical Quantum Chemistry",
-   "url": "https://www.quantinuum.com/blog/simulating-nmr-on-a-quantum-computer-a-step-toward-practical-quantum-chemistry",
-   "summary": "In our latest work, we demonstrate the most accurate large-scale digital NMR simulation performed on quantum hardware to date. Using Quantinuum's System Model H2, we carried out an end-to-end simulation of a classically challenging NMR experiment, reproducing key spectral features that previous hardware demonstrations were unable to capture.",
-   "source": "Quantinuum",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-08T20:11:51Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/6ac65eb7f96ce906c3cd9795_Tier-2-NMR-Media-Preview.png"
-  },
-  {
-   "id": "ed3ba7085c69c61d",
-   "title": "Quantum XChange secures agency sites with Phio TX-EM",
-   "url": "https://quantumzeitgeist.com/phio-tx-em-quantum-xchange-agency/",
-   "summary": "A U.S. federal agency has deployed Quantum XChange’s Phio TX-EM solution across 15 production sites, delivering post-quantum protection without major infrastructure replacement. The deployment supports the agency’s compliance with Executive Order 14412, including a December 31, 2030 deadline, and protects sensitive data-in-motion against emerging…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-08T14:24:11Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-xchange-agency-sites-phio-tx-scaled.jpeg",
-   "lang": "en"
   }
  ]
 }
