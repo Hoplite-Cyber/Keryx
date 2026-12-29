@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:58:10Z",
+ "generated_at": "2026-12-29T20:42:28Z",
  "count": 2000,
  "sources": [
   {
@@ -112,14 +112,14 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 89
+   "kept": 90
   },
   {
    "name": "The Quantum Insider",
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "ETSI – actualités",
@@ -249,8 +249,9 @@
   {
    "name": "Nature – information quantique",
    "category": "Recherche",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
+   "ok": true,
+   "fetched": 30,
+   "kept": 3
   },
   {
    "name": "IBM Research",
@@ -363,9 +364,39 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-29T12:58:10Z",
+   "date": "2026-12-29T20:42:28Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "d90f8b63faf08f5c",
+   "title": "Quantum computer errors are down to five in a million. Will they ever reach zero?",
+   "url": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
+   "summary": "Insider brief In October, Quantinuum reported about five errors per million on its Helios quantum computer. For the long calculations companies are planning, that’s still far too many. Some errors come from outside the machine: cosmic rays hit one set of test qubits about every ten minutes. Better error correction also changes when quantum…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-29T17:44:02Z",
+   "first_seen": "2026-12-29T20:42:28Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/quantum-computer-errors-olivia-lanes-ibm.jpg"
+  },
+  {
+   "id": "a67e6d8c87e79308",
+   "title": "Rigetti installs 108-qubit quantum computer in India, C-DAC accepts system",
+   "url": "https://quantumzeitgeist.com/rigetti-computing-installs-108-qubit-quantum/",
+   "summary": "Rigetti Computing, Inc. announced the successful installation and customer acceptance of its 108-qubit Cepheus-class system at the Centre for Development of Advanced Computing (C-DAC) in Bengaluru, India. The system is the largest operational quantum computer in India to date and is now deployed at C-DAC’s supercomputing data center.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-29T13:13:15Z",
+   "first_seen": "2026-12-29T20:42:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/rigetti-installs-108-qubit-quantum-computer-scaled.jpeg"
   },
   {
    "id": "f5b6cc98cb133c70",
@@ -762,6 +793,21 @@
    ],
    "date": "2026-12-29T00:00:00Z",
    "first_seen": "2026-12-29T12:58:10Z"
+  },
+  {
+   "id": "07c1337976756225",
+   "title": "Cryptographie post-quantique",
+   "url": "https://cyber.gouv.fr/enjeux-technologiques/cryptographie-post-quantique/",
+   "summary": "",
+   "source": "ANSSI",
+   "category": "Officiel",
+   "lang": "fr",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-10-20T12:52:48Z"
   },
   {
    "id": "cae022694bfda85a",
@@ -2535,6 +2581,23 @@
    "first_seen": "2026-12-23T22:06:05Z"
   },
   {
+   "id": "98b0f5b37d104691",
+   "title": "LTM launches BlueVerse QuantumAssure to shield data from quantum threats",
+   "url": "https://quantumzeitgeist.com/post-quantum-standards-ltm-service-data/",
+   "summary": "LTM has launched BlueVerse QuantumAssure, a quantum-safe transformation offering that helps enterprises identify cryptographic risks, prepare for post-quantum standards, and build lasting crypto-agility. As AI advances cryptanalysis and quantum computing threatens encryption algorithms, security agencies are stressing the urgency of migrating to…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-23T00:00:00Z",
+   "first_seen": "2026-12-29T20:42:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/ltms-service-data-migrates-post-quantum.png"
+  },
+  {
    "id": "3df86a80fe1fcf33",
    "title": "Quantum B wants encryption that can switch between maths and physics",
    "url": "https://quantumzeitgeist.com/quantumb-crypto-quantum-agility-post-qkd/",
@@ -3541,6 +3604,23 @@
    "date": "2026-12-22T00:00:00Z",
    "first_seen": "2026-12-28T12:16:52Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/marvell-liquidsecurity-2-gains-nist-certification.png"
+  },
+  {
+   "id": "4e42f775cc9768d1",
+   "title": "Nacha urges payments firms to prepare for post-quantum threats",
+   "url": "https://quantumzeitgeist.com/post-quantum-threats-nacha-urges-payments/",
+   "summary": "Nacha’s Payments Innovation Alliance released a new resource urging payments organizations to accelerate post-quantum cryptography readiness, amid evolving AI and cybersecurity threats. On Dec. 2, 2026, the National Security Agency called for immediate acceleration of the transition to post-quantum cryptography following disclosures of…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-29T20:42:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nacha-urges-payments-firms-prepare-post.png"
   },
   {
    "id": "94c846e31ff3d5cc",
@@ -13145,21 +13225,6 @@
    "date": "2026-12-07T03:12:44Z",
    "first_seen": "2026-12-07T23:43:39Z",
    "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/gettyimages-1129515465-scaled.webp"
-  },
-  {
-   "id": "07c1337976756225",
-   "title": "Cryptographie post-quantique",
-   "url": "https://cyber.gouv.fr/enjeux-technologiques/cryptographie-post-quantique/",
-   "summary": "",
-   "source": "ANSSI",
-   "category": "Officiel",
-   "lang": "fr",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-12-07T00:00:00Z",
-   "first_seen": "2026-10-20T12:52:48Z"
   },
   {
    "id": "e179896df5354cc0",
@@ -30894,68 +30959,6 @@
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-xchange-ceo-lead-cybersecurity-panel.jpeg",
    "lang": "en"
-  },
-  {
-   "id": "b2b85e2e0dbab0e3",
-   "title": "GAO says a cryptographically relevant quantum computer could arrive in the 2030s",
-   "url": "https://quantumzeitgeist.com/quantum-computer-2030s-gao-cryptographically/",
-   "summary": "Quantum computers leverage qubits to solve problems faster than classical computers, and a cryptographically relevant quantum computer (CRQC) could potentially undermine the cryptography federal agencies use to secure their systems. Most industry experts believe a CRQC will be developed, possibly as soon as the 2030s.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-10-13T14:44:45Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/gao-cryptographically-relevant-quantum-computer-arrive.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "cd803a0a05282756",
-   "title": "NSA says quantum cryptography is too limited for US security",
-   "url": "https://quantumzeitgeist.com/quantum-cryptography-nsa-limited-security/",
-   "summary": "As of June 2026, the National Security Agency (NSA) does not recommend using quantum key distribution (QKD) and quantum cryptography (QC) for securing the transmission of data in National Security Systems (NSS) unless several technical limitations are overcome. QKD and QC face substantial practical challenges, while quantum-resistant algorithms…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "QKD",
-    "Menace quantique",
-    "Normes & politiques",
-    "PQC"
-   ],
-   "date": "2026-10-13T12:32:25Z",
-   "first_seen": "2026-11-07T15:44:09Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/nsa-quantum-cryptography-limited-us-security-scaled.jpeg"
-  },
-  {
-   "id": "e185bec5c97c0bd3",
-   "title": "Scaling AI-driven chip design with open agent factories",
-   "url": "https://research.ibm.com/blog/open-agent-factories-and-distributed-inference-for-chip-design?utm_medium=rss&utm_source=rss",
-   "summary": "Open models and llm-d enabled IBM Research to explore quantum error correction hardware at 11.5× lower inference cost than an all-proprietary configuration.",
-   "source": "IBM Research",
-   "category": "Industrie",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-13T12:00:00Z",
-   "first_seen": "2026-10-26T08:46:11Z"
-  },
-  {
-   "id": "9e7ac66de642577c",
-   "title": "SkyWater’s US fab helps D-Wave build quantum processors",
-   "url": "https://quantumzeitgeist.com/d-wave-quantum-processors-skywaters-fab/",
-   "summary": "SkyWater Technology’s US fab will continue supporting D-Wave’s development of superconducting quantum systems, including its unique approach to building quantum processors.",
-   "source": "Quantum Zeitgeist – informatique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-13T11:52:29Z",
-   "first_seen": "2026-12-03T15:22:48Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/skywaters-us-fab-helps-d-wave.jpg"
   }
  ]
 }
