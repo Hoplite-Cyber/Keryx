@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:40:08Z",
+ "generated_at": "2026-12-30T08:41:57Z",
  "count": 2000,
  "sources": [
   {
@@ -56,21 +56,21 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 27
+   "kept": 26
   },
   {
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 313,
-   "kept": 12
+   "fetched": 171,
+   "kept": 8
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 167,
-   "kept": 9
+   "fetched": 67,
+   "kept": 6
   },
   {
    "name": "Cloudflare Blog",
@@ -364,9 +364,170 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-30T01:40:08Z",
+   "date": "2026-12-30T08:41:57Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "135e11c602075dd4",
+   "title": "Device-independent quantum key distribution secure against memory effects",
+   "url": "https://arxiv.org/abs/2612.45487",
+   "summary": "Device memory poses significant challenges to the security of device-independent quantum key distribution (DI-QKD) protocols. Existing techniques, such as the entropy accumulation theorem (EAT), only work if the public announcements in a given round reveal little or nothing about prior rounds. When this condition fails, protocols which are secure…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-30T05:00:00Z",
+   "first_seen": "2026-12-30T08:41:57Z"
+  },
+  {
+   "id": "e95d5bf5bf1fc186",
+   "title": "Decoherence-based vulnerabilities in entanglement-based quantum networks",
+   "url": "https://arxiv.org/abs/2612.45638",
+   "summary": "We study environmental information leakage in entanglement-based quantum communication protocols, including E91 quantum key distribution, Greenberger-Horne-Zeilinger quantum secret sharing, and deterministic quantum secure direct communication. Using a system-apparatus-environment model, we quantify leakage through optimal discrimination of…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-30T05:00:00Z",
+   "first_seen": "2026-12-30T08:41:57Z"
+  },
+  {
+   "id": "7701363d8b986d28",
+   "title": "Spatial Attack on Decoherence-Assisted Quantum Key Distribution",
+   "url": "https://arxiv.org/abs/2612.46097",
+   "summary": "Decoherence assisted quantum key distribution couples the polarization of each photon to its transverse position with a tunable beam displacer. The receiver undoes the coupling and observes no extra errors, whereas an eavesdropper who attacks the polarization with an entangling probe gains less information than in standard BB84. We show that the…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-30T05:00:00Z",
+   "first_seen": "2026-12-30T08:41:57Z"
+  },
+  {
+   "id": "4d96e239cb03d45a",
+   "title": "A Chip-Based Quantum Access Network with Composable Security",
+   "url": "https://arxiv.org/abs/2612.46569",
+   "summary": "Quantum access networks offer a scalable and cost-effective paradigm for broad-scale quantum cryptography by sharing central server infrastructure across multiple end users. In particular, continuous-variable solutions stand out due to their capacity for simultaneous, independent key generation among users without requiring complex time or…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-30T05:00:00Z",
+   "first_seen": "2026-12-30T08:41:57Z"
+  },
+  {
+   "id": "1771779999d3e8b5",
+   "title": "Quantum Key Distribution with Time-Bin Entangled Photons from Quantum Dots",
+   "url": "https://arxiv.org/abs/2612.46584",
+   "summary": "Controlled generation of entanglement between spatially separated qubits is essential for quantum information processing and distributed quantum computing. Here, we numerically investigate the entanglement dynamics of two spatially separated, two-level quantum dots (QDs) coupled to a common optical waveguide. Starting from both separable and…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-30T05:00:00Z",
+   "first_seen": "2026-12-30T08:41:57Z"
+  },
+  {
+   "id": "c97d19fd881b665a",
+   "title": "Classical Verification of Quantum Sampling with Negligible Error",
+   "url": "https://arxiv.org/abs/2612.46937",
+   "summary": "We propose an interactive protocol for verifying any quantum computation with a fully classical verifier and a single quantum prover. Most existing protocols only verify decision problems, where the correct output is a single deterministic bit. In contrast, our protocol verifies quantum sampling problems, where the task is to sample from the…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-30T05:00:00Z",
+   "first_seen": "2026-12-30T08:41:57Z"
+  },
+  {
+   "id": "f681b28c678282e5",
+   "title": "Quantum key distribution using high-dimensional photonic entanglement in the presence of broadband noise",
+   "url": "https://arxiv.org/abs/2612.46988",
+   "summary": "We investigate the information-theoretic limits on the efficiency of entanglement-based quantum key distribution (QKD) protocols employing high-dimensional encoding under realistic noise conditions. Operating in $d$-dimensional (qudit) Hilbert spaces, such protocols enable the extraction of multiple secret key bits from individual photon-pair…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-30T05:00:00Z",
+   "first_seen": "2026-12-30T08:41:57Z"
+  },
+  {
+   "id": "4d74bf22a8e0cb28",
+   "title": "Hybrid Quantum and Chaotic Cryptographic Random Number Generator: KURNAZ-32",
+   "url": "https://arxiv.org/abs/2612.46345",
+   "summary": "Quantum Random Number Generators (QRNGs) provide physical unpredictability and true randomness; in this study, we took measurements of uniform superposition states on Quantum Processing Units (QPUs) to generate quantum seeds. However, QPUs face hardware restrictions, such as decoherence, one- and two-qubit gate errors, and readout errors, that…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-30T05:00:00Z",
+   "first_seen": "2026-12-30T08:41:57Z"
+  },
+  {
+   "id": "e970f0af21cbb1d5",
+   "title": "Verifast: Verifiable FHE as Efficient as plain XOR-free FHE",
+   "url": "https://arxiv.org/abs/2612.46258",
+   "summary": "We propose a practical and efficient verifiable FHE scheme ''Verifast'' for boolean circuits. Building upon the construction via garbled circuits (GC) by Gennaro et al. Crypto '10. Verifast combines (a) an XOR-free FHE scheme, e.g., BFV or BGV operating on one-bit plaintext space, or FreeXOR TFHE of Chen et al. '24, and (b) a GC scheme…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-30T05:00:00Z",
+   "first_seen": "2026-12-30T08:41:57Z"
+  },
+  {
+   "id": "32e3dcd5c117c050",
+   "title": "End-to-End Post-Quantum Authentication of IoT Data on Ethereum with Stateful Hash-Based Signatures",
+   "url": "https://arxiv.org/abs/2611.08108",
+   "summary": "IoT devices deployed today will still be signing records when quantum computers may break their signatures. We study post-quantum authentication of IoT data on Ethereum from the device to the contract. We present, to our knowledge, the first Ethereum verifier for the standardized hash-based signatures LMS and HSS that passes the RFC 8554 and RFC…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-30T05:00:00Z",
+   "first_seen": "2026-12-30T08:41:57Z"
+  },
+  {
+   "id": "37052db907f5541a",
+   "title": "Obscura-PQ: Security Analysis and On-Chain Verification of a Lattice-Based Linkable Ring Signature on the Algorand Blockchain",
+   "url": "https://arxiv.org/abs/2608.22645",
+   "summary": "Privacy-preserving protocols on public blockchains leave permanent cryptographic records. When these rest on discrete-logarithm assumptions, a future quantum adversary could analyze them retroactively and trace transactions to their origins. We investigate whether a lattice-based linkable ring signature can be verified natively by a smart contract…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-30T05:00:00Z",
+   "first_seen": "2026-12-30T08:41:57Z"
   },
   {
    "id": "5ba39733796e2cf2",
@@ -30785,179 +30946,6 @@
    "date": "2026-10-15T13:33:27Z",
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/mettel-labs-security-network-quantum-era.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "93fcb662bc50a4c4",
-   "title": "ML-DSA certificates use X.509, but aren’t yet for public TLS.",
-   "url": "https://quantumzeitgeist.com/ca-browser-ml-dsa-certificates-use/",
-   "summary": "ML-DSA certificates are X.509 certificates using the Module-Lattice-Based Digital Signature Algorithm standardized in FIPS 204 in August 2024, replacing RSA and ECDSA signatures with a scheme designed to resist quantum attacks. The IETF defined how to encode ML-DSA in X.509 certificates in RFC 9881 in October 2025.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-10-15T08:13:47Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/ml-dsa-certificates-use-x509-arent.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "d86d25f8f0904721",
-   "title": "Germany Sets a 2030 Post-Quantum Target for High-Risk Systems in Government, Business and Critical Infrastructure",
-   "url": "https://postquantum.com/security-pqc/germany-national-pqc-guideline/",
-   "summary": "BMI, BMDS and BSI have turned the EU's post-quantum roadmap into German guidance. Before 2030 comes an end-2026 checkpoint: named owners, a first cryptographic inventory, and a link to the state-of-the-art duty in the BSI Act. The post Germany Sets a 2030 Post-Quantum Target for High-Risk Systems in Government, Business and Critical Infrastructure…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques",
-    "Menace quantique",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-15T06:56:00Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/bsi-germany-pqc-date-1170x744.png"
-  },
-  {
-   "id": "7027b0d540f7699c",
-   "title": "Threshold Post-Quantum E-Voting from Lattice Commitments",
-   "url": "https://eprint.iacr.org/2026/2500",
-   "summary": "Lattice-based homomorphic e-voting protocols built on commitments, such as EVOLVE, keep ballots private against all but one authority and the tally verifiable even if all authorities collude, but need every authority to tally. We present T-EVOLVE, in which votes are Shamir-shared over the commitment message space: any t of n authorities that took…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-15T06:55:07Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "e16e1ddcb009fcb2",
-   "title": "Singapore Will Pay Up to 70% of Quantum-Safe Migration Pilots, Critical Infrastructure First",
-   "url": "https://postquantum.com/quantum-policy/singapore-quantum-safe-kickstarter-grant/",
-   "summary": "Singapore's cyber regulator will now pay up to 70% of the cost of quantum-safe migration pilots, with priority for the critical infrastructure owners it told to finish by 2031. The pilot reports could show how much effort migration takes. The post Singapore Will Pay Up to 70% of Quantum-Safe Migration Pilots, Critical Infrastructure First appeared…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-15T06:52:00Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/singapore-pqc-1170x744.jpg"
-  },
-  {
-   "id": "58575751708206c6",
-   "title": "Michael Saylor’s Quantum Claims About Bitcoin, Checked",
-   "url": "https://postquantum.com/security-pqc/saylor-bitcoin-quantum-claims/",
-   "summary": "Strategy's executive chairman says Bitcoin should wait for a quantum threat before upgrading. Its upgrade record, its draft proposals, the arithmetic of block space and his company's own SEC filings all say otherwise. The post Michael Saylor’s Quantum Claims About Bitcoin, Checked appeared first on PostQuantum - Quantum Computing, Quantum…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-15T05:20:22Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/saylor-bitcoin-quantum-1170x744.jpg"
-  },
-  {
-   "id": "9b66bc365de8dd1a",
-   "title": "Exploring Fault Injection Attacks on HQC and BIKE Beyond Fujisaki-Okamoto Verification",
-   "url": "https://eprint.iacr.org/2026/2492",
-   "summary": "Fault injection attacks have been extensively studied in the context of post-quantum cryptography, yet existing analyses on code-based KEMs largely focus on faults targeting the Fujisaki-Okamoto transform. This work presents new fault injection attacks against BIKE and HQC that operate beyond this commonly protected component and target less…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-10-15T03:39:21Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "2327d2bbeb5e7661",
-   "title": "GPU Optimization of QuickSilver Proving and Verification in FAEST v3",
-   "url": "https://eprint.iacr.org/2026/2489",
-   "summary": "FAEST v3 is a post-quantum signature scheme that uses QuickSilver to prove and verify a block cipher computation. We implement QuickSilver proving and verification on NVIDIA GPUs for all FAEST v3 parameter sets. We assign the QuickSilver work for each signature to one warp, whose threads evaluate cipher constraints in parallel and combine their…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-15T00:53:20Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "f38868c53caeffd9",
-   "title": "Heterogeneous CPU–NPU Implementation of the AIMer Post-Quantum Signature for Low Latency on a Mobile SoC",
-   "url": "https://eprint.iacr.org/2026/2486",
-   "summary": "Signatures in the MPC-in-the-head paradigm rest only on a symmetric primitive, but their signing is slow, because it computes hash functions and a linear map for every simulated party of every repetition. We show that the Hexagon NPU of Snapdragon SoCs shortens one complete signing operation of AIMer, the MPC-in- the-head signature that the Korean…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "QKD"
-   ],
-   "date": "2026-10-14T17:12:25Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "860e751455691d07",
-   "title": "A Key Step of a Quantum Attack on Bitcoin and Ethereum Now Fits in Under 900 Logical Qubits Within Google’s Gate Budget",
-   "url": "https://postquantum.com/security-pqc/ecdsa-fail-low-qubit-circuit/",
-   "summary": "An open leaderboard now lists secp256k1 point-addition circuits under 900 logical qubits that stay within Google's published Toffoli bound. Whether that saves a quarter of the physical qubits depends on the machine. Nobody has compiled a full attack with them. The post A Key Step of a Quantum Attack on Bitcoin and Ethereum Now Fits in Under 900…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques",
-    "Menace quantique",
-    "PQC"
-   ],
-   "date": "2026-10-14T15:58:31Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/ecdsa-fail-1170x744.png"
-  },
-  {
-   "id": "74631dee135a2edc",
-   "title": "SQC builds quantum processors atom by atom, now at scale",
-   "url": "https://quantumzeitgeist.com/sqc-quantum-processors-atom/",
-   "summary": "SQC’s Ludwik Kranz and Michelle Simmons detail the progression from a single-atom transistor to manufacturable quantum processors in silicon, a process now executed hundreds of thousands of times per day. This journey, spanning 25+ years, demonstrates how precision becomes routine, moving from single-atom devices to qubits, processors, and…",
-   "source": "Quantum Zeitgeist – informatique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-14T11:45:12Z",
-   "first_seen": "2026-12-03T15:22:48Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/sqc-builds-quantum-processors-atom-by-atom-now.png"
-  },
-  {
-   "id": "c1ead893cfbe1277",
-   "title": "SEALSQ’s quantum QS7001 expertise backed by peer-reviewed research",
-   "url": "https://quantumzeitgeist.com/quantum-qs7001-expertise-sealsqs-backed/",
-   "summary": "SEALSQ presented research at LightSec 2026 on a side-channel attack affecting ML-KEM key generation, reinforcing the technology behind its Quantum Shield QS7001.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-13T15:41:36Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/sealsqs-quantum-qs7001-expertise-backed-peer-scaled.jpeg",
    "lang": "en"
   }
  ]
