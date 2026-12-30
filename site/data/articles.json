@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:31:23Z",
+ "generated_at": "2026-12-30T22:25:46Z",
  "count": 2000,
  "sources": [
   {
@@ -21,7 +21,7 @@
    "category": "Officiel",
    "ok": true,
    "fetched": 40,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "NIST Cybersecurity Insights",
@@ -49,7 +49,7 @@
    "category": "Officiel",
    "ok": true,
    "fetched": 20,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "IACR ePrint",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 90
+   "kept": 89
   },
   {
    "name": "The Quantum Insider",
@@ -222,9 +222,8 @@
   {
    "name": "Usine Digitale",
    "category": "Presse spécialisée",
-   "ok": true,
-   "fetched": 4,
-   "kept": 0
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Wavestone RiskInsight",
@@ -365,9 +364,59 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-30T18:31:23Z",
+   "date": "2026-12-30T22:25:46Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "cb5a6773a7f645c4",
+   "title": "US NIST cites Trump order driving post-quantum security push",
+   "url": "https://quantumzeitgeist.com/quantum-security-nist-trump-order/",
+   "summary": "The U.S. government has determined that mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography, and this call for accelerated Post Quantum Cryptographic (PQC) migration should be treated with an increased sense of urgency and prioritization. The U.S. government is…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-30T22:12:30Z",
+   "first_seen": "2026-12-30T22:25:46Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/us-nist-trumps-2026-order-drives-scaled.jpeg"
+  },
+  {
+   "id": "235b12bd2becf47d",
+   "title": "Zcash targets January 2027 for post-quantum private payments",
+   "url": "https://quantumzeitgeist.com/private-payments-zcash-targets-january-post/",
+   "summary": "Zcash developers are targeting January 2027 to extend post-quantum security to private payments through Hinoki, a new zero-knowledge proof system. The planned upgrade follows the December 17 launch of Bonsai, a digital signature system developed by Valar Group.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-30T21:02:32Z",
+   "first_seen": "2026-12-30T22:25:46Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/zcash-targets-january-2027-post-quantum.png"
+  },
+  {
+   "id": "688053af914e674c",
+   "title": "Pharos launches quantum-resistant devnet for real-world asset custody",
+   "url": "https://quantumzeitgeist.com/pharos-quantum-resistant-devnet-real-asset/",
+   "summary": "Pharos Network launched its Post-Quantum Cryptography Devnet, introducing quantum-resistant cryptography across transactions, consensus and networking, with institutional fund management integrated into the design. ZAN, a brand of Ant Digital Technologies, joined as technical advisor, supporting cryptographic scheme evaluation and institutional…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-30T21:00:55Z",
+   "first_seen": "2026-12-30T22:25:46Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/pharos-quantum-resistant-devnet-real-asset.png"
   },
   {
    "id": "34bdcaf254d537e8",
@@ -399,6 +448,40 @@
    "date": "2026-12-30T12:40:29Z",
    "first_seen": "2026-12-30T16:36:44Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-seed-data-32-mib-chaotic.jpg"
+  },
+  {
+   "id": "c422f3e8f416dd0b",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+   "summary": "As noted in our recent Joint Statement, the U.S. government has determined that mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography. Our assessment has not changed",
+   "source": "NIST",
+   "category": "Officiel",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-30T12:00:00Z",
+   "first_seen": "2026-12-30T22:25:46Z",
+   "image": "https://www.nist.gov/sites/default/files/styles/social/public/images/2025/03/11/PQC_Algo_Pre-standardization-vid.jpg?itok=QXe41lkd"
+  },
+  {
+   "id": "ac57e892eaacadb2",
+   "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+   "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+   "summary": "NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory.",
+   "source": "NCSC (Royaume-Uni)",
+   "category": "Officiel",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-30T12:00:00Z",
+   "first_seen": "2026-12-30T22:25:46Z"
   },
   {
    "id": "55ade3cdb2b0faac",
@@ -30867,84 +30950,6 @@
    ],
    "date": "2026-10-16T11:04:24Z",
    "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "7323411efadf685f",
-   "title": "Efficient Two-Dimensional Representation Evaluation via Dual Isogenies with Applications to Isogeny-Based Cryptography",
-   "url": "https://eprint.iacr.org/2026/2506",
-   "summary": "The evaluation of two-dimensional isogeny representations is a fundamental operation in many isogeny-based cryptographic schemes, notably the public-key encryption schemes POK\\'{E} (Eurocrypt 2025) and PIKE (PKC 2026), as well as the digital signature schemes SQIsign2D-West (Asiacrypt 2024) and SQIsign2DPush (Eurocrypt 2026). However, existing…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "Normes & politiques",
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-10-16T08:22:09Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "76c37e139be1e278",
-   "title": "Shorter Hash-Based Signatures via Guarded Sharing in a DAG Model",
-   "url": "https://eprint.iacr.org/2026/2502",
-   "summary": "Stateless hash-based signatures are among the most important post-quantum signature schemes. Although they have been standardized by NIST, they still have large signatures. Within these constructions, the few-time signature component is receiving increasing attention. Recent work has introduced new techniques, including rejection sampling, forced…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-10-16T00:31:14Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "f0029bea5566f69e",
-   "title": "Aerie: Efficient Aggregation of Falcon Signatures",
-   "url": "https://eprint.iacr.org/2026/2501",
-   "summary": "The post-quantum signatures selected by NIST are ten to over a hundred times larger than the elliptic-curve signatures they replace. Moreover, unlike the BLS signatures that blockchains use to aggregate validator votes, they do not aggregate natively. Both problems can be addressed with a SNARK: a short proof that a batch of signatures is valid…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-10-15T23:44:03Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "6fb4a908f025cbe6",
-   "title": "Zhou’s group’s MIT-Harvard team designs compact quantum error correction codes",
-   "url": "https://quantumzeitgeist.com/ultracold-atoms-quantum-error-correction-zhous/",
-   "summary": "Hengyun Zhou’s MIT team designed compact codes to protect fragile quantum information, encoding over one logical qubit per two physical qubits.",
-   "source": "Quantum Zeitgeist – informatique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-15T19:05:31Z",
-   "first_seen": "2026-12-03T15:22:48Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/zhous-groups-mit-harvard-team-designs-compact-quantum.png"
-  },
-  {
-   "id": "d3a6e20710a63cd1",
-   "title": "Luxquanta’s QKD system joins Canada’s Kirq testbed",
-   "url": "https://quantumzeitgeist.com/qkd-system-joins-luxquantas-canadas/",
-   "summary": "Luxquanta’s Nova lq QKD system is now part of Canada’s Kirq testbed, a $10 million+ project for evaluating quantum-safe communications on live networks.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD",
-    "PQC"
-   ],
-   "date": "2026-10-15T15:27:42Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/luxquantas-qkd-system-joins-canadas-kirq-testbed.webp",
    "lang": "en"
   }
  ]
