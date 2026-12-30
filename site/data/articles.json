@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:36:44Z",
+ "generated_at": "2026-12-30T18:31:23Z",
  "count": 2000,
  "sources": [
   {
@@ -342,8 +342,8 @@
    "name": "Let's Encrypt",
    "category": "Industrie",
    "ok": true,
-   "fetched": 127,
-   "kept": 6
+   "fetched": 128,
+   "kept": 7
   },
   {
    "name": "Open Quantum Safe (liboqs)",
@@ -365,7 +365,7 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-30T16:36:44Z",
+   "date": "2026-12-30T18:31:23Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
   },
@@ -623,6 +623,20 @@
    "date": "2026-12-30T01:33:33Z",
    "first_seen": "2026-12-30T01:40:08Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/uc-san-diego-lead-6-million.png"
+  },
+  {
+   "id": "ceae045835632893",
+   "title": "Thank you, 780 Million Times",
+   "url": "https://letsencrypt.org/2026/12/30/community-gratitude.html",
+   "summary": "As another year comes to a close, we’re pausing to celebrate the millions of people who made the web more secure this year. There are a lot of people behind each of those moments, and this post is for them. To the People Who Use Let’s Encrypt Someone had to decide to secure their site, and then do it. Millions of you did. Let’s Encrypt now…",
+   "source": "Let's Encrypt",
+   "category": "Industrie",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-30T00:00:00Z",
+   "first_seen": "2026-12-30T18:31:23Z"
   },
   {
    "id": "87d0f17a752c4e80",
@@ -30932,21 +30946,6 @@
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/luxquantas-qkd-system-joins-canadas-kirq-testbed.webp",
    "lang": "en"
-  },
-  {
-   "id": "a5c23e92ecd59c05",
-   "title": "Comment le Crédit Agricole amorce sa mue post-quantique",
-   "url": "https://www.silicon.fr/cybersecurite-1371/credit-agricole-post-quantique-229675",
-   "summary": "Le Crédit Agricole a des échéances à 2030 et 2035 pour la mise en œuvre du chiffrement post-quantique. Pour commencer, il l'a expérimenté sur son activité assurances. The post Comment le Crédit Agricole amorce sa mue post-quantique appeared first on Silicon.fr .",
-   "source": "Silicon.fr",
-   "category": "Actualité cyber",
-   "lang": "fr",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-10-15T15:25:09Z",
-   "first_seen": "2026-10-20T12:44:35Z"
   }
  ]
 }
