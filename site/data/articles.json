@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:42:28Z",
+ "generated_at": "2026-12-30T01:40:08Z",
  "count": 2000,
  "sources": [
   {
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 90
+   "kept": 89
   },
   {
    "name": "The Quantum Insider",
@@ -364,9 +364,41 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-29T20:42:28Z",
+   "date": "2026-12-30T01:40:08Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "5ba39733796e2cf2",
+   "title": "UC San Diego will lead a $6 million statewide quantum initiative",
+   "url": "https://quantumzeitgeist.com/uc-san-diego-lead-6-million/",
+   "summary": "UC San Diego has received $6 million from the state to establish a Quantum California Innovation Center at the Qualcomm Institute, expanding access to advanced quantum computing resources. This award is part of a $30 million investment announced December 29 by California Gov. Gavin Newsom to advance quantum science and technology across the state.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-30T01:33:33Z",
+   "first_seen": "2026-12-30T01:40:08Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/uc-san-diego-lead-6-million.png"
+  },
+  {
+   "id": "87d0f17a752c4e80",
+   "title": "PQShield details 4 steps to secure embedded products for the quantum era",
+   "url": "https://quantumzeitgeist.com/embedded-products-pqshield-details-steps-quantum/",
+   "summary": "Following the US National Institute of Standards and Technology’s August 2024 publication of its first three post-quantum cryptography (PQC) standards, manufacturers now have established PQC algorithms ready to integrate into products like industrial controllers, smart meters, automotive components, and connected sensors. Replacing hardware is not…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-29T23:58:32Z",
+   "first_seen": "2026-12-30T01:40:08Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/pqshield-details-4-steps-embedded-products.jpg"
   },
   {
    "id": "d90f8b63faf08f5c",
@@ -30926,38 +30958,6 @@
    "date": "2026-10-13T15:41:36Z",
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/sealsqs-quantum-qs7001-expertise-backed-peer-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "8cdd3986223bec79",
-   "title": "Hybrid Quantum–Computational Key Distribution with Reduced Assumptions (Short Paper)",
-   "url": "https://eprint.iacr.org/2026/2462",
-   "summary": "The HM-QCT protocol, presented by Mazzoncini et al. in 2025, uses a unique feature of quantum information to achieve quantum key distribution (QKD) with secret-key rates beyond standard constructions. The protocol has been designed in the hybrid quantum–computational time-lock (QCT) security model which imposes two independent (but related)…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-10-13T14:49:43Z",
-   "first_seen": "2026-10-27T14:37:28Z"
-  },
-  {
-   "id": "7f40e7aba96a9946",
-   "title": "Quantum XChange CEO to Lead Cybersecurity Panel at ACT-IAC Summit",
-   "url": "https://quantumzeitgeist.com/quantum-xchange-ceo-lead-cybersecurity/",
-   "summary": "Quantum XChange CEO Eddy Zervigon will moderate a panel discussion on post-quantum cryptography at the ACT-IAC 2026 Cyber Summit on October 14 in Reston, Virginia. The panel, titled \"Implementing Enterprise Security for Post-Quantum Cryptography (PQC),\" will focus on the practical challenges of implementing PQC across enterprise and government…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-10-13T14:44:56Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-xchange-ceo-lead-cybersecurity-panel.jpeg",
    "lang": "en"
   }
  ]
