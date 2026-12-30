@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:41:57Z",
+ "generated_at": "2026-12-30T16:36:44Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 26
+   "kept": 27
   },
   {
    "name": "arXiv quant-ph",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 89
+   "kept": 90
   },
   {
    "name": "The Quantum Insider",
@@ -222,8 +222,9 @@
   {
    "name": "Usine Digitale",
    "category": "Presse spécialisée",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "fetched": 4,
+   "kept": 0
   },
   {
    "name": "Wavestone RiskInsight",
@@ -364,9 +365,88 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-30T08:41:57Z",
+   "date": "2026-12-30T16:36:44Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "34bdcaf254d537e8",
+   "title": "Quantum X Labs tests encryption on Rigetti’s 108-qubit chip via Amazon Braket",
+   "url": "https://quantumzeitgeist.com/quantum-x-amazon-braket-108-qubit/",
+   "summary": "Quantum X Labs validated quantum encryption, Qatacomb, using Rigetti’s 108-qubit Cepheus-1-108Q processor via Amazon Braket, marking a step toward cross-platform quantum encryption. This milestone follows an earlier demonstration on IBM’s 156-qubit Heron r2 processor, representing execution on commercial quantum computers from two different…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques",
+    "Menace quantique"
+   ],
+   "date": "2026-12-30T13:00:40Z",
+   "first_seen": "2026-12-30T16:36:44Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-x-labs-tests-encryption-rigettis.png"
+  },
+  {
+   "id": "bb11ef5c1056f61a",
+   "title": "Quantum seed data expands to 32 MiB with a chaotic map",
+   "url": "https://quantumzeitgeist.com/ibm-quantum-seed-data-mib-chaotic/",
+   "summary": "This study presents KURNAZ-32, a quantum–chaotic hybrid framework on an IBM heavy-hex processor, expanding 1 MiB quantum seeds to 32 MiB using a 4D chaotic map. Evaluations using NIST standards show the data achieved high-entropy IID random numbers, providing sufficient estimates for IID sources.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques"
+   ],
+   "date": "2026-12-30T12:40:29Z",
+   "first_seen": "2026-12-30T16:36:44Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-seed-data-32-mib-chaotic.jpg"
+  },
+  {
+   "id": "55ade3cdb2b0faac",
+   "title": "Quantum algorithm cuts cost of inverting a one-way function",
+   "url": "https://quantumzeitgeist.com/swiss-federal-quantum-algorithm-cuts-cost/",
+   "summary": "Researchers developed a quantum algorithm that significantly reduces the computational cost of inverting the 1997 Anshel and Goldfeld one-way function, potentially aiding post-quantum cryptography. The work comes from researchers at The Cyprus Institute, Swiss Federal Technology Institute of Lausanne and Mathematical Planck Institute for…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-30T11:21:16Z",
+   "first_seen": "2026-12-30T16:36:44Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-algorithm-cuts-cost-inverting-one.jpg"
+  },
+  {
+   "id": "c347c69b542efe7b",
+   "title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
+   "url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+   "summary": "Insider Brief The European Commission awarded a €25 million contract to a Thales Alenia Space-led consortium to test quantum key distribution (QKD) technology aboard a microsatellite. The 42-month pilot mission is part of the EU’s IRIS2 secure connectivity program and aims to lay the groundwork for future quantum communications networks. The…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-30T09:53:55Z",
+   "first_seen": "2026-12-30T16:36:44Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/tzdfqvqjuqq.jpg"
+  },
+  {
+   "id": "9db54584cbf59167",
+   "title": "QuantaLabs maps post-quantum risks beyond the hype",
+   "url": "https://quantumzeitgeist.com/post-quantum-migration-quantalabs-identifies-areas/",
+   "summary": "Prioritize your approach to Harvest Now, Decrypt Later—not all systems face the same deadline.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-30T09:14:48Z",
+   "first_seen": "2026-12-30T16:36:44Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantalabs-identifies-3-areas-post-quantum.png"
   },
   {
    "id": "135e11c602075dd4",
@@ -1094,6 +1174,36 @@
    ],
    "date": "2026-12-28T00:00:00Z",
    "first_seen": "2026-12-18T13:26:57Z"
+  },
+  {
+   "id": "dcef4eaba6dd86d8",
+   "title": "Quantum networks face new vulnerabilities from stray environmental signals",
+   "url": "https://quantumzeitgeist.com/quantum-networks-environmental-signal-vulnerability-analysis/",
+   "summary": "An eavesdropper could correctly guess Alice’s key bit with approximately 85% accuracy in certain scenarios, even without intercepting qubits directly, by accessing correlated environmental states resulting from laboratory equipment interacting with surroundings. At complete isolation, however, this guessing probability falls to chance level (0.5)…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-30T16:36:44Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-networks-face-new-vulnerabilities-from-stray-environmental-signals.png"
+  },
+  {
+   "id": "0b31a0ca3e2cdce6",
+   "title": "Switzerland’s ETH Zurich researchers push device-independent-QKD to 68.5% detection efficiency",
+   "url": "https://quantumzeitgeist.com/quantum-key-distribution-device-memory-limitations-overcome/",
+   "summary": "Can secure quantum communication function when devices ‘remember’ previous interactions? This work demonstrates device-independent quantum key distribution (DI-QKD) remains viable even if internal memory creates correlations between rounds, achieving security at a detection efficiency η of approximately 68.5%. To our knowledge, this establishes…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-30T16:36:44Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/device-memory-no-longer-limits-secure-quantum-keys-study-suggests.png"
   },
   {
    "id": "39ae4fa8def13878",
@@ -30837,116 +30947,6 @@
    ],
    "date": "2026-10-15T15:25:09Z",
    "first_seen": "2026-10-20T12:44:35Z"
-  },
-  {
-   "id": "27196073d46be07b",
-   "title": "Noise-Tolerant Quantum One-Time Programs Using Stateless Trusted Hardware, Revisited",
-   "url": "https://eprint.iacr.org/2026/2498",
-   "summary": "A quantum one-time program scheme is a functionality-preserving compiler that transforms a program into a quantum state that can be used to obtain only one output of the program. Our goal is to design quantum one-time programs that can be realized on existing quantum technologies. Our contributions are two-fold: 1. We design a BB84 state-based…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-15T15:24:02Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "8613749f662dbe5a",
-   "title": "Quantum Ledger Funds Manchester Cryptographers to Build Quantum-Proof Signatures",
-   "url": "https://quantumzeitgeist.com/qrl-quantum-proof-signatures-ledger-funds/",
-   "summary": "QRL is funding University of Manchester researchers to advance post-quantum cryptography, focusing on isogeny-based methods for secure digital signatures.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "QKD"
-   ],
-   "date": "2026-10-15T15:21:01Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-ledger-funds-manchester-cryptographers-proof.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "96fbada7406c45a2",
-   "title": "SecAgg++: A Post-Quantum Privacy Preserving Federated Learning Protocol",
-   "url": "https://eprint.iacr.org/2026/2497",
-   "summary": "Secure aggregation is a fundamental building block for privacy-preserving federated learning, yet most existing masking-based secure aggregation protocols do not provide post-quantum security. In this work, we present SecAgg++, a masking-based post-quantum secure aggregation protocol for the single-server setting. SecAgg++ integrates post-quantum…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-10-15T14:27:10Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "d3e334814f4f2d78",
-   "title": "Quantum-safe PQC integration relies on asymmetric cryptography, MITRE finds",
-   "url": "https://quantumzeitgeist.com/mitre-quantum-safe-pqc-integration-relies/",
-   "summary": "MITRE’s PQC Capability Development Report assesses maturity of technologies adopting post-quantum cryptography, focusing on asymmetric cryptography for confidentiality and authentication.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "QKD"
-   ],
-   "date": "2026-10-15T13:58:59Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-safe-pqc-integration-relies-on-asymmetric-cryptography-1-scaled.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "318868fbade161ba",
-   "title": "D-Wave installs Italy’s first quantum annealer in Como",
-   "url": "https://quantumzeitgeist.com/d-wave-deployment-quantum-installs-italys/",
-   "summary": "D-Wave announced that its Advantage2 annealing quantum computer has arrived in Lombardy, Italy, for installation at Villa Saporiti in Como. Funded by Swiss Quantum Technology SA, the system will give European researchers, universities and businesses access to powerful, production-grade annealing quantum computing technology once installed.",
-   "source": "Quantum Zeitgeist – informatique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-15T13:52:52Z",
-   "first_seen": "2026-12-03T15:22:48Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/d-wave-installs-italys-first-quantum-annealer-in.png"
-  },
-  {
-   "id": "28db2d85e8b215fd",
-   "title": "MetaMUI opens network for banks to test post-quantum finance",
-   "url": "https://quantumzeitgeist.com/post-quantum-finance-metamui-network-banks/",
-   "summary": "MetaMUI launched a demo network for banks to test secure token issuance & payments, alongside an open-source cryptography library released Oct. 14.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-10-15T13:51:10Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/metamui-network-banks-test-post-quantum.jpg",
-   "lang": "en"
-  },
-  {
-   "id": "5266c8e83e118ffe",
-   "title": "MetTel Labs builds security network for the quantum era",
-   "url": "https://quantumzeitgeist.com/mettel-labs-security-network-quantum/",
-   "summary": "MetTel Labs is building an ecosystem for post-quantum security, helping enterprises prepare for the coming quantum era.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-15T13:33:27Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/mettel-labs-security-network-quantum-era.jpg",
-   "lang": "en"
   }
  ]
 }
