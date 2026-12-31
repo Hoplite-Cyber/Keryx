@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:02:50Z",
+ "generated_at": "2026-12-31T23:24:51Z",
  "count": 2000,
  "sources": [
   {
@@ -55,8 +55,8 @@
    "name": "IACR ePrint",
    "category": "Recherche",
    "ok": true,
-   "fetched": 0,
-   "kept": 0
+   "fetched": 100,
+   "kept": 22
   },
   {
    "name": "arXiv quant-ph",
@@ -364,9 +364,108 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-31T18:02:50Z",
+   "date": "2026-12-31T23:24:51Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "f3ce912a44fbacf2",
+   "title": "Tree-shaped quantum network may certify full nonlocality with new tests",
+   "url": "https://quantumzeitgeist.com/tree-shaped-quantum-network-full-nonlocality-certification-tests/",
+   "summary": "A network with more than one independent source challenges standard methods for verifying nonlocality. This work proposes a linear inequality that, when the number of measurements per leaf party exceeds m > π^2 2^(n−1)/8, certifies every source on the outermost layer of an n-layered two-forked tree-shaped (TFTS) network. The resulting (n-1)-level…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2026-12-31T22:56:07Z",
+   "first_seen": "2026-12-31T23:24:51Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/tree-shaped-quantum-network-may-certify-full-nonlocality-with-new-tests-scaled.jpg"
+  },
+  {
+   "id": "1f0deef89e06864b",
+   "title": "New protocol extends post-quantum security to agent-to-agent systems",
+   "url": "https://quantumzeitgeist.com/groningen-post-quantum-security-protocol-extends/",
+   "summary": "Marco A. Marques, Marcos A. Simplicio Jr, and Fatih Turkmen present EPA, an extensible post-quantum authorization protocol. The work comes from researchers at the University of Groningen and Universidade de São Paulo.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-31T21:41:47Z",
+   "first_seen": "2026-12-31T23:24:51Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/protocol-extends-post-quantum-security-agent.png"
+  },
+  {
+   "id": "e029aa6ec5763222",
+   "title": "NIST’s Post-Quantum Lead Confirms ML-KEM Hybrids With X25519 or P-256 Stay Allowed After 2027, Including in SSH",
+   "url": "https://postquantum.com/security-pqc/nist-hybrid-key-exchange-answers/",
+   "summary": "One day after NIST set new end dates for P-256 and Ed25519, the head of its post-quantum project answered questions on hybrids, old signatures, SSH and Diffie-Hellman groups. He didn't address validated modules or the request for evidence. The post NIST’s Post-Quantum Lead Confirms ML-KEM Hybrids With X25519 or P-256 Stay Allowed After 2027…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-31T21:00:00Z",
+   "first_seen": "2026-12-31T23:24:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/nist-hybrid-key-exchange-answers-1170x744.jpg"
+  },
+  {
+   "id": "afaf396bb3b98041",
+   "title": "US NIST is accelerating the transition to post-quantum cryptography",
+   "url": "https://quantumzeitgeist.com/post-quantum-cryptography-nist-accelerating-transition/",
+   "summary": "US NIST is accelerating the shift to new cryptographic standards, like ML-KEM (FIPS 203), due to quantum computing advances and Executive Order 14412.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques",
+    "QKD"
+   ],
+   "date": "2026-12-31T20:18:20Z",
+   "first_seen": "2026-12-31T23:24:51Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/us-nist-accelerating-transition-post-quantum.png"
+  },
+  {
+   "id": "677a05c8f22f5409",
+   "title": "What NIST Means by Deprecated, Disallowed and Legacy Use, and Who Has to Follow Its Dates",
+   "url": "https://postquantum.com/pqc-migration-timelines/nist-deprecated-disallowed-meaning/",
+   "summary": "NIST's status words are rules for US federal systems. Others meet them through validated products, auditors and contracts. What NIST allows under each word, who has to follow it, and what vendors and browser makers did after earlier end dates. The post What NIST Means by Deprecated, Disallowed and Legacy Use, and Who Has to Follow Its Dates…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-31T19:00:00Z",
+   "first_seen": "2026-12-31T23:24:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/nist-deprecated-disallowed-meaning-1170x744.jpg"
+  },
+  {
+   "id": "26c8a3fd27808bf4",
+   "title": "The Quantum Threat Is Still Real but Now Second to AI Cryptanalysis, and the Work Is the Same for Both",
+   "url": "https://postquantum.com/post-quantum/quantum-threat-after-ai-cryptanalysis/",
+   "summary": "After US agencies cited AI labs' discoveries for faster cryptography deadlines, students and commentators told me that learning about the quantum threat is now useless. I explain which decisions still depend on a quantum computer and what I would watch. The post The Quantum Threat Is Still Real but Now Second to AI Cryptanalysis, and the Work Is…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques",
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-31T17:00:00Z",
+   "first_seen": "2026-12-31T23:24:51Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/quantum-threat-after-ai-cryptanalysis-1170x744.jpg"
   },
   {
    "id": "7ca1c19f2e4c3668",
@@ -3027,13 +3126,14 @@
    "id": "fd693b1321e45a3c",
    "title": "Performance Analysis of Additional Signatures for Post-Quantum Cryptography",
    "url": "https://eprint.iacr.org/2026/3596",
-   "summary": "At present, three main post-quantum digital signature methods have evolved: ML-DSA (FIPS 204), SLH-DSA (FIPS 205), and FN-DSA (FIPS 206). These assessments normally involve understanding the balance between key-generation, signing, and verification times and public-key and signature sizes. While the lattice approaches of ML-DSA and FN-DSA and the…",
+   "summary": "NIST's additional post-quantum signature evaluation seeks alternatives to the existing lattice- and hash-based standards. This paper measures key generation, signing and verification for 293 parameter sets and interface configurations from twelve signature families in liboqs 0.18.0-dev. This includes 109 configurations of the eight remaining Round…",
    "source": "IACR ePrint",
    "category": "Recherche",
    "lang": "en",
    "themes": [
     "PQC",
     "Menace quantique",
+    "Normes & politiques",
     "QKD"
    ],
    "date": "2026-12-23T21:26:43Z",
@@ -3421,7 +3521,7 @@
    "id": "411a8c225b054298",
    "title": "Waltz: Three-Round Maliciously Secure Two-Party ML-DSA with the Exact FIPS 204 Law",
    "url": "https://eprint.iacr.org/2026/3576",
-   "summary": "Two-party ML-DSA (FIPS 204) signing for phone-server wallets and split HSMs must resist a malicious peer without a trusted helper, while keeping the standard verifier and honest signature distribution. Rejection sampling makes this hard: each attempt checks norm bounds on thousands of secret coefficients without leaking rejected responses. The…",
+   "summary": "Two-party ML-DSA signing between phone and server must resist a malicious peer without a helper while preserving the exact FIPS 204 law and verifier. Rejection sampling tests thousands of secret coefficients per attempt and must hide rejected responses. Prior helper-free protocols send hundreds of kilobytes per attempt, add noise, or weaken…",
    "source": "IACR ePrint",
    "category": "Recherche",
    "lang": "en",
@@ -30660,7 +30760,7 @@
    "id": "ec5055577be08fc8",
    "title": "Efficient NTRU+ Implementations on Cortex-M",
    "url": "https://eprint.iacr.org/2026/2568",
-   "summary": "Post-quantum cryptography on embedded devices requires implementations that perform cryptographic operations efficiently within limited computation and memory. Most lattice-based KEMs use 2-way NTTs over power-of-two cyclotomic rings, and their embedded implementations have been studied extensively. In contrast, implementations of schemes based on…",
+   "summary": "Post-quantum cryptography on embedded devices requires implementations that perform cryptographic operations efficiently within limited computation and memory. Most lattice-based KEMs use radix-2 NTTs over power-of-two cyclotomic rings, and their embedded implementations have been studied extensively. In contrast, implementations of schemes based…",
    "source": "IACR ePrint",
    "category": "Recherche",
    "lang": "en",
@@ -30878,96 +30978,6 @@
    "category": "Recherche",
    "themes": [
     "QKD"
-   ],
-   "date": "2026-10-20T04:00:00Z",
-   "first_seen": "2026-10-20T04:04:28Z",
-   "lang": "en"
-  },
-  {
-   "id": "add0eb44a05f6236",
-   "title": "Multi-path Security in Quantum Networks with Trusted Nodes",
-   "url": "https://arxiv.org/abs/2610.26120",
-   "summary": "Quantum communication networks promise information-theoretic security but this security collapses if intermediate relay nodes are compromised, a risk that grows sharply when compromised nodes cannot be identified. We address this twofold: first, we show that multi-path routing provides quantifiable protection against unidentified compromised…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-20T04:00:00Z",
-   "first_seen": "2026-10-20T04:04:28Z",
-   "lang": "en"
-  },
-  {
-   "id": "8f5fb494c4360d39",
-   "title": "A Quantum Approach For Reducing Communications in Classical Secure Computations with Long Outputs",
-   "url": "https://arxiv.org/abs/2310.05213",
-   "summary": "How could quantum cryptography help us achieve what are not achievable in classical cryptography? In this work we study the classical cryptographic problem that two parties would like to perform secure computations with long outputs. As a basic primitive and example, we first consider the following problem which we call secure function sampling…",
-   "source": "arXiv cs.CR",
-   "category": "Recherche",
-   "themes": [
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-10-20T04:00:00Z",
-   "first_seen": "2026-10-20T04:04:28Z",
-   "lang": "en"
-  },
-  {
-   "id": "9a217c3497d7f273",
-   "title": "Memory effects in repeated uses of quantum channels",
-   "url": "https://arxiv.org/abs/2511.05661",
-   "summary": "Quantum Information Processing (QIP) tasks can be efficiently formulated in terms of quantum dynamical maps, whose formalism is able to provide the appropriate mathematical representation of the evolution of open quantum systems. A key QIP task is quantum state transfer (QST) aimed at sharing quantum information between distant nodes of a quantum…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-20T04:00:00Z",
-   "first_seen": "2026-10-20T04:04:28Z",
-   "lang": "en"
-  },
-  {
-   "id": "04636a143c559b34",
-   "title": "Multi-Criteria Routing for Cryptographic Key Exchange in QKD Networks: Survey, Taxonomy, and a Conceptual Optimization Framework",
-   "url": "https://arxiv.org/abs/2511.15465",
-   "summary": "Quantum Key Distribution (QKD) networks enable unconditionally secure key exchange using quantum mechanical principles. However, routing cryptographic keys across multi-hop quantum networks introduces challenges unique to quantum communication. This survey analyzes and classifies 26 routing strategies proposed between 2013 and 2024 for…",
-   "source": "arXiv cs.CR",
-   "category": "Recherche",
-   "themes": [
-    "QKD",
-    "Menace quantique",
-    "PQC"
-   ],
-   "date": "2026-10-20T04:00:00Z",
-   "first_seen": "2026-10-20T04:04:28Z",
-   "lang": "en"
-  },
-  {
-   "id": "07ccc21036dfb177",
-   "title": "PQC Migration of IPsec: Reliable Composite Key Sharing Mechanisms in IKEv2",
-   "url": "https://arxiv.org/abs/2610.25799",
-   "summary": "The threat of quantum computers breaking classical cryptographic is accelerating the adoption of quantum- resistant cryptographic algorithms. Several government agencies have set a tight time-line for upgradation of all system to support post quantum cryptographs. We study post-quantum migration of IPSec protocols and their impact on network…",
-   "source": "arXiv cs.CR",
-   "category": "Recherche",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "QKD"
-   ],
-   "date": "2026-10-20T04:00:00Z",
-   "first_seen": "2026-10-20T04:04:28Z",
-   "lang": "en"
-  },
-  {
-   "id": "77de0be6be8ae899",
-   "title": "Fast \\(\\ell_\\infty\\)-Reduction of Rank-2 Lattices in $\\mathbb{R}^n$ via a New Reduced-Basis Notion",
-   "url": "https://arxiv.org/abs/2610.24719",
-   "summary": "The shortest vector problem (SVP) under the infinity norm ($\\ell_\\infty$-norm) is an important lattice problem with applications in lattice-based cryptography. In particular, the security analysis of the post-quantum signature standard ML-DSA highlights the importance of finding short solutions satisfying infinity-norm constraints, rather than…",
-   "source": "arXiv cs.CR",
-   "category": "Recherche",
-   "themes": [
-    "PQC",
-    "Menace quantique"
    ],
    "date": "2026-10-20T04:00:00Z",
    "first_seen": "2026-10-20T04:04:28Z",
