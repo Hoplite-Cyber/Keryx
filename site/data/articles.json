@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:25:46Z",
+ "generated_at": "2026-12-31T02:58:17Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 27
+   "kept": 25
   },
   {
    "name": "arXiv quant-ph",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 89
+   "kept": 88
   },
   {
    "name": "The Quantum Insider",
@@ -364,9 +364,27 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-30T22:25:46Z",
+   "date": "2026-12-31T02:58:17Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "281f5de504ec53c3",
+   "title": "NCSC says high-value data needs quantum protection now",
+   "url": "https://quantumzeitgeist.com/post-quantum-crypto-migration-optional-ncsc/",
+   "summary": "Richard Horne, NCSC CEO, reinforces the importance of urgent action on post-quantum cryptography (PQC) migration, following an update from the NSA, and advises UK organizations with high value data to be urgently working towards the NCSC’s advised timelines, completing the highest priority actions by 1st January 2031. The NCSC will continue to…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-30T22:32:25Z",
+   "first_seen": "2026-12-31T02:58:17Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/post-quantum-crypto-migration-optional-ncsc.png"
   },
   {
    "id": "cb5a6773a7f645c4",
@@ -693,6 +711,21 @@
    "first_seen": "2026-12-30T08:41:57Z"
   },
   {
+   "id": "a8eebcfe76db371d",
+   "title": "Obscura-PQ: Security Analysis and On-Chain Verification of a Lattice-Based Linkable Ring Signature on the Algorand Blockchain",
+   "url": "https://eprint.iacr.org/2026/3669",
+   "summary": "Privacy-preserving protocols on public blockchains leave permanent cryptographic records. When these rest on discrete-logarithm assumptions, a future quantum adversary could analyze them retroactively and trace transactions to their origins. We investigate whether a lattice-based linkable ring signature can be verified natively by a smart contract…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-30T04:26:04Z",
+   "first_seen": "2026-12-31T02:58:17Z"
+  },
+  {
    "id": "5ba39733796e2cf2",
    "title": "UC San Diego will lead a $6 million statewide quantum initiative",
    "url": "https://quantumzeitgeist.com/uc-san-diego-lead-6-million/",
@@ -706,6 +739,35 @@
    "date": "2026-12-30T01:33:33Z",
    "first_seen": "2026-12-30T01:40:08Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/uc-san-diego-lead-6-million.png"
+  },
+  {
+   "id": "80e6bedcc51da3b0",
+   "title": "One-Way-to-Hiding with Linear Query Depth and Single-Copy Quantum Inputs",
+   "url": "https://eprint.iacr.org/2026/3664",
+   "summary": "One-way-to-hiding (O2H) theorems turn any quantum adversary that notices a random oracle $H$ being reprogrammed to $G$ on a hidden set $S$ into an algorithm that finds a point of $S$. Standard semi-classical O2H loses a factor $\\sqrt{d}$ in the adversary's query depth $d$, while recent depth-removing reductions assume classical re-preparable…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-30T01:20:07Z",
+   "first_seen": "2026-12-31T02:58:17Z"
+  },
+  {
+   "id": "f0bd161c5be8f10d",
+   "title": "Finite One-Way to Hiding and Linear-Loss Fujisaki-Okamoto Reductions without QRAM",
+   "url": "https://eprint.iacr.org/2026/3663",
+   "summary": "Post-quantum security proofs in the quantum random-oracle model, especially for the Fujisaki-Okamoto (FO) transform underlying modern KEMs, rely on one-way to hiding (O2H) lemmas, whose classic single-sided square-root loss halves the security exponent. Prior linear-loss bounds either give up single-sided access, quantum inputs, or linear query…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "PQC"
+   ],
+   "date": "2026-12-30T01:16:19Z",
+   "first_seen": "2026-12-31T02:58:17Z"
   },
   {
    "id": "ceae045835632893",
@@ -737,6 +799,36 @@
    "date": "2026-12-29T23:58:32Z",
    "first_seen": "2026-12-30T01:40:08Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/pqshield-details-4-steps-embedded-products.jpg"
+  },
+  {
+   "id": "5060624066f5a59b",
+   "title": "Post-Quantum Cryptography: Taxonomy and Terms",
+   "url": "https://eprint.iacr.org/2026/3662",
+   "summary": "he prospect of Cryptanalytically Relevant Quantum Computers (CRQCs) makes the transition to post-quantum cryptography urgent. The terminology in use is ambiguous: ``quantum-safe,'' ``quantum-resistant,'' and ``quantum-secure'' are often conflated, which creates security, compliance, and interoperability risks. We propose a systematic methodology…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-29T23:47:56Z",
+   "first_seen": "2026-12-31T02:58:17Z"
+  },
+  {
+   "id": "740be0943a50e4ba",
+   "title": "Encrypted Quantum Cloning under Finite Non Abelian Symmetry",
+   "url": "https://eprint.iacr.org/2026/3661",
+   "summary": "Encrypted cloning distributes an unknown qubit between a key and several encrypted signals, so that each signal together with the key recovers the qubit, while neither the key nor any signal alone carries information about it. It was recently shown that for an encoder covariant under U(1) with a transversal charge, perfect recovery is incompatible…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-29T23:03:55Z",
+   "first_seen": "2026-12-31T02:58:17Z"
   },
   {
    "id": "d90f8b63faf08f5c",
@@ -1334,6 +1426,20 @@
    "date": "2026-12-27T17:00:00Z",
    "first_seen": "2026-12-27T23:39:58Z",
    "image": "https://postquantum.com/wp-content/uploads/2026/12/cryptography-city-1170x744.jpg"
+  },
+  {
+   "id": "fae5b8737231a433",
+   "title": "Glapoty and gt-Pegasis: Gram Matrix Methods for Constant-Time-Friendly Ideal-to-Isogeny Translation with Short Chains",
+   "url": "https://eprint.iacr.org/2026/3657",
+   "summary": "Many isogeny-based schemes perform computations with ideals in a quaternion algebra and then translate them into isogenies. For an input ideal $I$, recent algorithms such as Qlapoti, Qlapoti+ and Qlapoty seek ideals $I_1,I_2$ equivalent to $I$ satisfying $\\mathrm{nrd}(I_1)+\\mathrm{nrd}(I_2)=2^e$, where $\\mathrm{nrd}$ is the reduced norm and $e$ is…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-27T11:59:31Z",
+   "first_seen": "2026-12-31T02:58:17Z"
   },
   {
    "id": "048010caaf07f061",
@@ -30847,108 +30953,6 @@
     "Normes & politiques"
    ],
    "date": "2026-10-17T07:07:35Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "4fc38215baabe5a3",
-   "title": "Yang Ming Chiao Tung Team Proposes Loss-Tolerant QKD Via Time Bins",
-   "url": "https://quantumzeitgeist.com/quantum-key-distribution-time-bin-loss-tolerance/",
-   "summary": "Previously, measurement-device-independent QKD reached approximately 169, 173km without a repeater; this work extends that range to around 324, 331km using time-bin multiplexing and an MI architecture. The new protocol achieves a maximum distance of 217. 8km at a rate of 10−4, exceeding conventional methods limited to less than 133km.",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-16T21:16:27Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/yang-ming-chiao-tung-team-proposes-loss-tolerant-qkd-via-time-bins-scaled.png",
-   "lang": "en"
-  },
-  {
-   "id": "86da97e92c1bfd15",
-   "title": "Quantum key rates improve with squeezed light over fiber",
-   "url": "https://quantumzeitgeist.com/nvidia-quantum-key-rates-improve-squeezed/",
-   "summary": "Continuous-variable quantum key distribution (CV-QKD) has gathered significant interest for its potential to achieve high secret key rates and seamless integration with existing optical communication infrastructure. Squeezed states of light have been theoretically shown to offer significant advantages, including higher secret key rates, greater…",
-   "source": "Quantum Zeitgeist – cryptographie",
-   "category": "Presse spécialisée",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-16T20:56:14Z",
-   "first_seen": "2026-10-20T12:25:07Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-key-rates-improve-squeezed-light-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "b725f0a890965bd6",
-   "title": "SLEEK: Sparse Quasi-Cyclic Codes with Closed-Form DFR Key Encapsulation",
-   "url": "https://eprint.iacr.org/2026/2512",
-   "summary": "Performance in terms of bandwidth and execution time, as well as decoding failures remain important challenges for code-based KEMs. This paper introduces SLEEK: Sparse quasi-cycLic codEs with closEd-form DFR Key encapsulation, a Key Encapsulation Mechanism (KEM) based on Quasi-Cyclic Moderate-Density Parity-Check (QC-MDPC) codes. The scheme…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-16T15:11:08Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "b62e2eb9b4baf3e0",
-   "title": "I Want to Ride My BIKE: Customizing Bit-Flipping Decoders for Ephemeral Key KEMs",
-   "url": "https://eprint.iacr.org/2026/2511",
-   "summary": "Large public keys and ciphertexts remain a major obstacle to the deployment of post-quantum cryptosystems in applications currently relying on compact classical schemes. In code-based post-quantum key encapsulation mechanisms, reducing the Decoding Failure Rate (DFR) generally requires larger parameters, further increasing communication and…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-16T14:57:21Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "2755912f3ad6f62d",
-   "title": "Germany Publishes National Post-Quantum Cryptography Migration Guideline",
-   "url": "https://thequantuminsider.com/2026/10/16/transition-post-quantum-cryptography-national-eu-roadmap-guideline/",
-   "summary": "Insider Brief PRESS RELEASE — Quantum computers pose an increasingly real threat to the security of cryptographic methods and thus to cybersecurity itself. The Federal Ministry of the Interior (BMI), the Federal Ministry for Digital Affairs and State Modernization (BMDS) and the Federal Office for Information Security (BSI) are now jointly…",
-   "source": "The Quantum Insider",
-   "category": "Presse spécialisée",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "QKD"
-   ],
-   "date": "2026-10-16T12:43:02Z",
-   "first_seen": "2026-10-19T14:47:11Z"
-  },
-  {
-   "id": "d5e251b5ff74478f",
-   "title": "Sparse Secrets, Dense Problems: Efficiently Masking HQC in Hardware",
-   "url": "https://eprint.iacr.org/2026/2509",
-   "summary": "HQC has recently been selected by NIST as a code-based alternative to ML-KEM and is currently undergoing standardization. While multiple timing and power side-channel attacks against HQC have been presented, application of masking has so far only been studied for software implementations. As part of this work, we close this gap by first proposing…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-16T12:03:47Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "8a99d7395d774811",
-   "title": "Power Analysis on SQIsign via Ideal Reconstruction from Quaternion Leakages",
-   "url": "https://eprint.iacr.org/2026/2508",
-   "summary": "SQIsign is an isogeny-based signature scheme, which is one of the Round-3 candidates for NIST's additional post-quantum digital signature standardization. NIST considers resistance to side-channel attacks as one important factor in evaluating digital signature schemes. However, side-channel analysis of SQIsign remains very limited. To the best of…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "Normes & politiques",
-    "PQC"
-   ],
-   "date": "2026-10-16T11:04:24Z",
    "first_seen": "2026-10-19T14:46:21Z",
    "lang": "en"
   }
