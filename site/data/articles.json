@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:58:17Z",
+ "generated_at": "2026-12-31T10:30:36Z",
  "count": 2000,
  "sources": [
   {
@@ -56,21 +56,21 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 25
+   "kept": 19
   },
   {
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 171,
-   "kept": 8
+   "fetched": 198,
+   "kept": 5
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 67,
-   "kept": 6
+   "fetched": 74,
+   "kept": 7
   },
   {
    "name": "Cloudflare Blog",
@@ -154,7 +154,7 @@
    "category": "Actualité cyber",
    "ok": true,
    "fetched": 50,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "BleepingComputer",
@@ -210,7 +210,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "ZDNet France",
@@ -293,7 +293,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 50,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Futura Sciences",
@@ -364,9 +364,273 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-31T02:58:17Z",
+   "date": "2026-12-31T10:30:36Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "258a9f93065b8477",
+   "title": "U.S. Government Offers Join Follow-Up Statement on Post-Quantum Cryptography",
+   "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/",
+   "summary": "Insider Brief The U.S. government issued updated guidance urging the private sector to accelerate migration to post-quantum cryptography (PQC) following mathematical discoveries at U.S. frontier SI labs that threaten some traditional public-key encryption methods. Officials identified DSA, deprecated Diffie-Hellman groups and pairing-based…",
+   "source": "The Quantum Insider",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-31T09:36:35Z",
+   "first_seen": "2026-12-31T10:30:36Z",
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-4.33.59-AM.png"
+  },
+  {
+   "id": "f706733347a7eeb5",
+   "title": "« Abandonner ces courbes dès maintenant » : pris de vitesse par l’IA et le quantique, Washington enterre avec huit ans d’avance des clés de chiffrement utilisées partout",
+   "url": "https://www.numerama.com/cyberguerre/2410843-abandonner-ces-courbes-des-maintenant-pris-de-vitesse-par-lia-et-le-quantique-washington-enterre-avec-huit-ans-davance-des-cles-de-chiffrement-utilisees-partout.html",
+   "summary": "Le NIST a publié le 30 décembre 2026 un nouveau calendrier de transition cryptographique. Les courbes elliptiques les plus répandues seront interdites dans les systèmes fédéraux après 2027, et non plus 2035.",
+   "source": "Numerama",
+   "category": "Presse spécialisée",
+   "lang": "fr",
+   "themes": [
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-31T08:46:56Z",
+   "first_seen": "2026-12-31T10:30:36Z",
+   "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/virements-17.png?resize=1200,675&key=5d32fedd"
+  },
+  {
+   "id": "1bbd46d3c8145f3f",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange…",
+   "source": "The Hacker News",
+   "category": "Actualité cyber",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Normes & politiques",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-31T08:34:19Z",
+   "first_seen": "2026-12-31T10:30:36Z",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg"
+  },
+  {
+   "id": "84fc804cc480fc41",
+   "title": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
+   "url": "https://arxiv.org/abs/2612.35465",
+   "summary": "We describe Winter Solstice, a quantum-secure signature scheme in the Winternitz One-Time Signature (WOTS) family, whose length and verification costs, when optimized based on the security needs associated with blockchain token transfers, approach those of ECDSA. Winter Solstice is based on a collection of technical constructions that provide…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-31T05:00:00Z",
+   "first_seen": "2026-12-22T11:18:19Z"
+  },
+  {
+   "id": "ba1c3543b9a41111",
+   "title": "Quantum Key Distribution with Time-Bin Entangled Photon Pairs from Quantum Dots",
+   "url": "https://arxiv.org/abs/2612.47574",
+   "summary": "Entangled photons constitute the key resources for various applications in quantum communica- tion, quantum sensing, and quantum computing. Here, we theoretically investigate the generation of time-bin entangled photon pairs from a self-assembled quantum dot. The unavoidable coupling between the excitons and the phonon bath is incorporated using…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-31T05:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "e20f2d5f9c690527",
+   "title": "Routed device-independent quantum key distribution with standard optics tools",
+   "url": "https://arxiv.org/abs/2612.47868",
+   "summary": "Device-independent quantum key distribution (DI-QKD) promises unconditional security without requiring a detailed characterization of the quantum devices. However, the high detection efficiencies required for loophole-free Bell tests severely restrict the achievable transmission distance due to photon losses. Recently, routed DI-QKD has been…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-31T05:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "e245e3d62605b774",
+   "title": "Controller-Poisoning Denial-of-Service Attacks and Defenses for Adaptive Free-Space Quantum Key Distribution",
+   "url": "https://arxiv.org/abs/2612.47911",
+   "summary": "Adaptive controllers let quantum key distribution (QKD) track changing free-space links by choosing each block's dimension, acceptance thresholds and key length from the public data of earlier blocks. Because every block remains a fixed-length protocol, a wrong channel model costs key but never secrecy. We show that an eavesdropper can make the…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-31T05:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "29c996b874a74b92",
+   "title": "Maximizing Qubit Throughput under Buffer Decoherence and Variability in Generation",
+   "url": "https://arxiv.org/abs/2603.25482",
+   "summary": "Quantum communication networks require transmission of high-fidelity, uncoded qubits for applications such as entanglement distribution and quantum key distribution. However, current implementations are constrained by limited buffer capacity and qubit decoherence, which degrades qubit quality while waiting in the buffer. A key challenge arises…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2026-12-31T05:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "5510fc8b9c867593",
+   "title": "Communication Advantages from Quantum Dense Network Coding",
+   "url": "https://arxiv.org/abs/2607.08133",
+   "summary": "A central problem in quantum information theory is understanding how quantum resources can be used to communicate information more efficiently than classical resources. We introduce quantum dense network coding -- a protocol that transmits the output of a non-Boolean function to a receiver using provably half as many qubits as bits for each sender…",
+   "source": "arXiv quant-ph",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2026-12-31T05:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "b3cb4b91c91101f1",
+   "title": "Practical code-based cryptosystems with a search-to-decision reduction",
+   "url": "https://arxiv.org/abs/2612.47245",
+   "summary": "Search-to-decision reductions guarantee that the decisional problems underlying IND-CPA security are as hard as the search problems targeted by attacks. Alekhnovich's cryptosystem, whose security relies solely on decoding random linear codes, enjoys such a reduction, but its known variants require more than 15MB for public key plus ciphertext.…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-31T05:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "74a7177c2096f05c",
+   "title": "Same Hardware, New Trust: Towards Post-Quantum Secure Boot with U-Boot",
+   "url": "https://arxiv.org/abs/2612.47454",
+   "summary": "Cryptographically relevant quantum computers pose a new threat of private key extraction in RSA-based firmware authentication. Although post quantum cryptography (PQC) is proposed as a mitigation to address this threat, adapting such PQC techniques into immutable classical Boot ROMs of embedded controllers is challenging. We implement and evaluate…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-31T05:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "ad7c0e12e5bc72f3",
+   "title": "EPA: Extensible Post-Quantum Authorization",
+   "url": "https://arxiv.org/abs/2612.48789",
+   "summary": "Multi-agent workflows require agents to transfer restricted authority while preserving verifiable authorization across successive handoffs. In post-quantum settings, signatures and public keys can substantially increase the evidence accumulated by extensible authorization tokens. This paper presents Extensible Post-Quantum Authorization (EPA), a…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2026-12-31T05:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "bf004f42c1003571",
+   "title": "PQS-BFL: A Post-Quantum Secure Blockchain-Based Federated Learning Framework",
+   "url": "https://arxiv.org/abs/2505.01866",
+   "summary": "Federated learning (FL) enables collaborative model training without centralizing raw data, yet classical client authentication schemes such as RSA and ECDSA are vulnerable to quantum attacks. We present PQS-BFL (Post-Quantum Secure Blockchain-Based Federated Learning), a framework that authenticates client model updates with NIST FIPS 204…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques"
+   ],
+   "date": "2026-12-31T05:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "f4213097c7425d0e",
+   "title": "Lattice-based extended withdrawability",
+   "url": "https://arxiv.org/abs/2607.14690",
+   "summary": "A withdrawable signature cannot be attributed to its signer until the signer chooses to confirm it. In the extended notion of Liu, Susilo and Baek, the signer is hidden among a ring of $N$ public keys, but their construction relies on discrete logarithms. We give the first lattice-based construction, in the Fiat-Shamir with aborts paradigm. The…",
+   "source": "arXiv cs.CR",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-31T05:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "6b66027c2ecf2d32",
+   "title": "How to Replace P-256 and Ed25519 Under NIST’s New Dates, Starting With the Next 30 Days",
+   "url": "https://postquantum.com/post-quantum/p256-ed25519-exit-playbook/",
+   "summary": "NIST deprecated P-256 and Ed25519 and disallows new signatures and key exchange with them after December 31, 2027. I've written a checklist for January, a risk record you can copy, and advice on vendors, old signatures and later dates. The post How to Replace P-256 and Ed25519 Under NIST’s New Dates, Starting With the Next 30 Days appeared first…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-31T03:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/p256-ed25519-exit-playbook-pq-1170x744.jpg"
+  },
+  {
+   "id": "beb4f9a2a5ad9b41",
+   "title": "NIST’s New Dates for Retiring Cryptography, Explained Algorithm by Algorithm",
+   "url": "https://postquantum.com/pqc-migration-timelines/nist-cryptographic-transition-timeline/",
+   "summary": "On December 30, 2026 NIST set new end dates for every elliptic curve, RSA key and Diffie-Hellman group that it still approves. Look up each algorithm's status, what changes in 2028, 2029, 2031 and 2033, and what NIST hasn't decided. The post NIST’s New Dates for Retiring Cryptography, Explained Algorithm by Algorithm appeared first on PostQuantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-31T02:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/nist-cryptographic-transition-timeline-pq-1170x744.jpg"
+  },
+  {
+   "id": "9fdf10318a8fea5f",
+   "title": "Where DSA, Diffie-Hellman Groups 22 to 24 and Pairing-Based Cryptography Are Still in Use",
+   "url": "https://postquantum.com/post-quantum/dsa-dh-groups-pairing-cryptography/",
+   "summary": "Five US agencies call three families of cryptography the most vulnerable. I found them in cloud VPNs, Java libraries, older mail servers and emergency-service push-to-talk. Here is what to search for and who can remove each one. The post Where DSA, Diffie-Hellman Groups 22 to 24 and Pairing-Based Cryptography Are Still in Use appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-31T01:00:00Z",
+   "first_seen": "2026-12-31T10:30:36Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/dsa-dh-groups-pairing-cryptography-pq-1170x744.jpg"
   },
   {
    "id": "281f5de504ec53c3",
@@ -385,6 +649,24 @@
    "date": "2026-12-30T22:32:25Z",
    "first_seen": "2026-12-31T02:58:17Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/post-quantum-crypto-migration-optional-ncsc.png"
+  },
+  {
+   "id": "2d1fd437af9497bb",
+   "title": "NIST Ends New Use of P-256 and Ed25519 After 2027 as Five US Agencies Name the Cryptography to Replace First",
+   "url": "https://postquantum.com/security-pqc/nist-deprecates-p256-ed25519/",
+   "summary": "NIST has deprecated P-256 and Ed25519 and allows new use only through 2027. I explain why you shouldn't wait that long with critical systems, what to do first and why RSA and P-384 are only stopgaps. The post NIST Ends New Use of P-256 and Ed25519 After 2027 as Five US Agencies Name the Cryptography to Replace First appeared first on PostQuantum -…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "Normes & politiques",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-30T22:30:00Z",
+   "first_seen": "2026-12-31T10:30:36Z",
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/nist-deprecates-p256-ed25519-pq-1170x744.jpg"
   },
   {
    "id": "cb5a6773a7f645c4",
@@ -435,6 +717,64 @@
    "date": "2026-12-30T21:00:55Z",
    "first_seen": "2026-12-30T22:25:46Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/pharos-quantum-resistant-devnet-real-asset.png"
+  },
+  {
+   "id": "62e06da16ced4d3e",
+   "title": "SoK: Post-Quantum Electronic Voting",
+   "url": "https://eprint.iacr.org/2026/3709",
+   "summary": "Ballots published today may be decrypted by a quantum computer in the future, so electronic voting needs post-quantum privacy long before such a computer exists. While post-quantum cryptography is now being standardized and deployed, post-quantum electronic voting remains a research topic, but it has lately moved from isolated building blocks to…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-30T20:45:34Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "f89497d0e6a13b89",
+   "title": "When SASCA Meets FFT: A Single-Trace Side-Channel Attack on Fixed-Point Falcon FFT",
+   "url": "https://eprint.iacr.org/2026/3703",
+   "summary": "While single-trace Soft-Analytical Side-Channel Attacks (SASCA) on the Number Theoretic Transform (NTT) are well studied, Falcon has largely remained unexplored due to its floating-point Fast Fourier Transform (FFT). Recent embedded implementations of Falcon adopt constant-time 64- to 128-bit fixed-point arithmetic, whose single-trace security has…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-30T15:09:53Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "574ea87c6870978b",
+   "title": "Practical code-based cryptosystems with a search-to-decision reduction",
+   "url": "https://eprint.iacr.org/2026/3698",
+   "summary": "Search-to-decision reductions guarantee that the decisional problems underlying IND-CPA security are as hard as the search problems targeted by attacks. Alekhnovich's cryptosystem, whose security relies solely on decoding random linear codes, enjoys such a reduction, but its known variants require more than 15MB for public key plus ciphertext.…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-30T14:20:38Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "2a04b2d79ff5ddc4",
+   "title": "Two-Round Lattice-Based Threshold Signatures with Single-Column Dual Simulation",
+   "url": "https://eprint.iacr.org/2026/3695",
+   "summary": "Threshold signatures allow any $t$ of $n$ parties to jointly sign under a single verification key, and two-round lattice constructions minimize online latency for post-quantum deployment. For small committees, a central challenge is to keep both signatures and per-signer communication small while proving security under standard lattice…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-30T13:31:02Z",
+   "first_seen": "2026-12-31T10:30:36Z"
   },
   {
    "id": "34bdcaf254d537e8",
@@ -548,6 +888,51 @@
    "date": "2026-12-30T09:14:48Z",
    "first_seen": "2026-12-30T16:36:44Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/quantalabs-identifies-3-areas-post-quantum.png"
+  },
+  {
+   "id": "33aaffe4dd333f2e",
+   "title": "Correlations in HQC Decryption Noise: Weak Keys and Gaps in DFR Models",
+   "url": "https://eprint.iacr.org/2026/3689",
+   "summary": "HQC is a code-based key encapsulation mechanism whose IND-CCA2 security requires a negligible decryption failure rate (DFR). Because exact analysis of the decryption noise is intractable, existing DFR bounds are proved in simplified models such as Model~2 of the HQC specification, which treats the noise distribution as invariant under coordinate…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2026-12-30T09:10:39Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "2930f29706dcff0e",
+   "title": "Generic Signatures with Post-Compromise Accountability",
+   "url": "https://eprint.iacr.org/2026/3686",
+   "summary": "When an online signing key leaks, a valid signature alone no longer tells a verifier whether the legitimate signer approved the message. Signatures with post-compromise accountability (\\(\\mathsf{SPCA}^{+}\\)) allow anyone to check this once the signer discloses an accountability verification key. An interesting property of \\(\\mathsf{SPCA}^{+}\\) is…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique",
+    "QKD"
+   ],
+   "date": "2026-12-30T08:37:25Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
+   "id": "afd9d8cc3409a939",
+   "title": "Decoding-Enforced Verification in Code-Based Digital Signatures",
+   "url": "https://eprint.iacr.org/2026/3677",
+   "summary": "Code-based cryptography is a well-established candidate for post-quantum security, with the McEliece cryptosystem offering decades of resistance against both classical and quantum attacks. However, the design of efficient and secure code-based digital signature schemes remains challenging. Classical constructions such as the…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC"
+   ],
+   "date": "2026-12-30T06:33:30Z",
+   "first_seen": "2026-12-31T10:30:36Z"
   },
   {
    "id": "135e11c602075dd4",
@@ -3071,6 +3456,20 @@
    "first_seen": "2026-12-25T15:46:34Z"
   },
   {
+   "id": "016943440ee1d2c3",
+   "title": "One-Wayness of the Sponge in the Quantum Advice Model",
+   "url": "https://eprint.iacr.org/2026/3559",
+   "summary": "The sponge construction underlies a variety of cryptographic functions, most notably the SHA-3 hash functions and the SHAKE extendable-output functions. The reuse of a fixed public permutation in the sponge construction allows an adversary to preprocess the permutation before learning the inversion target. In this paper, we study the one-wayness…",
+   "source": "IACR ePrint",
+   "category": "Recherche",
+   "lang": "en",
+   "themes": [
+    "Menace quantique"
+   ],
+   "date": "2026-12-23T02:43:17Z",
+   "first_seen": "2026-12-31T10:30:36Z"
+  },
+  {
    "id": "2238d20a7c5d0716",
    "title": "RaCSS: A Rank-CVE Signature Scheme",
    "url": "https://eprint.iacr.org/2026/3556",
@@ -4042,20 +4441,6 @@
     "PQC",
     "Menace quantique",
     "QKD"
-   ],
-   "date": "2026-12-22T05:00:00Z",
-   "first_seen": "2026-12-22T11:18:19Z"
-  },
-  {
-   "id": "84fc804cc480fc41",
-   "title": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
-   "url": "https://arxiv.org/abs/2612.35465",
-   "summary": "We describe Winter Solstice, a quantum-secure signature scheme in the Winternitz One-Time Signature (WOTS) family, whose length and verification costs, when optimized based on the security needs associated with blockchain token transfers, approach those of ECDSA. Winter Solstice is based on a collection of technical constructions that provide…",
-   "source": "arXiv cs.CR",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
    ],
    "date": "2026-12-22T05:00:00Z",
    "first_seen": "2026-12-22T11:18:19Z"
@@ -30577,383 +30962,6 @@
    "date": "2026-10-19T10:17:06Z",
    "first_seen": "2026-10-20T12:25:07Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/qutesk-quantum-encryption-working-standard-vpns-scaled.jpeg",
-   "lang": "en"
-  },
-  {
-   "id": "8275e5699cc72335",
-   "title": "Efficient and Compact High-order Masking Raccoon on Memory Constrained Devices",
-   "url": "https://eprint.iacr.org/2026/2540",
-   "summary": "Raccoon, presented at CRYPTO 2024, is a provably secure lattice-based signature scheme featuring an $O(d \\log{d})$ masking overhead. Although it did not advance beyond the first-round of NIST's additional call for post-quantum digital signatures, Raccoon remains a promising candidate due to its low masking overhead and strong provable side-channel…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-10-19T06:40:42Z",
-   "first_seen": "2026-10-20T12:21:03Z",
-   "lang": "en"
-  },
-  {
-   "id": "0780ad4b448f5e63",
-   "title": "Optimizing HQC with Enhanced Parallel Binary Polynomial Multiplication on GPUs",
-   "url": "https://eprint.iacr.org/2026/2538",
-   "summary": "Graphics processing units (GPUs) are widely employed as accelerators in modern servers to handle key-establishment requests in bulk. Such deployments require the GPU implementation to sustain high throughput while keeping each request within its latency bound. In this work, we present a high-performance, end-to-end GPU implementation of Hamming…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-19T04:41:11Z",
-   "first_seen": "2026-10-20T12:12:27Z",
-   "lang": "en"
-  },
-  {
-   "id": "03e5b809be416957",
-   "title": "Delta-sigma noise shaping for low-resolution quantization in Gaussian-modulated continuous-variable quantum key distribution",
-   "url": "https://arxiv.org/abs/2610.23654",
-   "summary": "Low-resolution digital-to-analog conversion can simplify continuous-variable quantum key distribution (CVQKD) transmitters, but coarse quantization increases excess noise and can generate data-correlated spectral replicas. We demonstrate digital delta--sigma modulation (DSM) for low-resolution waveform generation in Gaussian-modulated CVQKD. In a…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-19T04:00:00Z",
-   "first_seen": "2026-10-19T14:46:21Z"
-  },
-  {
-   "id": "612838b1414ff363",
-   "title": "Unconditional Quantum PAC Learning Advantage in the Large Error Regime",
-   "url": "https://arxiv.org/abs/2610.23268",
-   "summary": "We establish an unconditional super-polynomial separation between quantum and classical PAC learning of Boolean functions under the uniform distribution in the large error regime. For every advantage $\\lambda(n) = n^{-\\omega(1)}$, we construct a concept class that a polynomial-time quantum learner learns to agreement $1/2+\\lambda(n)$ with success…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-19T04:00:00Z",
-   "first_seen": "2026-10-19T14:46:21Z"
-  },
-  {
-   "id": "a76994a00d66a0db",
-   "title": "Quantum key distribution over a 2 km free-space channel with a high secure key rate",
-   "url": "https://arxiv.org/abs/2607.24118",
-   "summary": "Free-space quantum key distribution (QKD) provides crucial advantages, including mobility and deployment exibility, for securing next-generation communication networks. However, atmospheric turbulence and beam wander severely degrade single-photon coupling effciency and link stability over outdoor channels. In this work, we experimentally…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-19T04:00:00Z",
-   "first_seen": "2026-10-19T14:46:21Z"
-  },
-  {
-   "id": "57daa26c4be2f705",
-   "title": "Limits of adaptive two-way linear postprocessing in six-state quantum key distribution",
-   "url": "https://arxiv.org/abs/2610.21469",
-   "summary": "Two-way classical communication improves the noise tolerance of quantum key distribution, but the limits of adaptive parity processing remain unclear. For the six-state protocol with equal three-basis error rate $p\\in[p_*,1/2]$, where $p_*=(5-\\sqrt5)/10\\simeq27.64\\%$, we construct a single compatible collective attack that defeats a broad class of…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-19T04:00:00Z",
-   "first_seen": "2026-10-19T14:46:21Z"
-  },
-  {
-   "id": "82d6f085f6496561",
-   "title": "RAMP: Toward Ubiquitous Quantum-Safe Key Distribution as a Service",
-   "url": "https://arxiv.org/abs/2610.22879",
-   "summary": "Quantum key distribution (QKD) offers a security foundation independent of computational hardness assumptions. However, its reliance on specialized hardware limits access by ordinary users. Turning QKD into a service poses a fundamental trust challenge, as the providers that supply QKD-derived material themselves could retain knowledge of the…",
-   "source": "arXiv cs.CR",
-   "category": "Recherche",
-   "themes": [
-    "QKD",
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-10-19T04:00:00Z",
-   "first_seen": "2026-10-19T14:46:21Z"
-  },
-  {
-   "id": "d82daec79d105801",
-   "title": "Cryptographically Secure Agent-to-Agent Communication in Multi-Agent Systems",
-   "url": "https://arxiv.org/abs/2610.23078",
-   "summary": "Multi-agent systems (MAS) comprise AI agents that collaborate or compete to perform complex, distributed tasks. Their dynamic interactions create opportunities for threat actors to target and impersonate other agents, intercept messages, inject malicious prompts, and exfiltrate sensitive data while simultaneously complicating the detection of…",
-   "source": "arXiv cs.CR",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-19T04:00:00Z",
-   "first_seen": "2026-10-19T14:46:21Z"
-  },
-  {
-   "id": "5a3ae5e315cf1731",
-   "title": "Quantum State Search with Classical Interactive Advice",
-   "url": "https://eprint.iacr.org/2026/2535",
-   "summary": "We study whether a quantum verifier can find a hidden quantum state by exchanging classical messages with an unbounded prover who knows the state. The verifier has access to a reflection oracle about the target. For a Haar-random $n$-qubit target, we prove that achieving constant average fidelity with the target requires…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-10-19T02:08:42Z",
-   "first_seen": "2026-10-20T11:47:38Z",
-   "lang": "en"
-  },
-  {
-   "id": "8a1033880e1869e9",
-   "title": "My Updated Global PQC Migration Timeline Tracks 162 Milestones as More Regulators Set Earlier Deadlines",
-   "url": "https://postquantum.com/pqc-governance/pqc-migration-timeline-update/",
-   "summary": "I rebuilt my Global PQC Migration Timeline around every dated PQC instrument I could verify: 162 entries from 24 jurisdictions, the G7 and NATO. What it shows, how to use it, and why first deadlines now come within months. The post My Updated Global PQC Migration Timeline Tracks 162 Milestones as More Regulators Set Earlier Deadlines appeared…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-18T19:33:54Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/global-pqc-migration-timelines-1170x744.png"
-  },
-  {
-   "id": "190b314b0732bfe1",
-   "title": "I Rebuilt My Free PQC Readiness Assessment on the PQC Migration Framework v3.0",
-   "url": "https://postquantum.com/post-quantum/free-pqc-readiness-self-assessment/",
-   "summary": "My PQC readiness scorecard now rates seven domains on the PQC Migration Framework's 0 to 5 scale and takes the weakest as your readiness level. It also lists your regulatory deadlines. Your answers never leave your browser. The post I Rebuilt My Free PQC Readiness Assessment on the PQC Migration Framework v3.0 appeared first on PostQuantum -…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-18T13:09:02Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/pqc-readiness-assessment-1170x744.png"
-  },
-  {
-   "id": "c430f7d0a5d00588",
-   "title": "The PQC Migration Budget Builder Turns Deadlines and Estate Counts Into a Defensible Budget Request",
-   "url": "https://postquantum.com/pqc-governance/pqc-budget-builder-guide/",
-   "summary": "How the PQC Migration Budget Builder works: what to enter, what comes out, where every unit cost comes from, a worked example for a large EU bank, and where the model will be wrong about your estate. The post The PQC Migration Budget Builder Turns Deadlines and Estate Counts Into a Defensible Budget Request appeared first on PostQuantum - Quantum…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-18T11:54:03Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/pqc-migration-budget-builder-1170x744.png"
-  },
-  {
-   "id": "f95d86f58317839b",
-   "title": "I Rebuilt the PQC Migration Advisor With 63 Algorithms, 18 Protocol Families and 20 Jurisdictions and Regimes",
-   "url": "https://postquantum.com/post-quantum/pqc-migration-advisor-guide/",
-   "summary": "With version 2.0 of my free PQC Migration Advisor, you can compare your migration estimate with your earliest regulatory deadline and export a sourced, four-tier action plan as a PDF, CSV or Markdown file. The post I Rebuilt the PQC Migration Advisor With 63 Algorithms, 18 Protocol Families and 20 Jurisdictions and Regimes appeared first on…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-18T11:28:21Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/pqc-migration-advisor-1170x744.png"
-  },
-  {
-   "id": "505da158cdb0d0f6",
-   "title": "IBM’s AI Agents Cut a Quantum Decoder’s Estimated Latency 52-Fold for $26 and 204-Fold for $299",
-   "url": "https://postquantum.com/engineering-news/ai-chip-design-quantum-decoder/",
-   "summary": "IBM let AI coding agents rework the hardware design of its Relay-BP quantum decoder, at an estimated $26 in inference with open-weight models. By the synthesis tool's estimates, even the best design is far slower than IBM's hand-written decoder. The post IBM’s AI Agents Cut a Quantum Decoder’s Estimated Latency 52-Fold for $26 and 204-Fold for…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-18T09:02:52Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/ibm-ai-chip-design-quantum-1170x744.jpg"
-  },
-  {
-   "id": "fe169363f79f26cf",
-   "title": "Enjoy FAEST on Hardware: Efficient and Novel Hardware Acceleration of Emerging Post-Quantum Digital Signature Scheme FAEST",
-   "url": "https://eprint.iacr.org/2026/2525",
-   "summary": "The National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standardization process has drawn significant attention from the research community recently, especially regarding these PQC schemes' hardware acceleration. Nevertheless, related research on the emerging schemes, e.g., those currently under consideration by…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC",
-    "Normes & politiques",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-10-18T03:16:42Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "fa53370ed50272f3",
-   "title": "Reinforcement learning cuts gate count for 4-qubit states",
-   "url": "https://quantumzeitgeist.com/ecole-polytechnique-reinforcement-learning-4-qubit/",
-   "summary": "Researchers used reinforcement learning to reduce the gate count when preparing 4-qubit states, achieving more efficient.",
-   "source": "Quantum Zeitgeist – informatique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-17T19:31:20Z",
-   "first_seen": "2026-12-03T15:22:48Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/reinforcement-learning-cuts-gate-count-4.png"
-  },
-  {
-   "id": "d74384c381ff8b9e",
-   "title": "Quantum magic state cleanup cuts errors 40-fold in first successful hardware test",
-   "url": "https://phys.org/news/2026-10-quantum-magic-state-cleanup-errors.html",
-   "summary": "Qubits, the quantum equivalent of digital bits, are fragile and prone to errors. That makes building reliable quantum computers extremely difficult. One fix has been to use traditional magic state distillation, which filters out flaws, but it is extremely resource-intensive.",
-   "source": "Phys.org – physique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-17T18:00:02Z",
-   "first_seen": "2026-10-26T08:46:11Z",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-error-correction-t.jpg"
-  },
-  {
-   "id": "94d8fa679f2d75b4",
-   "title": "MITRE Rated Eight Enterprise Technologies on Post-Quantum Readiness. Key Exchange Is in General Release in Five, Signatures in Two.",
-   "url": "https://postquantum.com/security-pqc/mitre-pqc-capability-report/",
-   "summary": "In a July review of public evidence, MITRE found no enterprise technology category with FIPS-validated post-quantum support and no post-quantum hardware TPM on sale. What that means for agencies planning toward 2030 and 2031. The post MITRE Rated Eight Enterprise Technologies on Post-Quantum Readiness. Key Exchange Is in General Release in Five…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-17T15:44:04Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/mitre-pqc-1170x744.jpg"
-  },
-  {
-   "id": "39deb1032c7cd7b1",
-   "title": "Starknet Asks Its Stakers Whether to Research Leaving Ethereum Over Quantum Risk",
-   "url": "https://postquantum.com/security-pqc/starknet-post-quantum-l1/",
-   "summary": "StarkWare says Starknet could finish its post-quantum migration on its own schedule if it left Ethereum. A forum commenter named the cost. One of Starknet's most direct quantum exposures, its users' elliptic-curve keys, does not depend on Ethereum. The post Starknet Asks Its Stakers Whether to Research Leaving Ethereum Over Quantum Risk appeared…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-17T15:40:49Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/starknet-pqc-1170x744.jpg"
-  },
-  {
-   "id": "af2b5b316da80562",
-   "title": "Europe’s Quantum Industry Association Asks the EU for Faster Export Licensing",
-   "url": "https://postquantum.com/quantum-policy/eu-quantum-export-controls/",
-   "summary": "The European Quantum Industry Consortium wants electronic licensing in every member state, published processing times and South Korea added to EU001. Its members report lost customers, but QuIC gave no figures on licensing times. The post Europe’s Quantum Industry Association Asks the EU for Faster Export Licensing appeared first on PostQuantum -…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-17T14:19:05Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/quic-quantum-dual-use-export-controls-1170x744.png"
-  },
-  {
-   "id": "fc8df6e04b1307a6",
-   "title": "Coinbase, Which Says It Holds About 12% of All Bitcoin, Sets Out What It Needs From Bitcoin’s Post-Quantum Signatures. Its Request for Multi-Party Signing Is the Hardest to Meet.",
-   "url": "https://postquantum.com/security-pqc/coinbase-bitcoin-post-quantum-requirements/",
-   "summary": "On October 13, Coinbase listed what its custody systems need from Bitcoin's post-quantum signatures: multi-party signing, HSM support and a stateless signing mode. The SHRINCS draft already includes the stateless mode. Post-quantum multi-party signing is still a research topic. The post Coinbase, Which Says It Holds About 12% of All Bitcoin, Sets…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-17T13:00:03Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/quantum-computing-blockchain-coinbase-1170x744.jpg"
-  },
-  {
-   "id": "caaa32ceea5c37e7",
-   "title": "Efficient Fixed-Point Implementation of Mitaka",
-   "url": "https://eprint.iacr.org/2026/2521",
-   "summary": "The Mitaka signature scheme is a variant of Falcon (FN-DSA). It has a considerably simpler signing procedure that can be parallelized while retaining Falcon's efficiency advantage. Mitaka offers two different signing approaches: a default one relying on floating-point arithmetic and an alternative, called MitakaZ, avoiding floating-point…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-17T12:57:50Z",
-   "first_seen": "2026-10-19T14:46:21Z",
-   "lang": "en"
-  },
-  {
-   "id": "baabddeb9a106c66",
-   "title": "Supervisors Can Measure a Sector’s Cryptographic Exposure Without Collecting Anyone’s Inventory",
-   "url": "https://postquantum.com/post-quantum/sector-wide-cryptographic-exposure/",
-   "summary": "Under the EU's Cyber Resilience Act, authorities may collect software inventories before anonymizing them. Supervisors measuring cryptographic exposure can skip that step, with federated queries, secure aggregation and private set intersection run against each firm's own CBOM. The post Supervisors Can Measure a Sector’s Cryptographic Exposure…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-17T12:46:15Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/zero-knowledge-cbom-1170x744.jpg"
-  },
-  {
-   "id": "2652a8ddf24d52a8",
-   "title": "Google Ran Magic State Cultivation on Willow and Cut Magic-State Error 40-Fold. The Test Covered Only the Protocol’s Smallest Version.",
-   "url": "https://postquantum.com/quantum-research/google-magic-state-cultivation/",
-   "summary": "Google put an upper bound of one to two in 10,000 on the error of T states cultivated on Willow. The result supports one assumption in Google's sub-million-qubit RSA-2048 estimate and leaves the rest of a factory untested. The post Google Ran Magic State Cultivation on Willow and Cut Magic-State Error 40-Fold. The Test Covered Only the Protocol’s…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques",
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-10-17T08:23:09Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/magic-state-cultivation-superconducting-google-1170x744.jpg"
-  },
-  {
-   "id": "6b4159ed10bd654e",
-   "title": "DPA-style Attacks on VOLE-in-the-Head Signature Schemes",
-   "url": "https://eprint.iacr.org/2026/2519",
-   "summary": "VOLE-in-the-Head (VOLEitH) has emerged as a promising paradigm for the design of post-quantum signatures, as it enables efficient signing and verification while also achieving small signature sizes. In the ongoing NIST PQC standardization process for additional digital signatures, two VOLEitH signature schemes, namely FAEST and SDitH, have…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-10-17T07:07:35Z",
-   "first_seen": "2026-10-19T14:46:21Z",
    "lang": "en"
   }
  ]
