@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:24:51Z",
+ "generated_at": "2027-01-01T03:57:02Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 22
+   "kept": 23
   },
   {
    "name": "arXiv quant-ph",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 89
+   "kept": 90
   },
   {
    "name": "The Quantum Insider",
@@ -364,9 +364,41 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2026-12-31T23:24:51Z",
+   "date": "2027-01-01T03:57:02Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "c096715135abb42f",
+   "title": "US Old Dominion University and Norway’s University of Stavanger build a PQC testbed",
+   "url": "https://quantumzeitgeist.com/post-quantum-keys-university-stavanger-services/",
+   "summary": "A Norway's University of Stavanger study found 13 of 16 tested services support post-quantum key exchange, yet current cryptographic inventories lack identification of these algorithms.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2027-01-01T01:15:48Z",
+   "first_seen": "2027-01-01T03:57:02Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/norways-university-stavanger-13-16-services-use.png"
+  },
+  {
+   "id": "7d5d7ee18672f45b",
+   "title": "New simulator shows where fault-tolerant quantum computers could slow down",
+   "url": "https://quantumzeitgeist.com/quel-cycle-level-simulator-exploring-fault/",
+   "summary": "This paper presents a cycle-level simulator for exploring fault-tolerant quantum computing (FTQC) system architectures, modeling coordinated control, communication, error decoding, and runtime processing as reusable components. The simulator supports runtime feedback synchronization and execution tracing, providing a basis for identifying…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Ordinateurs quantiques"
+   ],
+   "date": "2027-01-01T00:05:49Z",
+   "first_seen": "2027-01-01T03:57:02Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/cycle-level-simulator-exploring-fault-tolerant.png"
   },
   {
    "id": "f3ce912a44fbacf2",
@@ -1508,6 +1540,22 @@
    ],
    "date": "2026-12-30T00:00:00Z",
    "first_seen": "2026-12-30T18:31:23Z"
+  },
+  {
+   "id": "f448eef090c8dc9b",
+   "title": "Amcap Global launches 24-month overhaul for post-quantum security",
+   "url": "https://quantumzeitgeist.com/amcap-24-month-overhaul-post-security/",
+   "summary": "AMCAP Global announced an enterprise-wide technology upgrade and cybersecurity fortification initiative at its 2026 Annual Global End-year Meeting. Driven by advancements in quantum computing, AI-assisted cryptanalysis, and global guidance, the firm is launching a 24-month modernization roadmap to future-proof its infrastructure.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-30T00:00:00Z",
+   "first_seen": "2027-01-01T03:57:02Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/amcap-global-launches-24-month-overhaul-for-post.png"
   },
   {
    "id": "87d0f17a752c4e80",
@@ -30940,48 +30988,6 @@
    "date": "2026-10-20T04:44:03Z",
    "first_seen": "2026-10-26T09:55:10Z",
    "image": "https://postquantum.com/wp-content/uploads/2026/10/quantinuum-helios-error-correction-1170x744.png"
-  },
-  {
-   "id": "15af72545df2f431",
-   "title": "Performance of a Hot Rb Vapour-Based Portable Quantum Memory",
-   "url": "https://arxiv.org/abs/2610.24098",
-   "summary": "Quantum repeaters will be paramount to the success of the future quantum internet. Presently however, the losses incurred in fibre communications are unsustainable when fragile quantum states are transmitted over long distances. The most effective repeater nodes will require incorporation of a minimum of two quantum memory units (QMems) for…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-20T04:00:00Z",
-   "first_seen": "2026-10-20T04:04:28Z",
-   "lang": "en"
-  },
-  {
-   "id": "21fd70c802e5d3a7",
-   "title": "Simulation-Based Quantum Forensics for QKD: Machine Learning Attack Detection and Signature Extraction",
-   "url": "https://arxiv.org/abs/2610.25203",
-   "summary": "Quantum Key Distribution (QKD) supports secure key establishment under ideal protocol assumptions, but practical systems remain exposed to implementation-level attacks against optical channels, detectors, and controller behavior. This study presents Quantum Forensic Log (QF-LOG), a simulation-based forensic framework for analyzing aggregated QKD…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-20T04:00:00Z",
-   "first_seen": "2026-10-20T04:04:28Z",
-   "lang": "en"
-  },
-  {
-   "id": "dde62df624564b38",
-   "title": "Fully quantum fidelity-based entropic continuity bounds",
-   "url": "https://arxiv.org/abs/2610.25299",
-   "summary": "We present a continuity bound for quantum conditional entropies in terms of fidelity, with no dependence on the dimension of the conditioning system. Our results encompass both the von Neumann entropy and one version of sandwiched R\\'enyi entropy, which is particularly relevant for applications in quantum key distribution (QKD). In such…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-20T04:00:00Z",
-   "first_seen": "2026-10-20T04:04:28Z",
-   "lang": "en"
   }
  ]
 }
