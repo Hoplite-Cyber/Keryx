@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:31:12Z",
+ "generated_at": "2027-01-01T20:20:28Z",
  "count": 2000,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 24
+   "kept": 25
   },
   {
    "name": "arXiv quant-ph",
@@ -112,7 +112,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 200,
-   "kept": 90
+   "kept": 91
   },
   {
    "name": "The Quantum Insider",
@@ -364,9 +364,152 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2027-01-01T12:31:12Z",
+   "date": "2027-01-01T20:20:28Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "17676cb4ba12faf4",
+   "title": "Quip Account and Kohaku pq-account offer post-quantum Ethereum signatures",
+   "url": "https://quantumzeitgeist.com/quip-account-only-post-quantum-ethereum-wallet-mainnet/",
+   "summary": "Ethereum can now use post-quantum signatures via smart contracts, and options like Quip Accounts are live on Ethereum and Base mainnet.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2027-01-01T20:15:36Z",
+   "first_seen": "2027-01-01T20:20:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quip-account-ethereum-use-post-quantum.jpg"
+  },
+  {
+   "id": "2f440b9fd48dd797",
+   "title": "SwiftNet 8.0 Planned for July 2027 with 15-Month Migration",
+   "url": "https://quantumzeitgeist.com/finma-notes-swift-launches-post-quantum-network-upgrade/",
+   "summary": "Swift plans to release SwiftNet 8.0, its network enabled for post-quantum cryptography, in July 2027, with a 15-month migration period starting when the release is available.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2027-01-01T20:10:35Z",
+   "first_seen": "2027-01-01T20:20:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/finma-notes-swift-plans-post-quantum.jpg"
+  },
+  {
+   "id": "de18cb2b99b230df",
+   "title": "Private capacity and quantum capacity linked by new formulas",
+   "url": "https://quantumzeitgeist.com/private-capacity-quantum-linked-formulas/",
+   "summary": "The resulting new formulas refine existing relationships between channel resolvability, private capacity, and q-q capacity in quantum communication systems. The work comes from researchers at University of Electro-Communications.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2027-01-01T17:43:44Z",
+   "first_seen": "2027-01-01T20:20:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-channels-privacy-now-has-explicit-calculation-methods.png"
+  },
+  {
+   "id": "4915d5c80463b1fa",
+   "title": "US NIST bans P-256 encryption at the end of 2027. What now?",
+   "url": "https://quantumzeitgeist.com/us-nist-bans-p-256-encryption-end/",
+   "summary": "From March 15, 2027, Chrome will block public TLS chains using ECDSA P-256 CA keys, impacting every public website that uses them. New acquisitions for US national security systems must meet CNSA 2.0 standards from January 1, 2027, binding both the systems and their suppliers. Swiss financial institutions supervised by FINMA are expected to have…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques"
+   ],
+   "date": "2027-01-01T17:42:18Z",
+   "first_seen": "2027-01-01T20:20:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/us-nist-swiss-banks-need-post.png"
+  },
+  {
+   "id": "5d6013df510792e7",
+   "title": "UK King’s College London framework kills 78% of quantum code mutants, finds errors",
+   "url": "https://quantumzeitgeist.com/uk-king-college-london-framework-kills-78-percent-quantum/",
+   "summary": "Hybrid quantum–classical (HQC) software correctness depends on the interaction between quantum circuits, measurements, classical optimisers, and their execution. Researchers at UK King’s College London present a runtime-oracle framework for testing HQC software as a whole, operationalising a broad set of complementary runtime properties.",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC"
+   ],
+   "date": "2027-01-01T17:38:00Z",
+   "first_seen": "2027-01-01T20:20:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/uk-kings-college-london-framework-diagnoses.png"
+  },
+  {
+   "id": "c8755d08171823ac",
+   "title": "Keyfactor says NIST’s new dates require faster PQC work",
+   "url": "https://quantumzeitgeist.com/nist-dates-keyfactor-require-faster/",
+   "summary": "NIST has accelerated its timeline for phasing out many current encryption methods. The agency now plans to discontinue use of widely-implemented elliptic curves like P-256 and Ed25519 for new signatures and key establishment by December 31, 2027, eight years sooner than previously scheduled. NIST also intends to disallow RSA 2048 and above, P-384…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques",
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2027-01-01T17:20:38Z",
+   "first_seen": "2027-01-01T20:20:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/keyfactor-nists-dates-require-faster-pqc.png"
+  },
+  {
+   "id": "eb617718bbe80d67",
+   "title": "Falcon and HQC remain in NIST’s post-quantum standardisation",
+   "url": "https://quantumzeitgeist.com/falcon-hqc-remain-nist-post-quantum-standardisation/",
+   "summary": "NIST has published three post-quantum standards, ML-KEM (FIPS 203) for key establishment, and ML-DSA (FIPS 204) and SLH-DSA (FIPS 205) for digital signatures, while FN-DSA (Falcon) and HQC remain selected for standardisation. US national security systems use ML-KEM-1024 and ML-DSA-87.",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques"
+   ],
+   "date": "2027-01-01T16:36:04Z",
+   "first_seen": "2027-01-01T20:20:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/falcon-hqc-remain-nists-post-quantum.webp"
+  },
+  {
+   "id": "98d3a125073c7817",
+   "title": "NSA names P-256 and Ed25519 for urgent quantum migration",
+   "url": "https://quantumzeitgeist.com/p-256-ed25519-nsa-names-quantum/",
+   "summary": "On December 30, 2026, the National Security Agency (NSA) and four other U.S. government agencies issued a statement clarifying post-quantum cryptography, explicitly identifying P-256 and Ed25519 as algorithms organizations should prioritize for replacement. This followed a December 2 announcement concerning mathematical discoveries that could…",
+   "source": "Quantum Zeitgeist – informatique quantique",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Normes & politiques",
+    "PQC",
+    "QKD",
+    "Menace quantique"
+   ],
+   "date": "2027-01-01T14:15:22Z",
+   "first_seen": "2027-01-01T20:20:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/nsa-names-p-256-and-ed25519-for-urgent.jpg"
+  },
+  {
+   "id": "6b968a7250d5c00d",
+   "title": "Two copies suffice for perfect confidence in qubit detection",
+   "url": "https://quantumzeitgeist.com/qubit-detection-maximum-confidence-discrimination-method/",
+   "summary": "Despite achieving perfect identification with global measurements, distinguishing between quantum states can fail when limited to more practical approaches. This work demonstrates nonlocality without entanglement for a specific ensemble, the double BB84, where separable measurements require a minimum inconclusive probability Q^(S) = 1/2. The…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2027-01-01T12:53:03Z",
+   "first_seen": "2027-01-01T20:20:28Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/two-copies-suffice-for-perfect-confidence-in-qubit-detection.png"
   },
   {
    "id": "94494460d185e977",
@@ -2322,6 +2465,24 @@
    "first_seen": "2026-10-20T12:52:48Z"
   },
   {
+   "id": "3886e07e906b02b3",
+   "title": "South Korea’s Financial Regulator Proposes Post-Quantum Cryptography Dates for Crypto Exchanges but None Yet for Banks",
+   "url": "https://postquantum.com/quantum-policy/south-korea-fsc-pqc-exchanges/",
+   "summary": "Under planned rules in South Korea, crypto exchanges should keep no coins at a cold-wallet address whose public key has been revealed. Banks have no deadlines yet, but they can start an inventory of their cryptography today. The post South Korea’s Financial Regulator Proposes Post-Quantum Cryptography Dates for Crypto Exchanges but None Yet for…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Menace quantique",
+    "PQC",
+    "QKD",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-28T17:00:00Z",
+   "first_seen": "2027-01-01T20:20:28Z",
+   "image": "https://postquantum.com/wp-content/uploads/2027/01/south-korea-fsc-pqc-exchanges-illustration-1170x745.jpg"
+  },
+  {
    "id": "cae022694bfda85a",
    "title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
@@ -2665,7 +2826,7 @@
   },
   {
    "id": "7083a9611369297c",
-   "title": "A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition",
+   "title": "Eliminating Self-Target Assumptions with Linear Loss: Direct QROM Reductions to MLWE for Lattice Signatures",
    "url": "https://eprint.iacr.org/2026/3637",
    "summary": "In the standardization and concrete parameter selection of lattice-based Fiat–Shamir signatures—such as ML-DSA (Dilithium), HAETAE, Gärtner's schemes, and Shuttle—security analyses routinely treat self-target assumptions (SelfTargetMSIS and BimodalSelfTargetMSIS) as asymptotically equivalent to MSIS and Module-LWE (MLWE). However, this asymptotic…",
    "source": "IACR ePrint",
@@ -30823,156 +30984,6 @@
    ],
    "date": "2026-10-21T07:22:27Z",
    "first_seen": "2026-10-24T16:52:50Z"
-  },
-  {
-   "id": "5427f7d08469ed0f",
-   "title": "eMudhra CA Keys: A Q-Day Rehearsal at the Scale of One CA",
-   "url": "https://postquantum.com/security-pqc/emudhra-ca-keys-q-day/",
-   "summary": "A ceremony error left eight eMudhra intermediate CA keys computable from their certificates for 17 months. Chrome and Firefox blocked them within hours. Linux, runtimes and devices could take years, and a CRQC would expose every classical CA key. The post eMudhra CA Keys: A Q-Day Rehearsal at the Scale of One CA appeared first on PostQuantum -…",
-   "source": "Post-Quantum.com",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Menace quantique",
-    "PQC",
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-21T07:16:51Z",
-   "first_seen": "2026-10-26T09:55:10Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/10/emudhra-ca-pqc-q-day-1170x744.jpg"
-  },
-  {
-   "id": "3b92ee0186cf31ed",
-   "title": "Post-Quantum Sublinear Lookup Arguments from Polynomial Preprocessing",
-   "url": "https://eprint.iacr.org/2026/2581",
-   "summary": "Lookup arguments with sublinear prover time typically rely on bilinear pairings. The only exception is the recent work of Campanelli, Carrillo, Cascudo, Fiore, Francati, and Gennaro (ePrint 2025/238); however, they rely on general-purpose SNARKs to certify expensive preprocessing, which requires non-black-box usage of cryptographic primitives.…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-10-21T06:35:51Z",
-   "first_seen": "2026-10-24T16:52:50Z"
-  },
-  {
-   "id": "3f221a01fda4c163",
-   "title": "Table-Free Constant-Work BCH Decoding by Algebraic Index Elimination",
-   "url": "https://eprint.iacr.org/2026/2580",
-   "summary": "Algebraic error-correcting codes such as BCH let lattice-based key encapsulation mechanisms (KEMs) reduce bandwidth and the decryption-failure rate. The decoder’s input is determined jointly by the long-term secret and a ciphertext that an adversary may choose. Variable work or table accesses that reveal error positions can enable key recovery…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-21T06:34:34Z",
-   "first_seen": "2026-10-24T16:52:50Z"
-  },
-  {
-   "id": "4d689b3bc7b2eded",
-   "title": "Field demonstration of a self-contained 10 km mobile-to-ground quantum network node via common-aperture co-propagation",
-   "url": "https://arxiv.org/abs/2610.27427",
-   "summary": "In this work, we demonstrate a dual-function, common-aperture free-space optical system that simultaneously supports decoy-state BB84 quantum key distribution (QKD) at 803 nm and bidirectional classical laser communication at 640/660 nm over a 10.31 km terrestrial link from a mobile platform to a stationary ground station. To the best of our…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-21T04:00:00Z",
-   "first_seen": "2026-10-21T04:17:17Z"
-  },
-  {
-   "id": "7695ad93ef4f7737",
-   "title": "Quantum Cryptanalysis on Two Feistel-Type Constructions",
-   "url": "https://arxiv.org/abs/2610.27506",
-   "summary": "With the rapid advancement of quantum computing, the security of traditional cryptographic systems is facing significant challenges. As a fundamental component of symmetric cryptography, block ciphers have attracted increasing attention regarding their quantum security in recent years. In this paper, we propose new quantum attacks on two…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-10-21T04:00:00Z",
-   "first_seen": "2026-10-21T04:17:17Z"
-  },
-  {
-   "id": "f99be7baae2f3bd2",
-   "title": "Observable-Level Framework for Finite-Key Security in Coherent-One-Way Quantum Key Distribution",
-   "url": "https://arxiv.org/abs/2610.28239",
-   "summary": "Practical security analysis of Coherent-One-Way (COW) quantum key distribution requires optical-device modeling, finite experimental statistics, and security inference to be treated consistently without conflating assumptions. We present a modular observable-level simulation framework organized through the pipeline {\\theta}_phys -> p -> O ->…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-21T04:00:00Z",
-   "first_seen": "2026-10-21T04:17:17Z"
-  },
-  {
-   "id": "05c8d17ee8de227e",
-   "title": "Ensemble basis-free coherence for quantum communication",
-   "url": "https://arxiv.org/abs/2610.28333",
-   "summary": "The resource theory of coherence quantifies the quantum properties of states and their role in quantum information processing. Extending coherence theory to ensembles, the natural objects in quantum communication, remains an active research direction, with their operational potential still being explored. In this work, we establish a maximally…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-10-21T04:00:00Z",
-   "first_seen": "2026-10-21T04:17:17Z"
-  },
-  {
-   "id": "34b53ecda3b8900d",
-   "title": "Quantum-Seeded Distributed Post-Quantum Group Signatures for 5G V2X Communications",
-   "url": "https://arxiv.org/abs/2610.27316",
-   "summary": "Vehicle-to-Everything (V2X) communications rely on elliptic-curve signatures that a quantum adversary breaks and on pseudonym certificates whose anonymity rests on rotation rate, not cryptography. This work presents qDGSP, a post-quantum V2X infrastructure: a hash-based dynamic group signature scheme (DGSP, over SPHINCS+ and WOTS+) distributed…",
-   "source": "arXiv cs.CR",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique",
-    "Normes & politiques"
-   ],
-   "date": "2026-10-21T04:00:00Z",
-   "first_seen": "2026-10-21T04:17:17Z"
-  },
-  {
-   "id": "447bb38d5d128a2f",
-   "title": "Orchestrating Key Scarcity: Global Capacity Allocation in Hybrid QKD-PQC Networks",
-   "url": "https://arxiv.org/abs/2610.27332",
-   "summary": "This article presents a Distributed Key Management System (DKMS) that provisions quantum-safe symmetric encryption keys to applications across a network. To overcome the distance and rate limitations inherent to Quantum Key Distribution (QKD), the architecture adopts a hybrid design: it utilizes multi-hop trusted relays for physical key transport…",
-   "source": "arXiv cs.CR",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "QKD",
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-10-21T04:00:00Z",
-   "first_seen": "2026-10-21T04:17:17Z"
-  },
-  {
-   "id": "3dd161dd02ec3176",
-   "title": "Atmospheric channel model for QKD over satellite megaconstellations",
-   "url": "https://arxiv.org/abs/2610.27856",
-   "summary": "Atmospheric turbulence and channel loss represent the primary limiting factors in ground-to-satellite quantum communication systems, yet their joint impact remains insufficiently characterized across diverse operational conditions. In this work, we develop a comprehensive and open atmospheric channel model for quantum optical links along…",
-   "source": "arXiv quant-ph",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "QKD"
-   ],
-   "date": "2026-10-21T04:00:00Z",
-   "first_seen": "2026-10-21T04:17:17Z"
   }
  ]
 }
