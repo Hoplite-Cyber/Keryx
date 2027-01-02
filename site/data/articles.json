@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T01:18:33Z",
+ "generated_at": "2027-01-02T07:49:35Z",
  "count": 2000,
  "sources": [
   {
@@ -56,21 +56,21 @@
    "category": "Recherche",
    "ok": true,
    "fetched": 100,
-   "kept": 24
+   "kept": 23
   },
   {
    "name": "arXiv quant-ph",
    "category": "Recherche",
    "ok": true,
-   "fetched": 180,
-   "kept": 12
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "arXiv cs.CR",
    "category": "Recherche",
    "ok": true,
-   "fetched": 68,
-   "kept": 5
+   "fetched": 0,
+   "kept": 0
   },
   {
    "name": "Cloudflare Blog",
@@ -364,9 +364,69 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2027-01-02T01:18:33Z",
+   "date": "2027-01-02T07:49:35Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "d1d138ad85e57323",
+   "title": "Spatial attack shows quantum key distribution still beats older methods",
+   "url": "https://quantumzeitgeist.com/quantum-key-distribution-spatial-attack-resilience/",
+   "summary": "A worst-case secret fraction of 0.233 remains achievable even as an attacker exploits coupling between photon polarisation and position, a vulnerability previously unconsidered in this type of quantum communication system. While still offering benefits over standard protocols, security diminishes under combined attacks at mean QBERs of 11%. The…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2027-01-02T07:34:25Z",
+   "first_seen": "2027-01-02T07:49:35Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/spatial-attack-shows-quantum-key-distribution-still-beats-older-methods-scaled.png"
+  },
+  {
+   "id": "f510d774ba0de0ea",
+   "title": "Defects can make the whole quantum spectrum cluster around a single point",
+   "url": "https://quantumzeitgeist.com/defects-make-whole-quantum-spectrum-cluster-around-single/",
+   "summary": "The entire spectrum can accumulate around a crystalline defect, even with periodic boundaries, challenging expectations about how non-Hermitian (NH) effects emerge. Theoretical analysis combined with experiments on programmable acoustic lattices demonstrates that common imperfections like vacancies or substitutions act as centres for both…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2027-01-02T07:29:23Z",
+   "first_seen": "2027-01-02T07:49:35Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/lattice-flaws-may-trap-light-and-sound-in-non-hermitian-materials-scaled.jpg"
+  },
+  {
+   "id": "eeef00ebf698ec8e",
+   "title": "Quantum key distribution could extend secure range by 47km with new protocol",
+   "url": "https://quantumzeitgeist.com/quantum-key-distribution-extended-range-security-protocol/",
+   "summary": "Simulations suggest secure communication distances can be extended using a new quantum key distribution protocol achieving key rates of 2.05 and 4.41 times those previously reported with intensity coding (IC) and phase coding (PC), respectively, at 100km. This advancement preserves coherence and efficiently uses retained rounds without test…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "QKD"
+   ],
+   "date": "2027-01-02T07:20:17Z",
+   "first_seen": "2027-01-02T07:49:35Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-key-distribution-could-extend-secure-range-by-47km-with-new-protocol.png"
+  },
+  {
+   "id": "0da32d61585b1dbc",
+   "title": "Hong Kong team finds minimum share size for quantum cloning",
+   "url": "https://quantumzeitgeist.com/hkust-finds-minimum-share-size-quantum-cloning/",
+   "summary": "For a single-qubit input state, the minimum share dimension is two for even n and three for odd n, according to researchers at The Hong Kong University of Science and Technology (Guangzhou).",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "Général"
+   ],
+   "date": "2027-01-01T21:39:18Z",
+   "first_seen": "2027-01-02T07:49:35Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/single-qubit-cloning-needs-three-dimensions.webp"
   },
   {
    "id": "17676cb4ba12faf4",
@@ -30924,65 +30984,6 @@
     "Normes & politiques"
    ],
    "date": "2026-10-21T10:08:45Z",
-   "first_seen": "2026-10-24T16:52:50Z"
-  },
-  {
-   "id": "a7009053b40667cb",
-   "title": "SHAKEing SLH-DSA with Non-profiled SCAs",
-   "url": "https://eprint.iacr.org/2026/2584",
-   "summary": "SLH-DSA is a hash-based digital signature algorithm, standardised by NIST as a post-quantum signature scheme. While prior work has analysed the vulnerability of its pseudorandom function (PRF) to differential side-channel analysis (SCA), no prior work has thoroughly examined this vulnerability under SHAKE as the PRF, nor recovered a full secret…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Normes & politiques"
-   ],
-   "date": "2026-10-21T09:05:49Z",
-   "first_seen": "2026-10-24T16:52:50Z"
-  },
-  {
-   "id": "b11e8205f7324b67",
-   "title": "Niu leads UCF effort to cut quantum computing costs",
-   "url": "https://quantumzeitgeist.com/ucf-quantum-computing-costs-niu-leads/",
-   "summary": "Siyuan Niu, an assistant professor at the UCF Department of Electrical and Computer Engineering, is working with her team to explore if a partially fault-tolerant quantum computer can balance hardware demands and accuracy. The project, supported by a $400,000 grant from the Department of Energy, aims to improve simulations by optimizing quantum…",
-   "source": "Quantum Zeitgeist – informatique quantique",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Ordinateurs quantiques"
-   ],
-   "date": "2026-10-21T08:06:49Z",
-   "first_seen": "2026-12-03T15:22:48Z",
-   "image": "https://quantumzeitgeist.com/wp-content/uploads/niu-leads-ucf-effort-cut-quantum.png"
-  },
-  {
-   "id": "173ee86dbe20917f",
-   "title": "Toshiba Launches Quantum-Safe Network Platform",
-   "url": "https://thequantuminsider.com/2026/10/21/toshiba-launches-quantum-safe-network-platform/",
-   "summary": "Insider Brief PRESS RELEASE — Toshiba Corporation today announced the launch of its Quantum-Safe Networking (QSN) Platform, marking a major step towards delivering true scalability, flexibility and greater efficiency in the deployment of quantum-safe networks. The Toshiba QSN Platform brings together interoperable equipment and deployment…",
-   "source": "The Quantum Insider",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-21T07:53:26Z",
-   "first_seen": "2026-10-21T08:19:17Z",
-   "image": "https://thequantuminsider.com/wp-content/uploads/2026/10/Toshiba-quantum-safe-network-waves-1.png"
-  },
-  {
-   "id": "a27aa22ba3786a4a",
-   "title": "Rounded Gaussians are Discrete Gaussians",
-   "url": "https://eprint.iacr.org/2026/2583",
-   "summary": "Many lattice-based cryptographic schemes still require sampling integers following a Gaussian-like distribution. Depending on the application, this sampling should be generic to tackle variable (and possibly large) standard deviations and centers, with a low memory footprint, easily implementable in constant-time, and with the highest throughput.…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC"
-   ],
-   "date": "2026-10-21T07:22:27Z",
    "first_seen": "2026-10-24T16:52:50Z"
   }
  ]
