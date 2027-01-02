@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:49:35Z",
+ "generated_at": "2027-01-02T14:51:43Z",
  "count": 2000,
  "sources": [
   {
@@ -119,7 +119,7 @@
    "category": "Presse spécialisée",
    "ok": true,
    "fetched": 10,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "ETSI – actualités",
@@ -364,9 +364,25 @@
     "PQC",
     "Normes & politiques"
    ],
-   "date": "2027-01-02T07:49:35Z",
+   "date": "2027-01-02T14:51:43Z",
    "first_seen": "2026-10-19T16:03:33Z",
    "lang": "en"
+  },
+  {
+   "id": "151f18fcd68fe39b",
+   "title": "HashKey Group upgrades wallets to resist future quantum attacks",
+   "url": "https://quantumzeitgeist.com/hashkey-exchange-upgrades-wallets-resist-quantum/",
+   "summary": "HashKey Exchange, operated by HashKey Group (3887.HK), completed the first phase of a large-scale cold wallet address migration on December 23 2026, and December 28 2026, to prepare for post-quantum security. The transfers covered approximately 80,000 ETH and 8,000 BTC, reinforcing the exchange's custody framework against advancing quantum…",
+   "source": "Quantum Zeitgeist – cryptographie",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Menace quantique"
+   ],
+   "date": "2027-01-02T12:04:34Z",
+   "first_seen": "2027-01-02T14:51:43Z",
+   "image": "https://quantumzeitgeist.com/wp-content/uploads/hashkey-upgrades-wallets-resist-quantum-attacks.png"
   },
   {
    "id": "d1d138ad85e57323",
@@ -523,6 +539,22 @@
    "image": "https://quantumzeitgeist.com/wp-content/uploads/keyfactor-nists-dates-require-faster-pqc.png"
   },
   {
+   "id": "d021581e0f8e1cb2",
+   "title": "Ethereum Validator Owners Without a Withdrawal Address Could Be Locked Out in the Post-Quantum Upgrade",
+   "url": "https://postquantum.com/security-pqc/ethereum-0x00-post-quantum-upgrade/",
+   "summary": "Ethereum's developers want to replace validators' signatures within weeks. Owners of the oldest type of validator have to name a withdrawal address before then. What happens to those who don't is still undecided. The post Ethereum Validator Owners Without a Withdrawal Address Could Be Locked Out in the Post-Quantum Upgrade appeared first on…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2027-01-01T17:00:00Z",
+   "first_seen": "2027-01-02T14:51:43Z",
+   "image": "https://postquantum.com/wp-content/uploads/2027/01/ethereum-0x00-post-quantum-upgrade-illustration-1170x744.jpg"
+  },
+  {
    "id": "eb617718bbe80d67",
    "title": "Falcon and HQC remain in NIST’s post-quantum standardisation",
    "url": "https://quantumzeitgeist.com/falcon-hqc-remain-nist-post-quantum-standardisation/",
@@ -585,6 +617,25 @@
    "date": "2027-01-01T12:27:45Z",
    "first_seen": "2027-01-01T12:31:12Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/satellite-quantum-keys-could-remain-secure-to-163-micrometres-shows-glasgow-team-scaled.png"
+  },
+  {
+   "id": "18434fd47095c95d",
+   "title": "The NSA No Longer Accepts New Products With P-256 for Certification",
+   "url": "https://postquantum.com/security-pqc/niap-cnsa-certification-rules/",
+   "summary": "NIAP, which certifies commercial products for US national security systems, no longer accepts new ones with P-256. From 2028, they will also need post-quantum cryptography. What vendors and buyers should do now. The post The NSA No Longer Accepts New Products With P-256 for Certification appeared first on PostQuantum - Quantum Computing, Quantum…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Normes & politiques",
+    "QKD",
+    "Menace quantique",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2027-01-01T11:00:00Z",
+   "first_seen": "2027-01-02T14:51:43Z",
+   "image": "https://postquantum.com/wp-content/uploads/2027/01/niap-cnsa-certification-rules-illustration-1170x744.jpg"
   },
   {
    "id": "856d20b3959a5b14",
@@ -1487,7 +1538,7 @@
    ],
    "date": "2026-12-30T22:30:00Z",
    "first_seen": "2026-12-31T10:30:36Z",
-   "image": "https://postquantum.com/wp-content/uploads/2026/12/nist-deprecates-p256-ed25519-pq-1170x744.jpg"
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/Cryptographic-Algorithm-Transitions-NIST-1170x744.png"
   },
   {
    "id": "cb5a6773a7f645c4",
@@ -1506,6 +1557,22 @@
    "date": "2026-12-30T22:12:30Z",
    "first_seen": "2026-12-30T22:25:46Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/us-nist-trumps-2026-order-drives-scaled.jpeg"
+  },
+  {
+   "id": "34a3d5f4d6d8e7dc",
+   "title": "Waystone’s Authors Now Accept secp256k1 Alone, So Bitcoin Holders Will Have to Ask How Their Coins Are Protected",
+   "url": "https://postquantum.com/security-pqc/bitcoin-waystone-secp256k1/",
+   "summary": "The authors of Waystone, a proposal for new Bitcoin addresses, no longer insist on stronger signatures for every payment from these addresses. Holders will have to ask their wallet provider or custodian which signatures are enough to move their coins. The post Waystone’s Authors Now Accept secp256k1 Alone, So Bitcoin Holders Will Have to Ask How…",
+   "source": "Post-Quantum.com",
+   "category": "Presse spécialisée",
+   "lang": "en",
+   "themes": [
+    "PQC",
+    "Ordinateurs quantiques"
+   ],
+   "date": "2026-12-30T21:30:00Z",
+   "first_seen": "2027-01-02T14:51:43Z",
+   "image": "https://postquantum.com/wp-content/uploads/2027/01/bitcoin-waystone-secp256k1-illustration-1170x744.jpg"
   },
   {
    "id": "235b12bd2becf47d",
@@ -2540,7 +2607,7 @@
    ],
    "date": "2026-12-28T17:00:00Z",
    "first_seen": "2027-01-01T20:20:28Z",
-   "image": "https://postquantum.com/wp-content/uploads/2027/01/south-korea-fsc-pqc-exchanges-illustration-1-1170x744.jpg"
+   "image": "https://postquantum.com/wp-content/uploads/2026/12/Korea-FSC-PQC-1170x744.png"
   },
   {
    "id": "cae022694bfda85a",
@@ -2702,7 +2769,7 @@
    "id": "fae5b8737231a433",
    "title": "Glapoty and gt-Pegasis: Gram Matrix Methods for Constant-Time-Friendly Ideal-to-Isogeny Translation with Short Chains",
    "url": "https://eprint.iacr.org/2026/3657",
-   "summary": "Many isogeny-based schemes perform computations with ideals in a quaternion algebra and then translate them into isogenies. For an input ideal $I$, recent algorithms such as Qlapoti, Qlapoti+ and Qlapoty seek ideals $I_1,I_2$ equivalent to $I$ satisfying $\\mathrm{nrd}(I_1)+\\mathrm{nrd}(I_2)=2^e$, where $\\mathrm{nrd}$ is the reduced norm and $e$ is…",
+   "summary": "Many isogeny-based schemes perform computations with ideals in a quaternion algebra and then translate them into isogenies. For an input ideal $I$, recent algorithms such as Qlapoti, Qlapoti+ and Qlapoty seek ideals $I_1,I_2$ equivalent to $I$ satisfying $\\operatorname{nrd}(I_1)+\\operatorname{nrd}(I_2)=2^e$, where $\\operatorname{nrd}$ is the…",
    "source": "IACR ePrint",
    "category": "Recherche",
    "lang": "en",
@@ -30922,69 +30989,6 @@
    "date": "2026-10-21T18:15:29Z",
    "first_seen": "2026-12-03T15:22:48Z",
    "image": "https://quantumzeitgeist.com/wp-content/uploads/nvidia-ising-ai-reads-qubit-charts-like-a.jpg"
-  },
-  {
-   "id": "dc74de3bc41df60b",
-   "title": "A Post Quantum Vector Commitment Scheme with Efficient Insertions and Deletions",
-   "url": "https://eprint.iacr.org/2026/2592",
-   "summary": "Vector Commitments (VCs) are a cryptographic primitive that allows users to commit to a tuple and later provide proofs about entries of the committed tuple. Literature on VCs provides many secure constructions with properties attractive for decentralized applications. These include fast commitment/proof update algorithms after a value in the…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique"
-   ],
-   "date": "2026-10-21T17:29:02Z",
-   "first_seen": "2026-10-24T23:47:18Z"
-  },
-  {
-   "id": "dbb71a718ce04ea3",
-   "title": "Sotto Maschera: Masking the Sota-Voce Fixed-Weight Vector Sampling",
-   "url": "https://eprint.iacr.org/2026/2591",
-   "summary": "Sparse fixed-weight vector sampling is a highly critical primitive in several post-quantum cryptography schemes. It has also been the target of multiple side-channel attacks, demonstrating the need for robust implementations. While such implementations do exist, they are not necessarily practical in terms of runtime, and some have already been…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "QKD",
-    "Menace quantique"
-   ],
-   "date": "2026-10-21T15:42:04Z",
-   "first_seen": "2026-10-24T23:47:18Z"
-  },
-  {
-   "id": "3384055b33ad41fd",
-   "title": "Study: AI Could Speed Quantum Threats — And Help Build Defenses",
-   "url": "https://thequantuminsider.com/2026/10/21/study-ai-could-speed-quantum-threats-and-help-build-defenses/",
-   "summary": "Insider Brief Artificial intelligence could hasten quantum attacks on encryption while helping organizations prepare for them, according to a new analysis that calls for treating the technologies as a single cybersecurity challenge. The paper, published in the Journal of Quantum Information Science by Troy Coienth Troublefield, of Capitol…",
-   "source": "The Quantum Insider",
-   "category": "Presse spécialisée",
-   "lang": "en",
-   "themes": [
-    "Menace quantique"
-   ],
-   "date": "2026-10-21T12:04:23Z",
-   "first_seen": "2026-10-21T12:41:28Z",
-   "image": "https://thequantuminsider.com/wp-content/uploads/2026/10/Quantum-security-shield-over-silver-chip-1.png"
-  },
-  {
-   "id": "c91bd24205ef303b",
-   "title": "Verifiable Post-Quantum TLS Handshake: Recognizing Implementation Errors of Cryptographic Verification Steps",
-   "url": "https://eprint.iacr.org/2026/2585",
-   "summary": "The migration to post-quantum cryptography is becoming unavoidable for security protocols. Yet as the historical \"goto fail\" incident illustrates, deploying new primitives is not sufficient: subtle implementation bugs, especially in verification logic, can yield systems that remain fully interoperable while compromising security silently. Existing…",
-   "source": "IACR ePrint",
-   "category": "Recherche",
-   "lang": "en",
-   "themes": [
-    "PQC",
-    "Menace quantique",
-    "QKD",
-    "Normes & politiques"
-   ],
-   "date": "2026-10-21T10:08:45Z",
-   "first_seen": "2026-10-24T16:52:50Z"
   }
  ]
 }
